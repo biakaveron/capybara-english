@@ -39137,6 +39137,160 @@ const CURRICULUM = {
     }
   ]
 };
+const SONGS = [
+  {
+    "id": "ni-hao-china",
+    "title": "Ni hao China!",
+    "credit": "Видео: Appu Series",
+    "video": "media/ni-hao-china.mp4",
+    "poster": "media/ni-hao-china.jpg",
+    "sections": {
+      "chorus": {
+        "title": "Припев",
+        "lines": [
+          "Ni hao China!",
+          "Let's learn some Mandarin.",
+          "I'm happy to be here.",
+          "Dum dee dum dee dee dee."
+        ]
+      },
+      "verse1": {
+        "title": "Куплет 1",
+        "lines": [
+          "Let's wear red for good luck.",
+          "That's the Chinese way.",
+          "See the dragon swing and dance.",
+          "Is the Chinese New Year parade.",
+          "The dragon is meant to scare evil.",
+          "And stands for all good.",
+          "Like other animals in their zodiac.",
+          "Snake, monkey and more."
+        ]
+      },
+      "verse2": {
+        "title": "Куплет 2",
+        "lines": [
+          "Being at the Great Wall of China",
+          "has always been a dream.",
+          "Oh, the view from the mountains",
+          "of the Green Valley beneath.",
+          "Take a cruise on the Yangtze,",
+          "the longest river of Asia.",
+          "See the pandas on bamboo roofs",
+          "along the dense forest paths."
+        ]
+      },
+      "verse3": {
+        "title": "Куплет 3",
+        "lines": [
+          "Hot horns and dumplings.",
+          "Try them all from the streets.",
+          "Let's shop for some special silk.",
+          "And Chinese jewelry."
+        ]
+      }
+    },
+    "order": [
+      "chorus",
+      "verse1",
+      "chorus",
+      "verse2",
+      "chorus",
+      "verse3",
+      "chorus",
+      "chorus"
+    ],
+    "glossary": {
+      "ni": "часть приветствия Ni hao — «привет» по-китайски",
+      "hao": "часть приветствия Ni hao — «привет» по-китайски",
+      "china": "Китай",
+      "let's": "давай, давайте",
+      "learn": "учить, изучать",
+      "some": "немного; несколько",
+      "mandarin": "китайский язык",
+      "i'm": "я (сокращение I am)",
+      "happy": "радостный; рад",
+      "to": "к; чтобы",
+      "be": "быть",
+      "here": "здесь",
+      "dum": "ритмический слог без перевода",
+      "dee": "ритмический слог без перевода",
+      "wear": "носить, надевать",
+      "red": "красный",
+      "for": "для",
+      "good": "хороший; добро",
+      "luck": "удача",
+      "that's": "это (сокращение that is)",
+      "the": "артикль перед конкретным предметом",
+      "chinese": "китайский",
+      "way": "способ; обычай",
+      "see": "видеть",
+      "dragon": "дракон",
+      "swing": "качаться, размахивать",
+      "and": "и",
+      "dance": "танцевать; танец",
+      "is": "есть, является",
+      "new": "новый",
+      "year": "год",
+      "parade": "парад",
+      "meant": "предназначен; meant to — должен",
+      "scare": "пугать",
+      "evil": "зло",
+      "stands": "означает, символизирует",
+      "all": "весь, все",
+      "like": "как, подобно",
+      "other": "другие",
+      "animals": "животные",
+      "in": "в",
+      "their": "их",
+      "zodiac": "зодиак; восточный гороскоп",
+      "snake": "змея",
+      "monkey": "обезьяна",
+      "more": "ещё, больше",
+      "being": "пребывание; быть",
+      "at": "у, на",
+      "great": "великий",
+      "wall": "стена; Great Wall — Великая Китайская стена",
+      "of": "из; принадлежность",
+      "has": "вспомогательное слово в has been — «было»",
+      "always": "всегда",
+      "been": "был, была, было",
+      "a": "артикль перед одним предметом",
+      "dream": "мечта",
+      "oh": "ох, ой",
+      "view": "вид",
+      "from": "из, от",
+      "mountains": "горы",
+      "green": "зелёный",
+      "valley": "долина",
+      "beneath": "внизу; под",
+      "take": "отправиться; взять",
+      "cruise": "прогулка на корабле",
+      "on": "на, по",
+      "yangtze": "Янцзы (река)",
+      "longest": "самый длинный",
+      "river": "река",
+      "asia": "Азия",
+      "pandas": "панды",
+      "bamboo": "бамбук",
+      "roofs": "крыши",
+      "along": "вдоль",
+      "dense": "густой",
+      "forest": "лес",
+      "paths": "тропинки",
+      "hot": "горячий",
+      "horns": "рожки",
+      "dumplings": "китайские пельмени",
+      "try": "попробуй",
+      "them": "их",
+      "streets": "улицы",
+      "shop": "покупать",
+      "special": "особенный",
+      "silk": "шёлк",
+      "jewelry": "украшения"
+    }
+  }
+];
 const PEN_COLORS={blue:'#3478db',red:'#e5484d',green:'#29955b',yellow:'#e1b41f',black:'#253b59'};
 const PEN_LABELS={blue:'Синий',red:'Красный',green:'Зелёный',yellow:'Жёлтый',black:'Чёрный'};
 function validOrder(a,n){return Array.isArray(a)&&a.length===n&&new Set(a).size===n&&a.every(i=>Number.isInteger(i)&&i>=0&&i<n);}
@@ -39211,6 +39365,7 @@ const TOPIC_ICONS={backpack:'🎒',school:'🏫',animals:'🐱',family:'👨‍�
 const now=()=>Date.now();
 function freshState(){return {version:1,voice:'',rate:.85,focusModule:null,words:[],training:{},tests:{},review:{},practice:null,daily:null};}
 let state=freshState(),storageAvailable=true,tab='today',view='home',activeModule=null,activeSection=null,wordTopic=null,activeWord=null,resultTarget=null,resultIndex=0;
+let activeSongId=SONGS[0]?.id||null,selectedSongWord=null;
 let solved=false,selected=[],clockHour=12,clockMinute=0,voices=[],toastTimer=null,speechTimer=null,speechGeneration=0;
 function validScene(c){return c&&WORDS.has(c.word)&&(c.count===undefined||Number.isInteger(c.count)&&c.count>=1&&c.count<=20)&&(c.size===undefined||['small','big'].includes(c.size))&&(c.position===undefined||['on','under','beside'].includes(c.position));}
 function validSnapshot(q){
@@ -39280,10 +39435,10 @@ function navigate(next){stopSpeech();resultTarget=null;tab=next;view='home';acti
 function heading(title,sub='',counter=''){return `<div class="activity-header"><div><h1 id="activity-title">${mixed(title)}</h1><p>${mixed(sub)}</p></div>${counter?`<span class="task-counter">${esc(counter)}</span>`:''}</div>`;}
 function backbar(){return `<div class="breadcrumbs"><button class="text-button" data-home="learn">Все разделы</button>${activeSection?`<button class="text-button" data-section="${activeSection}">${esc(CURRICULUM.sections.find(s=>s.id===activeSection)?.title)}</button>`:''}</div>`;}
 function render(){
- $('main-nav').innerHTML=[['today','☀️','Сегодня'],['learn','📚','Учимся'],['dictionary','🎒','Словарь'],['review','🔁','Повторяем']].map(([id,e,t])=>`<button data-nav="${id}" class="nav-button ${tab===id?'active':''}" ${tab===id?'aria-current="page"':''}><span aria-hidden="true">${e}</span>${t}</button>`).join('');
+ $('main-nav').innerHTML=[['today','☀️','Сегодня'],['learn','📚','Учимся'],['dictionary','🎒','Словарь'],['songs','🎵','Песни'],['review','🔁','Повторяем']].map(([id,e,t])=>`<button data-nav="${id}" class="nav-button ${tab===id?'active':''}" ${tab===id?'aria-current="page"':''}><span aria-hidden="true">${e}</span>${t}</button>`).join('');
  $('main-nav').querySelectorAll('button').forEach(b=>b.onclick=()=>navigate(b.dataset.nav));
  $('side-panel').hidden=false;
- if(view==='session')renderSession();else if(view==='result')renderResult();else if(view==='practice-finish')renderPracticeFinish();else if(view==='module')renderModule();else if(view==='section')renderSection();else if(tab==='today')renderToday();else if(tab==='learn')renderLearn();else if(tab==='dictionary')renderDictionary();else renderReview();
+ if(view==='session')renderSession();else if(view==='result')renderResult();else if(view==='practice-finish')renderPracticeFinish();else if(view==='module')renderModule();else if(view==='section')renderSection();else if(tab==='today')renderToday();else if(tab==='learn')renderLearn();else if(tab==='dictionary')renderDictionary();else if(tab==='songs')renderSongs();else renderReview();
  bindNavigation();save();
 }
 function bindNavigation(){
@@ -39450,6 +39605,41 @@ function renderDictionary(){
  else{const topic=TOPICS.find(t=>t.id===wordTopic),words=VOCAB.filter(w=>w.topic===wordTopic),w=WORDS.get(activeWord);$('activity').innerHTML=`<button class="text-button" id="dictionary-back">Все словарные темы</button>`+heading(topic.title,topic.description||'Выбери слово, послушай и повтори.')+(w?`<div class="word-stage">${scene({word:w.en})}<div><div class="word-en" lang="en">${esc(w.en)}</div><div class="word-ipa" lang="en">[${esc(w.ipa)}]</div><div class="word-ru">${esc(w.ru)}</div><p class="word-example" lang="en">${esc(w.example)}</p><div class="button-row"><button class="secondary" data-speech="${esc(w.en)}">${icon('volume-2')}Слово</button><button class="secondary" data-speech="${esc(w.example)}">${icon('volume-2')}Фраза</button></div></div></div><button class="primary" id="mark-word">${state.words.includes(w.en)?'Слово уже повторено':'Я повторила слово'}</button>`:'<div class="word-empty">📖<h2>Выбери слово ниже</h2><p>Открытие темы и карточки не засчитывается как повторение.</p></div>')+dictionaryWordList(words,topic);
  $('dictionary-back').onclick=()=>{wordTopic=null;activeWord=null;render();};$('activity').querySelectorAll('[data-word]').forEach(b=>b.onclick=()=>{stopSpeech();activeWord=b.dataset.word;render();});if($('mark-word'))$('mark-word').onclick=()=>{if(!state.words.includes(w.en))state.words.push(w.en);save();render();};}
  progressSide();
+}
+function songLine(line){
+ return line.split(/([A-Za-z]+(?:['’][A-Za-z]+)?)/g).map((part,i)=>i%2?`<button type="button" class="song-word ${selectedSongWord===part?'selected':''}" data-song-word="${esc(part)}" lang="en" aria-label="${esc(part)}: послушать и узнать перевод">${esc(part)}</button>`:esc(part)).join('');
+}
+function pronounceSongWord(word,slow=false){
+ $('song-player')?.pause();
+ if(['ni','hao'].includes(word.toLowerCase())){
+  const chinese=window.speechSynthesis?.getVoices().find(v=>/^zh[-_]/i.test(v.lang));
+  if(chinese&&typeof SpeechSynthesisUtterance!=='undefined'){
+   stopSpeech();const utterance=new SpeechSynthesisUtterance(word.toLowerCase()==='ni'?'你':'好');utterance.lang=chinese.lang;utterance.voice=chinese;utterance.rate=slow?Math.max(.65,state.rate-.15):state.rate;speechSynthesis.speak(utterance);return;
+  }
+  speak(word.toLowerCase()==='ni'?'nee':'how',slow);return;
+ }
+ speak(word,slow);
+}
+function showSongWord(song,word){
+ selectedSongWord=word;
+ const meaning=song.glossary[word.toLowerCase()];
+ $('song-gloss').innerHTML=`<div><span class="eyebrow">СЛОВО ИЗ ПЕСНИ</span><strong lang="en">${esc(word)}</strong><p>${mixed(meaning)}</p></div><div class="button-row"><button type="button" class="secondary" id="song-word-replay">${icon('volume-2')}Послушать</button><button type="button" class="text-button" id="song-word-slow">Медленнее</button></div>`;
+ $('song-word-replay').onclick=()=>pronounceSongWord(word);
+ $('song-word-slow').onclick=()=>pronounceSongWord(word,true);
+ $('activity').querySelectorAll('.song-word.selected').forEach(button=>button.classList.remove('selected'));
+ $('activity').querySelectorAll('[data-song-word]').forEach(button=>{if(button.dataset.songWord===word)button.classList.add('selected');});
+ pronounceSongWord(word);
+}
+function renderSongs(){
+ const song=SONGS.find(s=>s.id===activeSongId)||SONGS[0];
+ if(!song){$('activity').innerHTML=heading('Песни','Скоро здесь появятся песни.');progressSide();return;}
+ $('activity').innerHTML=heading('Песни','Слушай целиком, затем нажимай на слова в тексте.')+
+  (SONGS.length>1?`<div class="song-chooser">${SONGS.map(s=>`<button type="button" class="secondary" data-song="${esc(s.id)}" aria-pressed="${s.id===song.id}">${esc(s.title)}</button>`).join('')}</div>`:'')+
+  `<h2 class="song-title" lang="en">${esc(song.title)}</h2><video id="song-player" class="song-player" controls playsinline preload="metadata" poster="${esc(song.poster)}" src="${esc(song.video)}">Ваш браузер не может воспроизвести видео.</video><p class="song-credit">${esc(song.credit)}</p><div class="song-gloss" id="song-gloss" role="status">Нажми на слово в тексте: услышишь его и увидишь перевод.</div><h2 class="song-lyrics-title">Текст песни</h2>`+
+  song.order.map(id=>{const section=song.sections[id];return `<section class="song-verse"><h3>${esc(section.title)}</h3><div class="song-lines">${section.lines.map(line=>`<p class="song-line" lang="en">${songLine(line)}</p>`).join('')}</div></section>`;}).join('');
+ $('activity').querySelectorAll('[data-song-word]').forEach(button=>button.onclick=()=>showSongWord(song,button.dataset.songWord));
+ $('activity').querySelectorAll('[data-song]').forEach(button=>button.onclick=()=>{activeSongId=button.dataset.song;selectedSongWord=null;render();});
+ $('side-panel').innerHTML=`<div class="side-card blue-card"><span class="eyebrow">КАК УЧИТЬ ПЕСНЮ</span><h3>Слушай и подпевай</h3><p>Сначала послушай песню целиком. Потом нажимай на непонятные слова и повторяй за голосом.</p></div><div class="side-card"><h3>Видео</h3><p>Для просмотра видео на сайте нужен интернет. Текст песни доступен и без него после первой загрузки приложения.</p></div>`;
 }
 function renderParent(){
  const rows=CURRICULUM.modules.map(m=>{const h=state.tests['module:'+m.id]?.history||[],last=h[0],active=state.tests['module:'+m.id]?.active;return `<tr><th scope="row">${mixed(m.title)}</th><td>${moduleCount(m.id)}/${m.tasks.length}</td><td>${last?`<button class="text-button" data-parent-result="module:${m.id}">${last.score}/${last.total}</button>`:active?'В процессе':m.practiceOnly?'Совместная работа':'—'}</td></tr>`;}).join('');

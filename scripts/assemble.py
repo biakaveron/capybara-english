@@ -1,12 +1,13 @@
 from pathlib import Path
 import json,re
-VERSION=20
+VERSION=21
 base=Path(__file__).resolve().parent.parent/'src'
 root=base.parent/'docs'
 v=json.loads((base/'curriculum-vocab.json').read_text(encoding='utf-8'))
 catalog=json.loads((base/'curriculum.json').read_text(encoding='utf-8'))
+songs=json.loads((base/'songs.json').read_text(encoding='utf-8'))
 prefix="'use strict';\nconst ICONS={bag:'backpack',book:'book-open',pen:'pen',pencil:'pencil'};\n"
-for name,data in [('VOCAB',v['words']),('TOPICS',v['topics']),('CURRICULUM',catalog)]:prefix+='const '+name+' = '+json.dumps(data,ensure_ascii=False,indent=2)+';\n'
+for name,data in [('VOCAB',v['words']),('TOPICS',v['topics']),('CURRICULUM',catalog),('SONGS',songs['songs'])]:prefix+='const '+name+' = '+json.dumps(data,ensure_ascii=False,indent=2)+';\n'
 (root/'app.js').write_text(prefix+(base/'learning-expansion-runtime.js').read_text(encoding='utf-8')+'\n'+(base/'curriculum-runtime.js').read_text(encoding='utf-8'),encoding='utf-8')
 (root/'style.css').write_text((base/'curriculum.css').read_text(encoding='utf-8'),encoding='utf-8')
 (root/'index.html').write_text('''<!doctype html>
