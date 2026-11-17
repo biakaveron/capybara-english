@@ -142,6 +142,107 @@
         "silk": "шёлк",
         "jewelry": "украшения"
       }
+    },
+    {
+      "id": "jill-and-the-nutcracker",
+      "title": "Jill and the Nutcracker",
+      "credit": "Видео: Little Angel",
+      "video": "media/jill-and-the-nutcracker.mp4",
+      "poster": "media/jill-and-the-nutcracker.jpg",
+      "sections": {
+        "chorus": {
+          "title": "Припев",
+          "lines": [
+            "It's a magical time of year",
+            "It's a wonderful time of year",
+            "It's so magical",
+            "It's so wonderful",
+            "I must be dreaming",
+            "Tonight"
+          ]
+        },
+        "verse1": {
+          "title": "Куплет 1",
+          "lines": [
+            "And there's dancing",
+            "And there's singing",
+            "I must be dreaming",
+            "And the bells are",
+            "Are ringing"
+          ]
+        },
+        "verse2": {
+          "title": "Куплет 2",
+          "lines": [
+            "It's so much fun",
+            "I must be",
+            "I must be",
+            "Dreaming"
+          ]
+        },
+        "verse3": {
+          "title": "Куплет 3",
+          "lines": [
+            "It's so pretty",
+            "I must be",
+            "I must be dreaming!",
+            "I'm dancing with fairies",
+            "So beautiful!",
+            "I must be",
+            "I must be",
+            "Dreaming"
+          ]
+        },
+        "verse4": {
+          "title": "Куплет 4",
+          "lines": [
+            "And we're dancing",
+            "And we're singing",
+            "I must be dreaming",
+            "And flowers",
+            "They're bringing",
+            "So wonderful!",
+            "I must be",
+            "I must be",
+            "Dreaming"
+          ]
+        }
+      },
+      "order": ["chorus", "verse1", "verse2", "chorus", "verse3", "chorus", "verse4", "chorus"],
+      "glossary": {
+        "it's": "это; сокращение от it is",
+        "a": "артикль перед одним предметом",
+        "magical": "волшебный",
+        "time": "время, пора",
+        "of": "предлог: time of year — время года",
+        "year": "год",
+        "wonderful": "чудесный, замечательный",
+        "so": "так, настолько",
+        "i": "я",
+        "must": "должен, должна; здесь: должно быть",
+        "be": "быть",
+        "dreaming": "видеть сон; здесь: мне снится",
+        "tonight": "сегодня вечером, этой ночью",
+        "and": "и",
+        "there's": "есть; сокращение от there is",
+        "dancing": "танцы, танцевать",
+        "singing": "пение, петь",
+        "the": "артикль перед конкретным предметом",
+        "bells": "колокольчики",
+        "are": "форма глагола be; здесь помогает сказать «звенят»",
+        "ringing": "звенят",
+        "much": "много; so much — так много, очень",
+        "fun": "веселье; it's fun — это весело",
+        "pretty": "красивый, милый",
+        "i'm": "я; сокращение от I am",
+        "with": "с",
+        "fairies": "феи",
+        "beautiful": "красивый, прекрасный",
+        "we're": "мы; сокращение от we are",
+        "flowers": "цветы",
+        "they're": "они; сокращение от they are",
+        "bringing": "приносят"
+      }
     }
   ]
 }
