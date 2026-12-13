@@ -2151,6 +2151,542 @@
       "topic": "calendar",
       "group": "weekdays",
       "emoji": "🌳"
+    },
+    {
+      "en": "mum",
+      "ipa": "mʌm",
+      "ru": "мама",
+      "example": "Mum is making tea.",
+      "topic": "family",
+      "emoji": "👩"
+    },
+    {
+      "en": "dad",
+      "ipa": "dæd",
+      "ru": "папа",
+      "example": "Dad is in the garden.",
+      "topic": "family",
+      "emoji": "👨"
+    },
+    {
+      "en": "grandma",
+      "ipa": "ˈɡrænmɑː",
+      "ru": "бабушка",
+      "example": "Grandma tells me a story.",
+      "topic": "family",
+      "emoji": "👵"
+    },
+    {
+      "en": "grandpa",
+      "ipa": "ˈɡrænpɑː",
+      "ru": "дедушка",
+      "example": "Grandpa can ride a bike.",
+      "topic": "family",
+      "emoji": "👴"
+    },
+    {
+      "en": "grandparents",
+      "ipa": "ˈɡrænpeərənts",
+      "ru": "бабушка и дедушка",
+      "example": "My grandparents live near us.",
+      "topic": "family",
+      "emoji": "👵👴"
+    },
+    {
+      "en": "grandson",
+      "ipa": "ˈɡrænsʌn",
+      "ru": "внук",
+      "example": "Their grandson is seven.",
+      "topic": "family",
+      "emoji": "👦"
+    },
+    {
+      "en": "granddaughter",
+      "ipa": "ˈɡrændɔːtə",
+      "ru": "внучка",
+      "example": "Their granddaughter likes cats.",
+      "topic": "family",
+      "emoji": "👧"
+    },
+    {
+      "en": "twins",
+      "ipa": "twɪnz",
+      "ru": "близнецы",
+      "example": "The twins are in my class.",
+      "topic": "family",
+      "emoji": "👧👦"
+    },
+    {
+      "en": "hungry",
+      "ipa": "ˈhʌŋɡri",
+      "ru": "голодный",
+      "example": "I am hungry. Can I have an apple?",
+      "topic": "emotions",
+      "emoji": "🍽️"
+    },
+    {
+      "en": "thirsty",
+      "ipa": "ˈθɜːsti",
+      "ru": "хочу пить (испытываю жажду)",
+      "example": "Are you thirsty?",
+      "topic": "emotions",
+      "emoji": "🥤"
+    },
+    {
+      "en": "strong",
+      "ipa": "strɒŋ",
+      "ru": "сильный",
+      "example": "My sister is strong.",
+      "topic": "appearance",
+      "emoji": "💪"
+    },
+    {
+      "en": "angry",
+      "ipa": "ˈæŋɡri",
+      "ru": "сердитый",
+      "example": "He is angry because his toy is broken.",
+      "topic": "emotions",
+      "emoji": "😠"
+    },
+    {
+      "en": "tired",
+      "ipa": "ˈtaɪəd",
+      "ru": "уставший",
+      "example": "I feel tired after the game.",
+      "topic": "emotions",
+      "emoji": "😴"
+    },
+    {
+      "en": "scared",
+      "ipa": "skeəd",
+      "ru": "испуганный",
+      "example": "The little dog is scared.",
+      "topic": "emotions",
+      "emoji": "😨"
+    },
+    {
+      "en": "excited",
+      "ipa": "ɪkˈsaɪtɪd",
+      "ru": "взволнованный; радостно ожидающий",
+      "example": "We are excited about the school trip.",
+      "topic": "emotions",
+      "emoji": "🤩"
+    },
+    {
+      "en": "worried",
+      "ipa": "ˈwʌrid",
+      "ru": "обеспокоенный",
+      "example": "She is worried about her lost book.",
+      "topic": "emotions",
+      "emoji": "😟"
+    },
+    {
+      "en": "surprised",
+      "ipa": "səˈpraɪzd",
+      "ru": "удивлённый",
+      "example": "I am surprised by the big cake.",
+      "topic": "emotions",
+      "emoji": "😮"
+    },
+    {
+      "en": "bored",
+      "ipa": "bɔːd",
+      "ru": "скучающий",
+      "example": "He is bored on the rainy day.",
+      "topic": "emotions",
+      "emoji": "🥱"
+    },
+    {
+      "en": "calm",
+      "ipa": "kɑːm",
+      "ru": "спокойный",
+      "example": "The baby is calm now.",
+      "topic": "emotions",
+      "emoji": "😌"
+    },
+    {
+      "en": "nervous",
+      "ipa": "ˈnɜːvəs",
+      "ru": "взволнованный; нервничающий",
+      "example": "I feel nervous before the show.",
+      "topic": "emotions",
+      "emoji": "😬"
+    },
+    {
+      "en": "proud",
+      "ipa": "praʊd",
+      "ru": "гордый",
+      "example": "Mum is proud of my picture.",
+      "topic": "emotions",
+      "emoji": "🥇"
+    },
+    {
+      "en": "ill",
+      "ipa": "ɪl",
+      "ru": "больной",
+      "example": "I am ill, so I stay at home.",
+      "topic": "emotions",
+      "emoji": "🤒"
+    },
+    {
+      "en": "well",
+      "ipa": "wel",
+      "ru": "хорошо себя чувствующий",
+      "example": "Are you well today?",
+      "topic": "emotions",
+      "emoji": "🙂"
+    },
+    {
+      "en": "fine",
+      "ipa": "faɪn",
+      "ru": "хорошо; в порядке",
+      "example": "I am fine, thank you.",
+      "topic": "emotions",
+      "emoji": "😊"
+    },
+    {
+      "en": "sleepy",
+      "ipa": "ˈsliːpi",
+      "ru": "сонный",
+      "example": "The kitten is sleepy.",
+      "topic": "emotions",
+      "emoji": "🥱"
+    },
+    {
+      "en": "tall",
+      "ipa": "tɔːl",
+      "ru": "высокий",
+      "example": "My sister is tall.",
+      "topic": "appearance",
+      "emoji": "📏"
+    },
+    {
+      "en": "short",
+      "ipa": "ʃɔːt",
+      "ru": "низкий; невысокий",
+      "example": "The short boy is my friend.",
+      "topic": "appearance",
+      "emoji": "🧍"
+    },
+    {
+      "en": "young",
+      "ipa": "jʌŋ",
+      "ru": "молодой; юный",
+      "example": "Our young cat likes to play.",
+      "topic": "appearance",
+      "emoji": "🧒"
+    },
+    {
+      "en": "handsome",
+      "ipa": "ˈhænsəm",
+      "ru": "красивый; привлекательный (о мужчине)",
+      "example": "The handsome prince rides a horse.",
+      "topic": "appearance",
+      "emoji": "🤴"
+    },
+    {
+      "en": "pretty",
+      "ipa": "ˈprɪti",
+      "ru": "симпатичный; хорошенький",
+      "example": "She has a pretty hat.",
+      "topic": "appearance",
+      "emoji": "🌷"
+    },
+    {
+      "en": "curly hair",
+      "ipa": "ˈkɜːli heə",
+      "ru": "кудрявые волосы",
+      "example": "My friend has curly hair.",
+      "topic": "appearance",
+      "emoji": "🌀"
+    },
+    {
+      "en": "straight hair",
+      "ipa": "streɪt heə",
+      "ru": "прямые волосы",
+      "example": "Anna has long, straight hair.",
+      "topic": "appearance",
+      "emoji": "💇"
+    },
+    {
+      "en": "long hair",
+      "ipa": "lɒŋ heə",
+      "ru": "длинные волосы",
+      "example": "He has long hair.",
+      "topic": "appearance",
+      "emoji": "💇"
+    },
+    {
+      "en": "short hair",
+      "ipa": "ʃɔːt heə",
+      "ru": "короткие волосы",
+      "example": "My dad has short hair.",
+      "topic": "appearance",
+      "emoji": "💇‍♂️"
+    },
+    {
+      "en": "kind",
+      "ipa": "kaɪnd",
+      "ru": "добрый",
+      "example": "Our teacher is kind.",
+      "topic": "appearance",
+      "emoji": "💛"
+    },
+    {
+      "en": "friendly",
+      "ipa": "ˈfrendli",
+      "ru": "дружелюбный",
+      "example": "The new pupil is friendly.",
+      "topic": "appearance",
+      "emoji": "🤝"
+    },
+    {
+      "en": "shy",
+      "ipa": "ʃaɪ",
+      "ru": "застенчивый",
+      "example": "The shy girl smiles at me.",
+      "topic": "appearance",
+      "emoji": "😊"
+    },
+    {
+      "en": "clever",
+      "ipa": "ˈklevə",
+      "ru": "умный; сообразительный",
+      "example": "The clever fox finds the way home.",
+      "topic": "appearance",
+      "emoji": "🦊"
+    },
+    {
+      "en": "brave",
+      "ipa": "breɪv",
+      "ru": "смелый",
+      "example": "The brave girl helps her friend.",
+      "topic": "appearance",
+      "emoji": "🦸"
+    },
+    {
+      "en": "hello",
+      "ipa": "həˈləʊ",
+      "ru": "здравствуй; здравствуйте",
+      "example": "Hello, Sam! How are you?",
+      "topic": "greetings",
+      "emoji": "👋"
+    },
+    {
+      "en": "hi",
+      "ipa": "haɪ",
+      "ru": "привет",
+      "example": "Hi, Ben! Come and play.",
+      "topic": "greetings",
+      "emoji": "🙋"
+    },
+    {
+      "en": "goodbye",
+      "ipa": "ˌɡʊdˈbaɪ",
+      "ru": "до свидания",
+      "example": "Goodbye, see you tomorrow!",
+      "topic": "greetings",
+      "emoji": "👋"
+    },
+    {
+      "en": "bye",
+      "ipa": "baɪ",
+      "ru": "пока",
+      "example": "Bye, Kate! Have a nice day.",
+      "topic": "greetings",
+      "emoji": "👋"
+    },
+    {
+      "en": "see you",
+      "ipa": "ˈsiː juː",
+      "ru": "до встречи; увидимся",
+      "example": "See you after school!",
+      "topic": "greetings",
+      "emoji": "👋"
+    },
+    {
+      "en": "good morning",
+      "ipa": "ɡʊd ˈmɔːnɪŋ",
+      "ru": "доброе утро",
+      "example": "Good morning, Miss Green.",
+      "topic": "greetings",
+      "emoji": "🌞"
+    },
+    {
+      "en": "good afternoon",
+      "ipa": "ɡʊd ˌɑːftəˈnuːn",
+      "ru": "добрый день",
+      "example": "Good afternoon, Mr Jones.",
+      "topic": "greetings",
+      "emoji": "☀️"
+    },
+    {
+      "en": "good evening",
+      "ipa": "ɡʊd ˈiːvnɪŋ",
+      "ru": "добрый вечер",
+      "example": "Good evening, Grandma.",
+      "topic": "greetings",
+      "emoji": "🌆"
+    },
+    {
+      "en": "good night",
+      "ipa": "ɡʊd ˈnaɪt",
+      "ru": "спокойной ночи",
+      "example": "Good night, Dad. See you in the morning.",
+      "topic": "greetings",
+      "emoji": "🌙"
+    },
+    {
+      "en": "welcome",
+      "ipa": "ˈwelkəm",
+      "ru": "добро пожаловать",
+      "example": "Welcome to our class!",
+      "topic": "greetings",
+      "emoji": "🏫"
+    },
+    {
+      "en": "thank you",
+      "ipa": "ˈθæŋk juː",
+      "ru": "спасибо",
+      "example": "Thank you for the lovely card.",
+      "topic": "greetings",
+      "emoji": "🙏"
+    },
+    {
+      "en": "please",
+      "ipa": "pliːz",
+      "ru": "пожалуйста (в просьбе)",
+      "example": "Please, sit next to me.",
+      "topic": "greetings",
+      "emoji": "😊"
+    },
+    {
+      "en": "sorry",
+      "ipa": "ˈsɒri",
+      "ru": "прости; простите",
+      "example": "Sorry, I am late.",
+      "topic": "greetings",
+      "emoji": "🙇"
+    },
+    {
+      "en": "nice to meet you",
+      "ipa": "ˌnaɪs tə ˈmiːt juː",
+      "ru": "приятно познакомиться",
+      "example": "I am Alex. Nice to meet you!",
+      "topic": "greetings",
+      "emoji": "🤝"
+    },
+    {
+      "en": "what",
+      "ipa": "wɒt",
+      "ru": "что; какой",
+      "example": "What is in your bag?",
+      "topic": "question-words",
+      "emoji": "❓"
+    },
+    {
+      "en": "where",
+      "ipa": "weə",
+      "ru": "где; куда",
+      "example": "Where is my red pencil?",
+      "topic": "question-words",
+      "emoji": "📍"
+    },
+    {
+      "en": "when",
+      "ipa": "wen",
+      "ru": "когда",
+      "example": "When is your birthday?",
+      "topic": "question-words",
+      "emoji": "📅"
+    },
+    {
+      "en": "who",
+      "ipa": "huː",
+      "ru": "кто",
+      "example": "Who is your best friend?",
+      "topic": "question-words",
+      "emoji": "👤"
+    },
+    {
+      "en": "why",
+      "ipa": "waɪ",
+      "ru": "почему",
+      "example": "Why is the sky blue?",
+      "topic": "question-words",
+      "emoji": "🤔"
+    },
+    {
+      "en": "how",
+      "ipa": "haʊ",
+      "ru": "как",
+      "example": "How do you spell your name?",
+      "topic": "question-words",
+      "emoji": "🗣️"
+    },
+    {
+      "en": "which",
+      "ipa": "wɪtʃ",
+      "ru": "который; какой из",
+      "example": "Which book do you like?",
+      "topic": "question-words",
+      "emoji": "📚"
+    },
+    {
+      "en": "whose",
+      "ipa": "huːz",
+      "ru": "чей",
+      "example": "Whose coat is this?",
+      "topic": "question-words",
+      "emoji": "🧥"
+    },
+    {
+      "en": "how many",
+      "ipa": "haʊ ˈmeni",
+      "ru": "сколько (с исчисляемыми предметами)",
+      "example": "How many apples can you see?",
+      "topic": "question-words",
+      "emoji": "🍎"
+    },
+    {
+      "en": "how much",
+      "ipa": "haʊ mʌtʃ",
+      "ru": "сколько (о количестве или цене)",
+      "example": "How much is this toy?",
+      "topic": "question-words",
+      "emoji": "💷"
+    },
+    {
+      "en": "how old",
+      "ipa": "haʊ əʊld",
+      "ru": "сколько лет",
+      "example": "How old is your brother?",
+      "topic": "question-words",
+      "emoji": "🎂"
+    },
+    {
+      "en": "what time",
+      "ipa": "wɒt taɪm",
+      "ru": "который час; во сколько",
+      "example": "What time is lunch?",
+      "topic": "question-words",
+      "emoji": "🕒"
+    },
+    {
+      "en": "what colour",
+      "ipa": "wɒt ˈkʌlə",
+      "ru": "какого цвета",
+      "example": "What colour is your bike?",
+      "topic": "question-words",
+      "emoji": "🎨"
+    },
+    {
+      "en": "what day",
+      "ipa": "wɒt deɪ",
+      "ru": "какой день",
+      "example": "What day is it today?",
+      "topic": "question-words",
+      "emoji": "📆"
     }
   ],
   "topics": [
@@ -2220,6 +2756,22 @@
           "title": "Дни недели"
         }
       ]
+    },
+    {
+      "id": "emotions",
+      "title": "Эмоции и состояния"
+    },
+    {
+      "id": "appearance",
+      "title": "Внешность и характер"
+    },
+    {
+      "id": "greetings",
+      "title": "Знакомство и общение"
+    },
+    {
+      "id": "question-words",
+      "title": "Вопросительные слова"
     }
   ]
 }

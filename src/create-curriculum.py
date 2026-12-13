@@ -328,5 +328,19 @@ for m in modules:
 catalog=dict(version=1,sections=sections,modules=modules)
 from learning_expansion import extend
 catalog=extend(catalog,vocab,choice,gap,build,numbered,time_words)
+from school_grammar import extend_school
+from family_lessons import add_family
+extend_school(catalog)
+for m in modules:
+ if m['id']=='be':
+  for q in m['tasks']+m['assessmentTasks']:
+   subject=q['stimulus'].split(' ___')[0]
+   form=q['choices'][q['correct']]['text']
+   reason={'I':'Когда говоришь о себе, используй I am.','You':'Со словом you всегда ставим are.',
+           'We':'Мы — это несколько человек. Говорим we are.','They':'С they употребляем are.'}
+   q['explanation']=reason.get(subject, f'{subject} — здесь речь об одном, поэтому is.' if form=='is' else f'{subject} — их несколько, поэтому are.')+' '+q['complete']
+  break
+sections.insert(0,sections.pop(next(i for i,s in enumerate(sections) if s['id']=='to-be')))
+add_family(catalog,choice,build)
 (base/'curriculum.json').write_text(json.dumps(catalog,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 print(f'{len(modules)} modules, {sum(len(m["tasks"]) for m in modules)} practice tasks, {sum(len(m["assessmentTasks"]) for m in modules)} assessment tasks, {len(sections)} sections.')

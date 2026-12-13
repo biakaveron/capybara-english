@@ -2152,6 +2152,542 @@ const VOCAB = [
     "topic": "calendar",
     "group": "weekdays",
     "emoji": "🌳"
+  },
+  {
+    "en": "mum",
+    "ipa": "mʌm",
+    "ru": "мама",
+    "example": "Mum is making tea.",
+    "topic": "family",
+    "emoji": "👩"
+  },
+  {
+    "en": "dad",
+    "ipa": "dæd",
+    "ru": "папа",
+    "example": "Dad is in the garden.",
+    "topic": "family",
+    "emoji": "👨"
+  },
+  {
+    "en": "grandma",
+    "ipa": "ˈɡrænmɑː",
+    "ru": "бабушка",
+    "example": "Grandma tells me a story.",
+    "topic": "family",
+    "emoji": "👵"
+  },
+  {
+    "en": "grandpa",
+    "ipa": "ˈɡrænpɑː",
+    "ru": "дедушка",
+    "example": "Grandpa can ride a bike.",
+    "topic": "family",
+    "emoji": "👴"
+  },
+  {
+    "en": "grandparents",
+    "ipa": "ˈɡrænpeərənts",
+    "ru": "бабушка и дедушка",
+    "example": "My grandparents live near us.",
+    "topic": "family",
+    "emoji": "👵👴"
+  },
+  {
+    "en": "grandson",
+    "ipa": "ˈɡrænsʌn",
+    "ru": "внук",
+    "example": "Their grandson is seven.",
+    "topic": "family",
+    "emoji": "👦"
+  },
+  {
+    "en": "granddaughter",
+    "ipa": "ˈɡrændɔːtə",
+    "ru": "внучка",
+    "example": "Their granddaughter likes cats.",
+    "topic": "family",
+    "emoji": "👧"
+  },
+  {
+    "en": "twins",
+    "ipa": "twɪnz",
+    "ru": "близнецы",
+    "example": "The twins are in my class.",
+    "topic": "family",
+    "emoji": "👧👦"
+  },
+  {
+    "en": "hungry",
+    "ipa": "ˈhʌŋɡri",
+    "ru": "голодный",
+    "example": "I am hungry. Can I have an apple?",
+    "topic": "emotions",
+    "emoji": "🍽️"
+  },
+  {
+    "en": "thirsty",
+    "ipa": "ˈθɜːsti",
+    "ru": "хочу пить (испытываю жажду)",
+    "example": "Are you thirsty?",
+    "topic": "emotions",
+    "emoji": "🥤"
+  },
+  {
+    "en": "strong",
+    "ipa": "strɒŋ",
+    "ru": "сильный",
+    "example": "My sister is strong.",
+    "topic": "appearance",
+    "emoji": "💪"
+  },
+  {
+    "en": "angry",
+    "ipa": "ˈæŋɡri",
+    "ru": "сердитый",
+    "example": "He is angry because his toy is broken.",
+    "topic": "emotions",
+    "emoji": "😠"
+  },
+  {
+    "en": "tired",
+    "ipa": "ˈtaɪəd",
+    "ru": "уставший",
+    "example": "I feel tired after the game.",
+    "topic": "emotions",
+    "emoji": "😴"
+  },
+  {
+    "en": "scared",
+    "ipa": "skeəd",
+    "ru": "испуганный",
+    "example": "The little dog is scared.",
+    "topic": "emotions",
+    "emoji": "😨"
+  },
+  {
+    "en": "excited",
+    "ipa": "ɪkˈsaɪtɪd",
+    "ru": "взволнованный; радостно ожидающий",
+    "example": "We are excited about the school trip.",
+    "topic": "emotions",
+    "emoji": "🤩"
+  },
+  {
+    "en": "worried",
+    "ipa": "ˈwʌrid",
+    "ru": "обеспокоенный",
+    "example": "She is worried about her lost book.",
+    "topic": "emotions",
+    "emoji": "😟"
+  },
+  {
+    "en": "surprised",
+    "ipa": "səˈpraɪzd",
+    "ru": "удивлённый",
+    "example": "I am surprised by the big cake.",
+    "topic": "emotions",
+    "emoji": "😮"
+  },
+  {
+    "en": "bored",
+    "ipa": "bɔːd",
+    "ru": "скучающий",
+    "example": "He is bored on the rainy day.",
+    "topic": "emotions",
+    "emoji": "🥱"
+  },
+  {
+    "en": "calm",
+    "ipa": "kɑːm",
+    "ru": "спокойный",
+    "example": "The baby is calm now.",
+    "topic": "emotions",
+    "emoji": "😌"
+  },
+  {
+    "en": "nervous",
+    "ipa": "ˈnɜːvəs",
+    "ru": "взволнованный; нервничающий",
+    "example": "I feel nervous before the show.",
+    "topic": "emotions",
+    "emoji": "😬"
+  },
+  {
+    "en": "proud",
+    "ipa": "praʊd",
+    "ru": "гордый",
+    "example": "Mum is proud of my picture.",
+    "topic": "emotions",
+    "emoji": "🥇"
+  },
+  {
+    "en": "ill",
+    "ipa": "ɪl",
+    "ru": "больной",
+    "example": "I am ill, so I stay at home.",
+    "topic": "emotions",
+    "emoji": "🤒"
+  },
+  {
+    "en": "well",
+    "ipa": "wel",
+    "ru": "хорошо себя чувствующий",
+    "example": "Are you well today?",
+    "topic": "emotions",
+    "emoji": "🙂"
+  },
+  {
+    "en": "fine",
+    "ipa": "faɪn",
+    "ru": "хорошо; в порядке",
+    "example": "I am fine, thank you.",
+    "topic": "emotions",
+    "emoji": "😊"
+  },
+  {
+    "en": "sleepy",
+    "ipa": "ˈsliːpi",
+    "ru": "сонный",
+    "example": "The kitten is sleepy.",
+    "topic": "emotions",
+    "emoji": "🥱"
+  },
+  {
+    "en": "tall",
+    "ipa": "tɔːl",
+    "ru": "высокий",
+    "example": "My sister is tall.",
+    "topic": "appearance",
+    "emoji": "📏"
+  },
+  {
+    "en": "short",
+    "ipa": "ʃɔːt",
+    "ru": "низкий; невысокий",
+    "example": "The short boy is my friend.",
+    "topic": "appearance",
+    "emoji": "🧍"
+  },
+  {
+    "en": "young",
+    "ipa": "jʌŋ",
+    "ru": "молодой; юный",
+    "example": "Our young cat likes to play.",
+    "topic": "appearance",
+    "emoji": "🧒"
+  },
+  {
+    "en": "handsome",
+    "ipa": "ˈhænsəm",
+    "ru": "красивый; привлекательный (о мужчине)",
+    "example": "The handsome prince rides a horse.",
+    "topic": "appearance",
+    "emoji": "🤴"
+  },
+  {
+    "en": "pretty",
+    "ipa": "ˈprɪti",
+    "ru": "симпатичный; хорошенький",
+    "example": "She has a pretty hat.",
+    "topic": "appearance",
+    "emoji": "🌷"
+  },
+  {
+    "en": "curly hair",
+    "ipa": "ˈkɜːli heə",
+    "ru": "кудрявые волосы",
+    "example": "My friend has curly hair.",
+    "topic": "appearance",
+    "emoji": "🌀"
+  },
+  {
+    "en": "straight hair",
+    "ipa": "streɪt heə",
+    "ru": "прямые волосы",
+    "example": "Anna has long, straight hair.",
+    "topic": "appearance",
+    "emoji": "💇"
+  },
+  {
+    "en": "long hair",
+    "ipa": "lɒŋ heə",
+    "ru": "длинные волосы",
+    "example": "He has long hair.",
+    "topic": "appearance",
+    "emoji": "💇"
+  },
+  {
+    "en": "short hair",
+    "ipa": "ʃɔːt heə",
+    "ru": "короткие волосы",
+    "example": "My dad has short hair.",
+    "topic": "appearance",
+    "emoji": "💇‍♂️"
+  },
+  {
+    "en": "kind",
+    "ipa": "kaɪnd",
+    "ru": "добрый",
+    "example": "Our teacher is kind.",
+    "topic": "appearance",
+    "emoji": "💛"
+  },
+  {
+    "en": "friendly",
+    "ipa": "ˈfrendli",
+    "ru": "дружелюбный",
+    "example": "The new pupil is friendly.",
+    "topic": "appearance",
+    "emoji": "🤝"
+  },
+  {
+    "en": "shy",
+    "ipa": "ʃaɪ",
+    "ru": "застенчивый",
+    "example": "The shy girl smiles at me.",
+    "topic": "appearance",
+    "emoji": "😊"
+  },
+  {
+    "en": "clever",
+    "ipa": "ˈklevə",
+    "ru": "умный; сообразительный",
+    "example": "The clever fox finds the way home.",
+    "topic": "appearance",
+    "emoji": "🦊"
+  },
+  {
+    "en": "brave",
+    "ipa": "breɪv",
+    "ru": "смелый",
+    "example": "The brave girl helps her friend.",
+    "topic": "appearance",
+    "emoji": "🦸"
+  },
+  {
+    "en": "hello",
+    "ipa": "həˈləʊ",
+    "ru": "здравствуй; здравствуйте",
+    "example": "Hello, Sam! How are you?",
+    "topic": "greetings",
+    "emoji": "👋"
+  },
+  {
+    "en": "hi",
+    "ipa": "haɪ",
+    "ru": "привет",
+    "example": "Hi, Ben! Come and play.",
+    "topic": "greetings",
+    "emoji": "🙋"
+  },
+  {
+    "en": "goodbye",
+    "ipa": "ˌɡʊdˈbaɪ",
+    "ru": "до свидания",
+    "example": "Goodbye, see you tomorrow!",
+    "topic": "greetings",
+    "emoji": "👋"
+  },
+  {
+    "en": "bye",
+    "ipa": "baɪ",
+    "ru": "пока",
+    "example": "Bye, Kate! Have a nice day.",
+    "topic": "greetings",
+    "emoji": "👋"
+  },
+  {
+    "en": "see you",
+    "ipa": "ˈsiː juː",
+    "ru": "до встречи; увидимся",
+    "example": "See you after school!",
+    "topic": "greetings",
+    "emoji": "👋"
+  },
+  {
+    "en": "good morning",
+    "ipa": "ɡʊd ˈmɔːnɪŋ",
+    "ru": "доброе утро",
+    "example": "Good morning, Miss Green.",
+    "topic": "greetings",
+    "emoji": "🌞"
+  },
+  {
+    "en": "good afternoon",
+    "ipa": "ɡʊd ˌɑːftəˈnuːn",
+    "ru": "добрый день",
+    "example": "Good afternoon, Mr Jones.",
+    "topic": "greetings",
+    "emoji": "☀️"
+  },
+  {
+    "en": "good evening",
+    "ipa": "ɡʊd ˈiːvnɪŋ",
+    "ru": "добрый вечер",
+    "example": "Good evening, Grandma.",
+    "topic": "greetings",
+    "emoji": "🌆"
+  },
+  {
+    "en": "good night",
+    "ipa": "ɡʊd ˈnaɪt",
+    "ru": "спокойной ночи",
+    "example": "Good night, Dad. See you in the morning.",
+    "topic": "greetings",
+    "emoji": "🌙"
+  },
+  {
+    "en": "welcome",
+    "ipa": "ˈwelkəm",
+    "ru": "добро пожаловать",
+    "example": "Welcome to our class!",
+    "topic": "greetings",
+    "emoji": "🏫"
+  },
+  {
+    "en": "thank you",
+    "ipa": "ˈθæŋk juː",
+    "ru": "спасибо",
+    "example": "Thank you for the lovely card.",
+    "topic": "greetings",
+    "emoji": "🙏"
+  },
+  {
+    "en": "please",
+    "ipa": "pliːz",
+    "ru": "пожалуйста (в просьбе)",
+    "example": "Please, sit next to me.",
+    "topic": "greetings",
+    "emoji": "😊"
+  },
+  {
+    "en": "sorry",
+    "ipa": "ˈsɒri",
+    "ru": "прости; простите",
+    "example": "Sorry, I am late.",
+    "topic": "greetings",
+    "emoji": "🙇"
+  },
+  {
+    "en": "nice to meet you",
+    "ipa": "ˌnaɪs tə ˈmiːt juː",
+    "ru": "приятно познакомиться",
+    "example": "I am Alex. Nice to meet you!",
+    "topic": "greetings",
+    "emoji": "🤝"
+  },
+  {
+    "en": "what",
+    "ipa": "wɒt",
+    "ru": "что; какой",
+    "example": "What is in your bag?",
+    "topic": "question-words",
+    "emoji": "❓"
+  },
+  {
+    "en": "where",
+    "ipa": "weə",
+    "ru": "где; куда",
+    "example": "Where is my red pencil?",
+    "topic": "question-words",
+    "emoji": "📍"
+  },
+  {
+    "en": "when",
+    "ipa": "wen",
+    "ru": "когда",
+    "example": "When is your birthday?",
+    "topic": "question-words",
+    "emoji": "📅"
+  },
+  {
+    "en": "who",
+    "ipa": "huː",
+    "ru": "кто",
+    "example": "Who is your best friend?",
+    "topic": "question-words",
+    "emoji": "👤"
+  },
+  {
+    "en": "why",
+    "ipa": "waɪ",
+    "ru": "почему",
+    "example": "Why is the sky blue?",
+    "topic": "question-words",
+    "emoji": "🤔"
+  },
+  {
+    "en": "how",
+    "ipa": "haʊ",
+    "ru": "как",
+    "example": "How do you spell your name?",
+    "topic": "question-words",
+    "emoji": "🗣️"
+  },
+  {
+    "en": "which",
+    "ipa": "wɪtʃ",
+    "ru": "который; какой из",
+    "example": "Which book do you like?",
+    "topic": "question-words",
+    "emoji": "📚"
+  },
+  {
+    "en": "whose",
+    "ipa": "huːz",
+    "ru": "чей",
+    "example": "Whose coat is this?",
+    "topic": "question-words",
+    "emoji": "🧥"
+  },
+  {
+    "en": "how many",
+    "ipa": "haʊ ˈmeni",
+    "ru": "сколько (с исчисляемыми предметами)",
+    "example": "How many apples can you see?",
+    "topic": "question-words",
+    "emoji": "🍎"
+  },
+  {
+    "en": "how much",
+    "ipa": "haʊ mʌtʃ",
+    "ru": "сколько (о количестве или цене)",
+    "example": "How much is this toy?",
+    "topic": "question-words",
+    "emoji": "💷"
+  },
+  {
+    "en": "how old",
+    "ipa": "haʊ əʊld",
+    "ru": "сколько лет",
+    "example": "How old is your brother?",
+    "topic": "question-words",
+    "emoji": "🎂"
+  },
+  {
+    "en": "what time",
+    "ipa": "wɒt taɪm",
+    "ru": "который час; во сколько",
+    "example": "What time is lunch?",
+    "topic": "question-words",
+    "emoji": "🕒"
+  },
+  {
+    "en": "what colour",
+    "ipa": "wɒt ˈkʌlə",
+    "ru": "какого цвета",
+    "example": "What colour is your bike?",
+    "topic": "question-words",
+    "emoji": "🎨"
+  },
+  {
+    "en": "what day",
+    "ipa": "wɒt deɪ",
+    "ru": "какой день",
+    "example": "What day is it today?",
+    "topic": "question-words",
+    "emoji": "📆"
   }
 ];
 const TOPICS = [
@@ -2221,11 +2757,39 @@ const TOPICS = [
         "title": "Дни недели"
       }
     ]
+  },
+  {
+    "id": "emotions",
+    "title": "Эмоции и состояния"
+  },
+  {
+    "id": "appearance",
+    "title": "Внешность и характер"
+  },
+  {
+    "id": "greetings",
+    "title": "Знакомство и общение"
+  },
+  {
+    "id": "question-words",
+    "title": "Вопросительные слова"
   }
 ];
 const CURRICULUM = {
   "version": 1,
   "sections": [
+    {
+      "id": "family-tree",
+      "title": "Семья Лили",
+      "icon": "🌳",
+      "description": "Семейное дерево, рассказы и игры про родственников."
+    },
+    {
+      "id": "to-be",
+      "title": "Глагол to be",
+      "icon": "🧑‍🏫",
+      "description": "Учимся говорить, кто мы, какие мы и где находимся."
+    },
     {
       "id": "sounds",
       "title": "Звуки и чтение слов",
@@ -11469,12 +12033,12 @@ const CURRICULUM = {
     },
     {
       "id": "be",
-      "section": "grammar",
-      "title": "Am, is и are",
-      "description": "Кто это, какой он и где находится.",
+      "section": "to-be",
+      "title": "Выбираем am, is, are",
+      "description": "Подбираем форму глагола to be к местоимению или предмету.",
       "rules": [
-        "I am; he/she/it is; you/we/they are. В английском эти слова нужны там, где в русском их часто нет: The cat is small — Кошка маленькая.",
-        "С одним названным предметом используем is, с несколькими — are."
+        "I am; he, she, it is; you, we, they are. С одним предметом говорим is, с несколькими — are.",
+        "В английском предложении to be нужен даже там, где в русском мы его не произносим: I am happy — Я рада."
       ],
       "examples": [
         {
@@ -11512,7 +12076,7 @@ const CURRICULUM = {
           ],
           "correct": 1,
           "complete": "I am happy.",
-          "explanation": "I am; he/she/it is; you/we/they are. С одним предметом — is, с несколькими — are.",
+          "explanation": "Когда говоришь о себе, используй I am. I am happy.",
           "id": "be-01",
           "moduleId": "be",
           "skills": [
@@ -11544,13 +12108,15 @@ const CURRICULUM = {
           ],
           "correct": 1,
           "complete": "You are kind.",
-          "explanation": "I am; he/she/it is; you/we/they are. С одним предметом — is, с несколькими — are.",
+          "explanation": "Со словом you всегда ставим are. You are kind.",
           "id": "be-02",
           "moduleId": "be",
           "skills": [
             "be"
           ],
-          "themes": [],
+          "themes": [
+            "appearance"
+          ],
           "difficulty": 2
         },
         {
@@ -11574,7 +12140,7 @@ const CURRICULUM = {
           ],
           "correct": 1,
           "complete": "He is a boy.",
-          "explanation": "I am; he/she/it is; you/we/they are. С одним предметом — is, с несколькими — are.",
+          "explanation": "He — здесь речь об одном, поэтому is. He is a boy.",
           "id": "be-03",
           "moduleId": "be",
           "skills": [
@@ -11606,7 +12172,7 @@ const CURRICULUM = {
           ],
           "correct": 1,
           "complete": "She is a girl.",
-          "explanation": "I am; he/she/it is; you/we/they are. С одним предметом — is, с несколькими — are.",
+          "explanation": "She — здесь речь об одном, поэтому is. She is a girl.",
           "id": "be-04",
           "moduleId": "be",
           "skills": [
@@ -11638,7 +12204,7 @@ const CURRICULUM = {
           ],
           "correct": 0,
           "complete": "It is a cat.",
-          "explanation": "I am; he/she/it is; you/we/they are. С одним предметом — is, с несколькими — are.",
+          "explanation": "It — здесь речь об одном, поэтому is. It is a cat.",
           "id": "be-05",
           "moduleId": "be",
           "skills": [
@@ -11670,7 +12236,7 @@ const CURRICULUM = {
           ],
           "correct": 1,
           "complete": "We are friends.",
-          "explanation": "I am; he/she/it is; you/we/they are. С одним предметом — is, с несколькими — are.",
+          "explanation": "Мы — это несколько человек. Говорим we are. We are friends.",
           "id": "be-06",
           "moduleId": "be",
           "skills": [
@@ -11700,7 +12266,7 @@ const CURRICULUM = {
           ],
           "correct": 0,
           "complete": "They are at school.",
-          "explanation": "I am; he/she/it is; you/we/they are. С одним предметом — is, с несколькими — are.",
+          "explanation": "С they употребляем are. They are at school.",
           "id": "be-07",
           "moduleId": "be",
           "skills": [
@@ -11732,7 +12298,7 @@ const CURRICULUM = {
           ],
           "correct": 2,
           "complete": "The book is new.",
-          "explanation": "I am; he/she/it is; you/we/they are. С одним предметом — is, с несколькими — are.",
+          "explanation": "The book — здесь речь об одном, поэтому is. The book is new.",
           "id": "be-08",
           "moduleId": "be",
           "skills": [
@@ -11765,7 +12331,7 @@ const CURRICULUM = {
           ],
           "correct": 1,
           "complete": "The cats are small.",
-          "explanation": "I am; he/she/it is; you/we/they are. С одним предметом — is, с несколькими — are.",
+          "explanation": "The cats — их несколько, поэтому are. The cats are small.",
           "id": "be-09",
           "moduleId": "be",
           "skills": [
@@ -11797,7 +12363,7 @@ const CURRICULUM = {
           ],
           "correct": 0,
           "complete": "My mother is a doctor.",
-          "explanation": "I am; he/she/it is; you/we/they are. С одним предметом — is, с несколькими — are.",
+          "explanation": "My mother — здесь речь об одном, поэтому is. My mother is a doctor.",
           "id": "be-10",
           "moduleId": "be",
           "skills": [
@@ -11830,7 +12396,7 @@ const CURRICULUM = {
           ],
           "correct": 0,
           "complete": "I am at home.",
-          "explanation": "I am; he/she/it is; you/we/they are. С одним предметом — is, с несколькими — are.",
+          "explanation": "Когда говоришь о себе, используй I am. I am at home.",
           "id": "be-11",
           "moduleId": "be",
           "skills": [
@@ -11860,7 +12426,7 @@ const CURRICULUM = {
           ],
           "correct": 2,
           "complete": "You are ready.",
-          "explanation": "I am; he/she/it is; you/we/they are. С одним предметом — is, с несколькими — are.",
+          "explanation": "Со словом you всегда ставим are. You are ready.",
           "id": "be-12",
           "moduleId": "be",
           "skills": [
@@ -11895,7 +12461,7 @@ const CURRICULUM = {
           ],
           "correct": 0,
           "complete": "I am happy today.",
-          "explanation": "I am; he/she/it is; you/we/they are.",
+          "explanation": "Когда говоришь о себе, используй I am. I am happy today.",
           "id": "be-check-01",
           "moduleId": "be",
           "skills": [
@@ -11926,7 +12492,7 @@ const CURRICULUM = {
           ],
           "correct": 0,
           "complete": "You are kind today.",
-          "explanation": "I am; he/she/it is; you/we/they are.",
+          "explanation": "Со словом you всегда ставим are. You are kind today.",
           "id": "be-check-02",
           "moduleId": "be",
           "skills": [
@@ -11957,7 +12523,7 @@ const CURRICULUM = {
           ],
           "correct": 1,
           "complete": "He is ready today.",
-          "explanation": "I am; he/she/it is; you/we/they are.",
+          "explanation": "He — здесь речь об одном, поэтому is. He is ready today.",
           "id": "be-check-03",
           "moduleId": "be",
           "skills": [
@@ -11988,7 +12554,7 @@ const CURRICULUM = {
           ],
           "correct": 0,
           "complete": "She is tired today.",
-          "explanation": "I am; he/she/it is; you/we/they are.",
+          "explanation": "She — здесь речь об одном, поэтому is. She is tired today.",
           "id": "be-check-04",
           "moduleId": "be",
           "skills": [
@@ -12019,7 +12585,7 @@ const CURRICULUM = {
           ],
           "correct": 2,
           "complete": "We are at school today.",
-          "explanation": "I am; he/she/it is; you/we/they are.",
+          "explanation": "Мы — это несколько человек. Говорим we are. We are at school today.",
           "id": "be-check-05",
           "moduleId": "be",
           "skills": [
@@ -12050,7 +12616,7 @@ const CURRICULUM = {
           ],
           "correct": 2,
           "complete": "They are at home today.",
-          "explanation": "I am; he/she/it is; you/we/they are.",
+          "explanation": "С they употребляем are. They are at home today.",
           "id": "be-check-06",
           "moduleId": "be",
           "skills": [
@@ -12081,7 +12647,7 @@ const CURRICULUM = {
           ],
           "correct": 0,
           "complete": "The rabbit is happy today.",
-          "explanation": "I am; he/she/it is; you/we/they are.",
+          "explanation": "The rabbit — здесь речь об одном, поэтому is. The rabbit is happy today.",
           "id": "be-check-07",
           "moduleId": "be",
           "skills": [
@@ -12112,7 +12678,7 @@ const CURRICULUM = {
           ],
           "correct": 1,
           "complete": "The birds are kind today.",
-          "explanation": "I am; he/she/it is; you/we/they are.",
+          "explanation": "The birds — их несколько, поэтому are. The birds are kind today.",
           "id": "be-check-08",
           "moduleId": "be",
           "skills": [
@@ -12143,7 +12709,7 @@ const CURRICULUM = {
           ],
           "correct": 1,
           "complete": "My father is ready today.",
-          "explanation": "I am; he/she/it is; you/we/they are.",
+          "explanation": "My father — здесь речь об одном, поэтому is. My father is ready today.",
           "id": "be-check-09",
           "moduleId": "be",
           "skills": [
@@ -12174,7 +12740,7 @@ const CURRICULUM = {
           ],
           "correct": 1,
           "complete": "My friends are tired today.",
-          "explanation": "I am; he/she/it is; you/we/they are.",
+          "explanation": "My friends — их несколько, поэтому are. My friends are tired today.",
           "id": "be-check-10",
           "moduleId": "be",
           "skills": [
@@ -12205,7 +12771,7 @@ const CURRICULUM = {
           ],
           "correct": 0,
           "complete": "Kate is at school today.",
-          "explanation": "I am; he/she/it is; you/we/they are.",
+          "explanation": "Kate — здесь речь об одном, поэтому is. Kate is at school today.",
           "id": "be-check-11",
           "moduleId": "be",
           "skills": [
@@ -12236,7 +12802,7 @@ const CURRICULUM = {
           ],
           "correct": 0,
           "complete": "Ben and Kate are at home today.",
-          "explanation": "I am; he/she/it is; you/we/they are.",
+          "explanation": "Ben and Kate — их несколько, поэтому are. Ben and Kate are at home today.",
           "id": "be-check-12",
           "moduleId": "be",
           "skills": [
@@ -12665,7 +13231,7 @@ const CURRICULUM = {
           "kind": "choice",
           "prompt": "Вставь слово вместо пропуска.",
           "stimulus": "I ___ a pencil.",
-          "ru": "Кто-то имеет этот предмет.",
+          "ru": "Выбери форму глагола have.",
           "choices": [
             {
               "text": "has",
@@ -12696,7 +13262,7 @@ const CURRICULUM = {
           "kind": "choice",
           "prompt": "Вставь слово вместо пропуска.",
           "stimulus": "You ___ a ruler.",
-          "ru": "Кто-то имеет этот предмет.",
+          "ru": "Выбери форму глагола have.",
           "choices": [
             {
               "text": "have",
@@ -12727,7 +13293,7 @@ const CURRICULUM = {
           "kind": "choice",
           "prompt": "Вставь слово вместо пропуска.",
           "stimulus": "He ___ a rabbit.",
-          "ru": "Кто-то имеет этот предмет.",
+          "ru": "Выбери форму глагола have.",
           "choices": [
             {
               "text": "has",
@@ -12758,7 +13324,7 @@ const CURRICULUM = {
           "kind": "choice",
           "prompt": "Вставь слово вместо пропуска.",
           "stimulus": "She ___ a bird.",
-          "ru": "Кто-то имеет этот предмет.",
+          "ru": "Выбери форму глагола have.",
           "choices": [
             {
               "text": "have",
@@ -12788,8 +13354,8 @@ const CURRICULUM = {
         {
           "kind": "choice",
           "prompt": "Вставь слово вместо пропуска.",
-          "stimulus": "We ___ a table.",
-          "ru": "Кто-то имеет этот предмет.",
+          "stimulus": "We ___ a big garden.",
+          "ru": "Выбери форму глагола have.",
           "choices": [
             {
               "text": "have",
@@ -12805,7 +13371,7 @@ const CURRICULUM = {
             }
           ],
           "correct": 0,
-          "complete": "We have a table.",
+          "complete": "We have a big garden.",
           "explanation": "I/you/we/they have; he/she/it has.",
           "id": "have-check-05",
           "moduleId": "have",
@@ -12819,8 +13385,8 @@ const CURRICULUM = {
         {
           "kind": "choice",
           "prompt": "Вставь слово вместо пропуска.",
-          "stimulus": "They ___ a nurse.",
-          "ru": "Кто-то имеет этот предмет.",
+          "stimulus": "They ___ two cats.",
+          "ru": "Выбери форму глагола have.",
           "choices": [
             {
               "text": "have",
@@ -12836,7 +13402,7 @@ const CURRICULUM = {
             }
           ],
           "correct": 0,
-          "complete": "They have a nurse.",
+          "complete": "They have two cats.",
           "explanation": "I/you/we/they have; he/she/it has.",
           "id": "have-check-06",
           "moduleId": "have",
@@ -12850,8 +13416,8 @@ const CURRICULUM = {
         {
           "kind": "choice",
           "prompt": "Вставь слово вместо пропуска.",
-          "stimulus": "The rabbit ___ an eye.",
-          "ru": "Кто-то имеет этот предмет.",
+          "stimulus": "The rabbit ___ long ears.",
+          "ru": "Выбери форму глагола have.",
           "choices": [
             {
               "text": "is",
@@ -12867,7 +13433,7 @@ const CURRICULUM = {
             }
           ],
           "correct": 2,
-          "complete": "The rabbit has an eye.",
+          "complete": "The rabbit has long ears.",
           "explanation": "I/you/we/they have; he/she/it has.",
           "id": "have-check-07",
           "moduleId": "have",
@@ -12881,8 +13447,8 @@ const CURRICULUM = {
         {
           "kind": "choice",
           "prompt": "Вставь слово вместо пропуска.",
-          "stimulus": "The birds ___ an ear.",
-          "ru": "Кто-то имеет этот предмет.",
+          "stimulus": "The birds ___ wings.",
+          "ru": "Выбери форму глагола have.",
           "choices": [
             {
               "text": "is",
@@ -12898,7 +13464,7 @@ const CURRICULUM = {
             }
           ],
           "correct": 1,
-          "complete": "The birds have an ear.",
+          "complete": "The birds have wings.",
           "explanation": "I/you/we/they have; he/she/it has.",
           "id": "have-check-08",
           "moduleId": "have",
@@ -12913,7 +13479,7 @@ const CURRICULUM = {
           "kind": "choice",
           "prompt": "Вставь слово вместо пропуска.",
           "stimulus": "My father ___ an umbrella.",
-          "ru": "Кто-то имеет этот предмет.",
+          "ru": "Выбери форму глагола have.",
           "choices": [
             {
               "text": "is",
@@ -12943,8 +13509,8 @@ const CURRICULUM = {
         {
           "kind": "choice",
           "prompt": "Вставь слово вместо пропуска.",
-          "stimulus": "My friends ___ an owl.",
-          "ru": "Кто-то имеет этот предмет.",
+          "stimulus": "My friends ___ a tent.",
+          "ru": "Выбери форму глагола have.",
           "choices": [
             {
               "text": "is",
@@ -12960,7 +13526,7 @@ const CURRICULUM = {
             }
           ],
           "correct": 1,
-          "complete": "My friends have an owl.",
+          "complete": "My friends have a tent.",
           "explanation": "I/you/we/they have; he/she/it has.",
           "id": "have-check-10",
           "moduleId": "have",
@@ -12974,8 +13540,8 @@ const CURRICULUM = {
         {
           "kind": "choice",
           "prompt": "Вставь слово вместо пропуска.",
-          "stimulus": "Kate ___ an ant.",
-          "ru": "Кто-то имеет этот предмет.",
+          "stimulus": "Kate ___ a red bike.",
+          "ru": "Выбери форму глагола have.",
           "choices": [
             {
               "text": "have",
@@ -12991,7 +13557,7 @@ const CURRICULUM = {
             }
           ],
           "correct": 2,
-          "complete": "Kate has an ant.",
+          "complete": "Kate has a red bike.",
           "explanation": "I/you/we/they have; he/she/it has.",
           "id": "have-check-11",
           "moduleId": "have",
@@ -13005,8 +13571,8 @@ const CURRICULUM = {
         {
           "kind": "choice",
           "prompt": "Вставь слово вместо пропуска.",
-          "stimulus": "Ben and Kate ___ an actor.",
-          "ru": "Кто-то имеет этот предмет.",
+          "stimulus": "Ben and Kate ___ a little sister.",
+          "ru": "Выбери форму глагола have.",
           "choices": [
             {
               "text": "has",
@@ -13022,7 +13588,7 @@ const CURRICULUM = {
             }
           ],
           "correct": 2,
-          "complete": "Ben and Kate have an actor.",
+          "complete": "Ben and Kate have a little sister.",
           "explanation": "I/you/we/they have; he/she/it has.",
           "id": "have-check-12",
           "moduleId": "have",
@@ -21818,7 +22384,9 @@ const CURRICULUM = {
           "skills": [
             "negatives"
           ],
-          "themes": [],
+          "themes": [
+            "emotions"
+          ],
           "explanation": "После am/is/are ставим not. Для can используем cannot, короткая форма — can’t.",
           "difficulty": 2,
           "acceptedAnswers": [
@@ -25729,7 +26297,9 @@ const CURRICULUM = {
           "skills": [
             "dialogues"
           ],
-          "themes": [],
+          "themes": [
+            "question-words"
+          ],
           "difficulty": 2
         },
         {
@@ -25762,7 +26332,8 @@ const CURRICULUM = {
             "dialogues"
           ],
           "themes": [
-            "qualities"
+            "qualities",
+            "question-words"
           ],
           "difficulty": 2
         },
@@ -25865,7 +26436,8 @@ const CURRICULUM = {
             "dialogues"
           ],
           "themes": [
-            "backpack"
+            "backpack",
+            "question-words"
           ],
           "difficulty": 2
         },
@@ -25900,7 +26472,8 @@ const CURRICULUM = {
           ],
           "themes": [
             "backpack",
-            "home"
+            "home",
+            "question-words"
           ],
           "difficulty": 2
         },
@@ -25970,7 +26543,8 @@ const CURRICULUM = {
           ],
           "themes": [
             "family",
-            "professions"
+            "professions",
+            "question-words"
           ],
           "difficulty": 2
         },
@@ -26004,7 +26578,8 @@ const CURRICULUM = {
             "dialogues"
           ],
           "themes": [
-            "backpack"
+            "backpack",
+            "question-words"
           ],
           "difficulty": 2
         },
@@ -26038,7 +26613,8 @@ const CURRICULUM = {
             "dialogues"
           ],
           "themes": [
-            "home"
+            "home",
+            "question-words"
           ],
           "difficulty": 2
         },
@@ -26107,7 +26683,8 @@ const CURRICULUM = {
             "dialogues"
           ],
           "themes": [
-            "home"
+            "home",
+            "question-words"
           ],
           "difficulty": 2
         }
@@ -39134,6 +39711,10384 @@ const CURRICULUM = {
       "prerequisites": [],
       "practiceOnly": true,
       "assessmentTasks": []
+    },
+    {
+      "id": "be-family",
+      "section": "to-be",
+      "title": "Говорим о семье",
+      "description": "Называем членов семьи и рассказываем о них.",
+      "rules": [
+        "He — он; she — она. My mother — моя мама, my father — мой папа."
+      ],
+      "examples": [
+        {
+          "en": "My mother is kind.",
+          "ru": "Моя мама добрая."
+        },
+        {
+          "en": "We are a family.",
+          "ru": "Мы семья."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "be-family-01",
+          "moduleId": "be-family",
+          "skills": [
+            "be-family"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери форму глагола.",
+          "stimulus": "My mother ___ kind.",
+          "explanation": "My mother — один человек, поэтому is.",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-family-02",
+          "moduleId": "be-family",
+          "skills": [
+            "be-family"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери форму.",
+          "stimulus": "My father ___ at home.",
+          "explanation": "My father — один человек, поэтому is.",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-family-03",
+          "moduleId": "be-family",
+          "skills": [
+            "be-family"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу о маме.",
+          "stimulus": "",
+          "explanation": "Сначала назови человека, затем is и описание.",
+          "audioOnly": false,
+          "ru": "Моя мама счастлива.",
+          "answer": [
+            "My",
+            "mother",
+            "is",
+            "happy"
+          ],
+          "tokens": [
+            "happy",
+            "is",
+            "mother",
+            "My"
+          ],
+          "complete": "My mother is happy.",
+          "acceptedAnswers": [
+            [
+              "My",
+              "mother",
+              "is",
+              "happy"
+            ]
+          ]
+        },
+        {
+          "id": "be-family-04",
+          "moduleId": "be-family",
+          "skills": [
+            "be-family"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Послушай и выбери услышанное слово.",
+          "stimulus": "",
+          "explanation": "В записи звучит mother.",
+          "speech": "My mother is nice.",
+          "audioOnly": true,
+          "choices": [
+            {
+              "text": "mother",
+              "lang": "en"
+            },
+            {
+              "text": "father",
+              "lang": "en"
+            },
+            {
+              "text": "sister",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-family-05",
+          "moduleId": "be-family",
+          "skills": [
+            "be-family"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Допиши фразу о папе.",
+          "stimulus": "My father ___ tall.",
+          "explanation": "С одним человеком используем is.",
+          "acceptedText": [
+            "is"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-family-06",
+          "moduleId": "be-family",
+          "skills": [
+            "be-family"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Исправь ошибку.",
+          "stimulus": "My sister are nice.",
+          "explanation": "My sister — один человек: is.",
+          "choices": [
+            {
+              "text": "My sister is nice.",
+              "lang": "en"
+            },
+            {
+              "text": "My sister am nice.",
+              "lang": "en"
+            },
+            {
+              "text": "My sister are nice.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-family-07",
+          "moduleId": "be-family",
+          "skills": [
+            "be-family"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Скажи, что мы дома.",
+          "stimulus": "",
+          "explanation": "We — это несколько человек: are.",
+          "audioOnly": false,
+          "ru": "Мы дома.",
+          "answer": [
+            "We",
+            "are",
+            "at",
+            "home"
+          ],
+          "tokens": [
+            "home",
+            "at",
+            "are",
+            "We"
+          ],
+          "complete": "We are at home.",
+          "acceptedAnswers": [
+            [
+              "We",
+              "are",
+              "at",
+              "home"
+            ]
+          ]
+        },
+        {
+          "id": "be-family-08",
+          "moduleId": "be-family",
+          "skills": [
+            "be-family"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери форму для брата и сестры.",
+          "stimulus": "My brother and sister ___ happy.",
+          "explanation": "Два человека: are.",
+          "choices": [
+            {
+              "text": "are",
+              "lang": "en"
+            },
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-family-09",
+          "moduleId": "be-family",
+          "skills": [
+            "be-family"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Напиши слово to be.",
+          "stimulus": "My grandmother ___ kind.",
+          "explanation": "My grandmother — один человек.",
+          "acceptedText": [
+            "is"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-family-10",
+          "moduleId": "be-family",
+          "skills": [
+            "be-family"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Послушай и найди форму для семьи.",
+          "stimulus": "",
+          "explanation": "В записи говорится we are.",
+          "speech": "We are a family.",
+          "audioOnly": true,
+          "choices": [
+            {
+              "text": "are",
+              "lang": "en"
+            },
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-family-11",
+          "moduleId": "be-family",
+          "skills": [
+            "be-family"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу о родителях.",
+          "stimulus": "",
+          "explanation": "Parents — это мама и папа вместе, поэтому are.",
+          "audioOnly": false,
+          "ru": "Мои родители хорошие.",
+          "answer": [
+            "My",
+            "parents",
+            "are",
+            "nice"
+          ],
+          "tokens": [
+            "nice",
+            "are",
+            "parents",
+            "My"
+          ],
+          "complete": "My parents are nice.",
+          "acceptedAnswers": [
+            [
+              "My",
+              "parents",
+              "are",
+              "nice"
+            ]
+          ]
+        },
+        {
+          "id": "be-family-12",
+          "moduleId": "be-family",
+          "skills": [
+            "be-family"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери верное предложение.",
+          "stimulus": "My brother ___ seven.",
+          "explanation": "Возраст одного человека: is.",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        }
+      ],
+      "assessmentTasks": [
+        {
+          "id": "be-family-check-01",
+          "moduleId": "be-family",
+          "skills": [
+            "be-family"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери верное предложение.",
+          "stimulus": "My aunt ___ happy.",
+          "explanation": "Aunt — один человек: is.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-family-check-02",
+          "moduleId": "be-family",
+          "skills": [
+            "be-family"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Допиши предложение.",
+          "stimulus": "My cousins ___ at school.",
+          "explanation": "Cousins — несколько человек: are.",
+          "checkOnly": true,
+          "acceptedText": [
+            "are"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-family-check-03",
+          "moduleId": "be-family",
+          "skills": [
+            "be-family"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу о семье.",
+          "stimulus": "",
+          "explanation": "Family здесь одна семья, поэтому is.",
+          "checkOnly": true,
+          "audioOnly": false,
+          "ru": "Моя семья добрая.",
+          "answer": [
+            "My",
+            "family",
+            "is",
+            "kind"
+          ],
+          "tokens": [
+            "kind",
+            "is",
+            "family",
+            "My"
+          ],
+          "complete": "My family is kind.",
+          "acceptedAnswers": [
+            [
+              "My",
+              "family",
+              "is",
+              "kind"
+            ]
+          ]
+        },
+        {
+          "id": "be-family-check-04",
+          "moduleId": "be-family",
+          "skills": [
+            "be-family"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Исправь ошибку.",
+          "stimulus": "My parents is nice.",
+          "explanation": "Parents — несколько человек: are.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "My parents are nice.",
+              "lang": "en"
+            },
+            {
+              "text": "My parents am nice.",
+              "lang": "en"
+            },
+            {
+              "text": "My parents is nice.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-family-check-05",
+          "moduleId": "be-family",
+          "skills": [
+            "be-family"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Послушай и выбери услышанное слово.",
+          "stimulus": "",
+          "explanation": "В записи звучит sister.",
+          "speech": "My sister is eight.",
+          "audioOnly": true,
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "sister",
+              "lang": "en"
+            },
+            {
+              "text": "mother",
+              "lang": "en"
+            },
+            {
+              "text": "father",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-family-check-06",
+          "moduleId": "be-family",
+          "skills": [
+            "be-family"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Заполни пропуск.",
+          "stimulus": "My uncle ___ tall.",
+          "explanation": "Uncle — один человек.",
+          "checkOnly": true,
+          "acceptedText": [
+            "is"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-family-check-07",
+          "moduleId": "be-family",
+          "skills": [
+            "be-family"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери предложение о нас.",
+          "stimulus": "",
+          "explanation": "We требует are.",
+          "checkOnly": true,
+          "audioOnly": false,
+          "ru": "Мы счастливы.",
+          "answer": [
+            "We",
+            "are",
+            "happy"
+          ],
+          "tokens": [
+            "happy",
+            "are",
+            "We"
+          ],
+          "complete": "We are happy.",
+          "acceptedAnswers": [
+            [
+              "We",
+              "are",
+              "happy"
+            ]
+          ]
+        },
+        {
+          "id": "be-family-check-08",
+          "moduleId": "be-family",
+          "skills": [
+            "be-family"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери форму.",
+          "stimulus": "My brothers ___ at home.",
+          "explanation": "Brothers — несколько человек.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "are",
+              "lang": "en"
+            },
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-family-check-09",
+          "moduleId": "be-family",
+          "skills": [
+            "be-family"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Напиши форму to be.",
+          "stimulus": "My grandmother and grandfather ___ nice.",
+          "explanation": "Два человека: are.",
+          "checkOnly": true,
+          "acceptedText": [
+            "are"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-family-check-10",
+          "moduleId": "be-family",
+          "skills": [
+            "be-family"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Найди верную фразу.",
+          "stimulus": "My baby brother ___ one.",
+          "explanation": "Один брат: is.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        }
+      ],
+      "prerequisites": [
+        "be"
+      ]
+    },
+    {
+      "id": "be-age",
+      "section": "to-be",
+      "title": "Называем возраст",
+      "description": "Спрашиваем и говорим, сколько лет человеку.",
+      "rules": [
+        "Возраст по-английски: I am eight. Вопрос: How old are you? — Сколько тебе лет?"
+      ],
+      "examples": [
+        {
+          "en": "I am eight.",
+          "ru": "Мне восемь лет."
+        },
+        {
+          "en": "How old is Ben?",
+          "ru": "Сколько лет Бену?"
+        }
+      ],
+      "tasks": [
+        {
+          "id": "be-age-01",
+          "moduleId": "be-age",
+          "skills": [
+            "be-age"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери слово.",
+          "stimulus": "I ___ seven.",
+          "explanation": "С I употребляем am.",
+          "choices": [
+            {
+              "text": "am",
+              "lang": "en"
+            },
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-age-02",
+          "moduleId": "be-age",
+          "skills": [
+            "be-age"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери ответ о возрасте.",
+          "stimulus": "",
+          "explanation": "Возраст: I am + число.",
+          "audioOnly": false,
+          "ru": "Мне восемь лет.",
+          "answer": [
+            "I",
+            "am",
+            "eight"
+          ],
+          "tokens": [
+            "eight",
+            "am",
+            "I"
+          ],
+          "complete": "I am eight.",
+          "acceptedAnswers": [
+            [
+              "I",
+              "am",
+              "eight"
+            ]
+          ]
+        },
+        {
+          "id": "be-age-03",
+          "moduleId": "be-age",
+          "skills": [
+            "be-age"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Допиши форму.",
+          "stimulus": "You ___ nine.",
+          "explanation": "You требует are.",
+          "acceptedText": [
+            "are"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-age-04",
+          "moduleId": "be-age",
+          "skills": [
+            "be-age"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Как сказать, что Кейт шесть лет?",
+          "stimulus": "Kate ___ six.",
+          "explanation": "Имя одного человека требует is.",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-age-05",
+          "moduleId": "be-age",
+          "skills": [
+            "be-age"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Исправь ошибку.",
+          "stimulus": "He are ten.",
+          "explanation": "С he используем is.",
+          "choices": [
+            {
+              "text": "He is ten.",
+              "lang": "en"
+            },
+            {
+              "text": "He am ten.",
+              "lang": "en"
+            },
+            {
+              "text": "He are ten.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-age-06",
+          "moduleId": "be-age",
+          "skills": [
+            "be-age"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Сколько лет ребёнку в записи?",
+          "stimulus": "",
+          "explanation": "В записи звучит eight.",
+          "speech": "I am eight years old.",
+          "audioOnly": true,
+          "choices": [
+            {
+              "text": "eight",
+              "lang": "en"
+            },
+            {
+              "text": "seven",
+              "lang": "en"
+            },
+            {
+              "text": "nine",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-age-07",
+          "moduleId": "be-age",
+          "skills": [
+            "be-age"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери вопрос.",
+          "stimulus": "",
+          "explanation": "В вопросе How old сначала, затем are you.",
+          "audioOnly": false,
+          "ru": "Сколько тебе лет?",
+          "answer": [
+            "How",
+            "old",
+            "are",
+            "you"
+          ],
+          "tokens": [
+            "you",
+            "are",
+            "old",
+            "How"
+          ],
+          "complete": "How old are you?",
+          "acceptedAnswers": [
+            [
+              "How",
+              "old",
+              "are",
+              "you"
+            ]
+          ]
+        },
+        {
+          "id": "be-age-08",
+          "moduleId": "be-age",
+          "skills": [
+            "be-age"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Ответь одним словом.",
+          "stimulus": "How old is Ben? Ben is nine.",
+          "explanation": "В тексте сказано: Ben is nine.",
+          "acceptedText": [
+            "nine"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-age-09",
+          "moduleId": "be-age",
+          "skills": [
+            "be-age"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери форму для двух детей.",
+          "stimulus": "Ben and Kate ___ seven.",
+          "explanation": "Два имени: are.",
+          "choices": [
+            {
+              "text": "are",
+              "lang": "en"
+            },
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-age-10",
+          "moduleId": "be-age",
+          "skills": [
+            "be-age"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери полную фразу.",
+          "stimulus": "Моей сестре восемь лет.",
+          "explanation": "Один человек: is.",
+          "choices": [
+            {
+              "text": "My sister is eight.",
+              "lang": "en"
+            },
+            {
+              "text": "My sister are eight.",
+              "lang": "en"
+            },
+            {
+              "text": "My sister am eight.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-age-11",
+          "moduleId": "be-age",
+          "skills": [
+            "be-age"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Скажи, что тебе десять.",
+          "stimulus": "",
+          "explanation": "С I используем am.",
+          "audioOnly": false,
+          "ru": "Мне десять лет.",
+          "answer": [
+            "I",
+            "am",
+            "ten"
+          ],
+          "tokens": [
+            "ten",
+            "am",
+            "I"
+          ],
+          "complete": "I am ten.",
+          "acceptedAnswers": [
+            [
+              "I",
+              "am",
+              "ten"
+            ]
+          ]
+        },
+        {
+          "id": "be-age-12",
+          "moduleId": "be-age",
+          "skills": [
+            "be-age"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Напиши слово to be.",
+          "stimulus": "They ___ nine.",
+          "explanation": "They требует are.",
+          "acceptedText": [
+            "are"
+          ],
+          "inputLabel": "Короткий ответ"
+        }
+      ],
+      "assessmentTasks": [
+        {
+          "id": "be-age-check-01",
+          "moduleId": "be-age",
+          "skills": [
+            "be-age"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери форму.",
+          "stimulus": "I ___ six.",
+          "explanation": "С I употребляем am.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "am",
+              "lang": "en"
+            },
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-age-check-02",
+          "moduleId": "be-age",
+          "skills": [
+            "be-age"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Допиши возраст.",
+          "stimulus": "Mia ___ seven.",
+          "explanation": "Одно имя: is.",
+          "checkOnly": true,
+          "acceptedText": [
+            "is"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-age-check-03",
+          "moduleId": "be-age",
+          "skills": [
+            "be-age"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери вопрос о возрасте.",
+          "stimulus": "",
+          "explanation": "С Tom употребляем is.",
+          "checkOnly": true,
+          "audioOnly": false,
+          "ru": "Сколько лет Тому?",
+          "answer": [
+            "How",
+            "old",
+            "is",
+            "Tom"
+          ],
+          "tokens": [
+            "Tom",
+            "is",
+            "old",
+            "How"
+          ],
+          "complete": "How old is Tom?",
+          "acceptedAnswers": [
+            [
+              "How",
+              "old",
+              "is",
+              "Tom"
+            ]
+          ]
+        },
+        {
+          "id": "be-age-check-04",
+          "moduleId": "be-age",
+          "skills": [
+            "be-age"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Исправь ошибку.",
+          "stimulus": "We is eight.",
+          "explanation": "We требует are.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "We are eight.",
+              "lang": "en"
+            },
+            {
+              "text": "We am eight.",
+              "lang": "en"
+            },
+            {
+              "text": "We is eight.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-age-check-05",
+          "moduleId": "be-age",
+          "skills": [
+            "be-age"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Послушай число.",
+          "stimulus": "",
+          "explanation": "В записи звучит ten.",
+          "speech": "I am ten years old.",
+          "audioOnly": true,
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "ten",
+              "lang": "en"
+            },
+            {
+              "text": "eight",
+              "lang": "en"
+            },
+            {
+              "text": "nine",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-age-check-06",
+          "moduleId": "be-age",
+          "skills": [
+            "be-age"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Ответь числом-словом.",
+          "stimulus": "Anna is nine. How old is Anna?",
+          "explanation": "В предложении указано nine.",
+          "checkOnly": true,
+          "acceptedText": [
+            "nine"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-age-check-07",
+          "moduleId": "be-age",
+          "skills": [
+            "be-age"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери предложение.",
+          "stimulus": "",
+          "explanation": "They требует are.",
+          "checkOnly": true,
+          "audioOnly": false,
+          "ru": "Им семь лет.",
+          "answer": [
+            "They",
+            "are",
+            "seven"
+          ],
+          "tokens": [
+            "seven",
+            "are",
+            "They"
+          ],
+          "complete": "They are seven.",
+          "acceptedAnswers": [
+            [
+              "They",
+              "are",
+              "seven"
+            ]
+          ]
+        },
+        {
+          "id": "be-age-check-08",
+          "moduleId": "be-age",
+          "skills": [
+            "be-age"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери верное предложение.",
+          "stimulus": "My brother ___ five.",
+          "explanation": "Один брат: is.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-age-check-09",
+          "moduleId": "be-age",
+          "skills": [
+            "be-age"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Заполни пропуск.",
+          "stimulus": "You ___ eleven.",
+          "explanation": "You требует are.",
+          "checkOnly": true,
+          "acceptedText": [
+            "are"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-age-check-10",
+          "moduleId": "be-age",
+          "skills": [
+            "be-age"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Найди правильную фразу.",
+          "stimulus": "I am eight years old.",
+          "explanation": "С I употребляем am.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "I am eight years old.",
+              "lang": "en"
+            },
+            {
+              "text": "I is eight years old.",
+              "lang": "en"
+            },
+            {
+              "text": "I are eight years old.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        }
+      ],
+      "prerequisites": [
+        "be"
+      ]
+    },
+    {
+      "id": "be-description",
+      "section": "to-be",
+      "title": "Описываем людей и предметы",
+      "description": "Говорим, какой человек, предмет или животное.",
+      "rules": [
+        "С одним человеком, животным или предметом используем is: The cat is small. С we/they — are."
+      ],
+      "examples": [
+        {
+          "en": "I am happy.",
+          "ru": "Я рада."
+        },
+        {
+          "en": "The cats are small.",
+          "ru": "Кошки маленькие."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "be-description-01",
+          "moduleId": "be-description",
+          "skills": [
+            "be-description"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери форму to be.",
+          "stimulus": "I ___ happy.",
+          "explanation": "I требует am.",
+          "choices": [
+            {
+              "text": "am",
+              "lang": "en"
+            },
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-description-02",
+          "moduleId": "be-description",
+          "skills": [
+            "be-description"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу.",
+          "stimulus": "",
+          "explanation": "You + are.",
+          "audioOnly": false,
+          "ru": "Ты добрый.",
+          "answer": [
+            "You",
+            "are",
+            "kind"
+          ],
+          "tokens": [
+            "kind",
+            "are",
+            "You"
+          ],
+          "complete": "You are kind.",
+          "acceptedAnswers": [
+            [
+              "You",
+              "are",
+              "kind"
+            ]
+          ]
+        },
+        {
+          "id": "be-description-03",
+          "moduleId": "be-description",
+          "skills": [
+            "be-description"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь форму to be.",
+          "stimulus": "He ___ tall.",
+          "explanation": "He требует is.",
+          "acceptedText": [
+            "is"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-description-04",
+          "moduleId": "be-description",
+          "skills": [
+            "be-description"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери форму to be.",
+          "stimulus": "She ___ nice.",
+          "explanation": "She требует is.",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-description-05",
+          "moduleId": "be-description",
+          "skills": [
+            "be-description"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу.",
+          "stimulus": "",
+          "explanation": "It + is.",
+          "audioOnly": false,
+          "ru": "Оно маленькое.",
+          "answer": [
+            "It",
+            "is",
+            "small"
+          ],
+          "tokens": [
+            "small",
+            "is",
+            "It"
+          ],
+          "complete": "It is small.",
+          "acceptedAnswers": [
+            [
+              "It",
+              "is",
+              "small"
+            ]
+          ]
+        },
+        {
+          "id": "be-description-06",
+          "moduleId": "be-description",
+          "skills": [
+            "be-description"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь форму to be.",
+          "stimulus": "We ___ happy.",
+          "explanation": "We требует are.",
+          "acceptedText": [
+            "are"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-description-07",
+          "moduleId": "be-description",
+          "skills": [
+            "be-description"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери форму to be.",
+          "stimulus": "They ___ funny.",
+          "explanation": "They требует are.",
+          "choices": [
+            {
+              "text": "are",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            },
+            {
+              "text": "is",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-description-08",
+          "moduleId": "be-description",
+          "skills": [
+            "be-description"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу.",
+          "stimulus": "",
+          "explanation": "The dog + is.",
+          "audioOnly": false,
+          "ru": "Собака коричневая.",
+          "answer": [
+            "The",
+            "dog",
+            "is",
+            "brown"
+          ],
+          "tokens": [
+            "brown",
+            "is",
+            "dog",
+            "The"
+          ],
+          "complete": "The dog is brown.",
+          "acceptedAnswers": [
+            [
+              "The",
+              "dog",
+              "is",
+              "brown"
+            ]
+          ]
+        },
+        {
+          "id": "be-description-09",
+          "moduleId": "be-description",
+          "skills": [
+            "be-description"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь форму to be.",
+          "stimulus": "The cats ___ black.",
+          "explanation": "The cats требует are.",
+          "acceptedText": [
+            "are"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-description-10",
+          "moduleId": "be-description",
+          "skills": [
+            "be-description"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери форму to be.",
+          "stimulus": "My mother ___ kind.",
+          "explanation": "My mother требует is.",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-description-11",
+          "moduleId": "be-description",
+          "skills": [
+            "be-description"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу.",
+          "stimulus": "",
+          "explanation": "My friends + are.",
+          "audioOnly": false,
+          "ru": "Мои друзья хорошие.",
+          "answer": [
+            "My",
+            "friends",
+            "are",
+            "nice"
+          ],
+          "tokens": [
+            "nice",
+            "are",
+            "friends",
+            "My"
+          ],
+          "complete": "My friends are nice.",
+          "acceptedAnswers": [
+            [
+              "My",
+              "friends",
+              "are",
+              "nice"
+            ]
+          ]
+        },
+        {
+          "id": "be-description-12",
+          "moduleId": "be-description",
+          "skills": [
+            "be-description"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь форму to be.",
+          "stimulus": "The book ___ new.",
+          "explanation": "The book требует is.",
+          "acceptedText": [
+            "is"
+          ],
+          "inputLabel": "Короткий ответ"
+        }
+      ],
+      "assessmentTasks": [
+        {
+          "id": "be-description-check-01",
+          "moduleId": "be-description",
+          "skills": [
+            "be-description"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Исправь ошибку.",
+          "stimulus": "The dogs is big.",
+          "explanation": "Несколько собак: are.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "The dogs are big.",
+              "lang": "en"
+            },
+            {
+              "text": "The dogs am big.",
+              "lang": "en"
+            },
+            {
+              "text": "The dogs is big.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-description-check-02",
+          "moduleId": "be-description",
+          "skills": [
+            "be-description"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь форму.",
+          "stimulus": "The bird ___ yellow.",
+          "explanation": "Одна птица: is.",
+          "checkOnly": true,
+          "acceptedText": [
+            "is"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-description-check-03",
+          "moduleId": "be-description",
+          "skills": [
+            "be-description"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери описание.",
+          "stimulus": "",
+          "explanation": "Один человек: is.",
+          "checkOnly": true,
+          "audioOnly": false,
+          "ru": "Мой папа высокий.",
+          "answer": [
+            "My",
+            "father",
+            "is",
+            "tall"
+          ],
+          "tokens": [
+            "tall",
+            "is",
+            "father",
+            "My"
+          ],
+          "complete": "My father is tall.",
+          "acceptedAnswers": [
+            [
+              "My",
+              "father",
+              "is",
+              "tall"
+            ]
+          ]
+        },
+        {
+          "id": "be-description-check-04",
+          "moduleId": "be-description",
+          "skills": [
+            "be-description"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери верно.",
+          "stimulus": "We ___ happy.",
+          "explanation": "We требует are.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "are",
+              "lang": "en"
+            },
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-description-check-05",
+          "moduleId": "be-description",
+          "skills": [
+            "be-description"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Послушай описание.",
+          "stimulus": "",
+          "explanation": "В записи звучит small.",
+          "speech": "The cat is small.",
+          "audioOnly": true,
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "small",
+              "lang": "en"
+            },
+            {
+              "text": "tall",
+              "lang": "en"
+            },
+            {
+              "text": "kind",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-description-check-06",
+          "moduleId": "be-description",
+          "skills": [
+            "be-description"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Допиши.",
+          "stimulus": "I ___ kind.",
+          "explanation": "С I употребляем am.",
+          "checkOnly": true,
+          "acceptedText": [
+            "am"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-description-check-07",
+          "moduleId": "be-description",
+          "skills": [
+            "be-description"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу.",
+          "stimulus": "",
+          "explanation": "They требует are.",
+          "checkOnly": true,
+          "audioOnly": false,
+          "ru": "Они забавные.",
+          "answer": [
+            "They",
+            "are",
+            "funny"
+          ],
+          "tokens": [
+            "funny",
+            "are",
+            "They"
+          ],
+          "complete": "They are funny.",
+          "acceptedAnswers": [
+            [
+              "They",
+              "are",
+              "funny"
+            ]
+          ]
+        },
+        {
+          "id": "be-description-check-08",
+          "moduleId": "be-description",
+          "skills": [
+            "be-description"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Исправь ошибку.",
+          "stimulus": "She are nice.",
+          "explanation": "С she употребляем is.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "She is nice.",
+              "lang": "en"
+            },
+            {
+              "text": "She am nice.",
+              "lang": "en"
+            },
+            {
+              "text": "She are nice.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-description-check-09",
+          "moduleId": "be-description",
+          "skills": [
+            "be-description"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь слово.",
+          "stimulus": "The books ___ new.",
+          "explanation": "Несколько книг: are.",
+          "checkOnly": true,
+          "acceptedText": [
+            "are"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-description-check-10",
+          "moduleId": "be-description",
+          "skills": [
+            "be-description"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери предложение.",
+          "stimulus": "Оно зелёное.",
+          "explanation": "С it употребляем is.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "It is green.",
+              "lang": "en"
+            },
+            {
+              "text": "It are green.",
+              "lang": "en"
+            },
+            {
+              "text": "It am green.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        }
+      ],
+      "prerequisites": [
+        "be"
+      ]
+    },
+    {
+      "id": "be-place",
+      "section": "to-be",
+      "title": "Говорим, где кто находится",
+      "description": "Указываем простые места: дома, в школе и в парке.",
+      "rules": [
+        "Место ставим после формы to be: I am at home. The books are on the table."
+      ],
+      "examples": [
+        {
+          "en": "I am at school.",
+          "ru": "Я в школе."
+        },
+        {
+          "en": "The ball is under the bed.",
+          "ru": "Мяч под кроватью."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "be-place-01",
+          "moduleId": "be-place",
+          "skills": [
+            "be-place"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери форму to be.",
+          "stimulus": "I ___ at home.",
+          "explanation": "I требует am.",
+          "choices": [
+            {
+              "text": "am",
+              "lang": "en"
+            },
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-place-02",
+          "moduleId": "be-place",
+          "skills": [
+            "be-place"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу.",
+          "stimulus": "",
+          "explanation": "You + are.",
+          "audioOnly": false,
+          "ru": "Ты в школе.",
+          "answer": [
+            "You",
+            "are",
+            "at",
+            "school"
+          ],
+          "tokens": [
+            "school",
+            "at",
+            "are",
+            "You"
+          ],
+          "complete": "You are at school.",
+          "acceptedAnswers": [
+            [
+              "You",
+              "are",
+              "at",
+              "school"
+            ]
+          ]
+        },
+        {
+          "id": "be-place-03",
+          "moduleId": "be-place",
+          "skills": [
+            "be-place"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь форму to be.",
+          "stimulus": "He ___ in the park.",
+          "explanation": "He требует is.",
+          "acceptedText": [
+            "is"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-place-04",
+          "moduleId": "be-place",
+          "skills": [
+            "be-place"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери форму to be.",
+          "stimulus": "She ___ at home.",
+          "explanation": "She требует is.",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-place-05",
+          "moduleId": "be-place",
+          "skills": [
+            "be-place"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу.",
+          "stimulus": "",
+          "explanation": "It + is.",
+          "audioOnly": false,
+          "ru": "Оно под кроватью.",
+          "answer": [
+            "It",
+            "is",
+            "under",
+            "the",
+            "bed"
+          ],
+          "tokens": [
+            "bed",
+            "the",
+            "under",
+            "is",
+            "It"
+          ],
+          "complete": "It is under the bed.",
+          "acceptedAnswers": [
+            [
+              "It",
+              "is",
+              "under",
+              "the",
+              "bed"
+            ]
+          ]
+        },
+        {
+          "id": "be-place-06",
+          "moduleId": "be-place",
+          "skills": [
+            "be-place"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь форму to be.",
+          "stimulus": "We ___ in the room.",
+          "explanation": "We требует are.",
+          "acceptedText": [
+            "are"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-place-07",
+          "moduleId": "be-place",
+          "skills": [
+            "be-place"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери форму to be.",
+          "stimulus": "They ___ at school.",
+          "explanation": "They требует are.",
+          "choices": [
+            {
+              "text": "are",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            },
+            {
+              "text": "is",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-place-08",
+          "moduleId": "be-place",
+          "skills": [
+            "be-place"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу.",
+          "stimulus": "",
+          "explanation": "The book + is.",
+          "audioOnly": false,
+          "ru": "Книга на столе.",
+          "answer": [
+            "The",
+            "book",
+            "is",
+            "on",
+            "the",
+            "table"
+          ],
+          "tokens": [
+            "table",
+            "the",
+            "on",
+            "is",
+            "book",
+            "The"
+          ],
+          "complete": "The book is on the table.",
+          "acceptedAnswers": [
+            [
+              "The",
+              "book",
+              "is",
+              "on",
+              "the",
+              "table"
+            ]
+          ]
+        },
+        {
+          "id": "be-place-09",
+          "moduleId": "be-place",
+          "skills": [
+            "be-place"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь форму to be.",
+          "stimulus": "The shoes ___ under the bed.",
+          "explanation": "The shoes требует are.",
+          "acceptedText": [
+            "are"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-place-10",
+          "moduleId": "be-place",
+          "skills": [
+            "be-place"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери форму to be.",
+          "stimulus": "My father ___ at work.",
+          "explanation": "My father требует is.",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-place-11",
+          "moduleId": "be-place",
+          "skills": [
+            "be-place"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу.",
+          "stimulus": "",
+          "explanation": "The cat + is.",
+          "audioOnly": false,
+          "ru": "Кошка в коробке.",
+          "answer": [
+            "The",
+            "cat",
+            "is",
+            "in",
+            "the",
+            "box"
+          ],
+          "tokens": [
+            "box",
+            "the",
+            "in",
+            "is",
+            "cat",
+            "The"
+          ],
+          "complete": "The cat is in the box.",
+          "acceptedAnswers": [
+            [
+              "The",
+              "cat",
+              "is",
+              "in",
+              "the",
+              "box"
+            ]
+          ]
+        },
+        {
+          "id": "be-place-12",
+          "moduleId": "be-place",
+          "skills": [
+            "be-place"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь форму to be.",
+          "stimulus": "The children ___ in the park.",
+          "explanation": "The children требует are.",
+          "acceptedText": [
+            "are"
+          ],
+          "inputLabel": "Короткий ответ"
+        }
+      ],
+      "assessmentTasks": [
+        {
+          "id": "be-place-check-01",
+          "moduleId": "be-place",
+          "skills": [
+            "be-place"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери форму.",
+          "stimulus": "The ball ___ under the bed.",
+          "explanation": "Один мяч: is.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-place-check-02",
+          "moduleId": "be-place",
+          "skills": [
+            "be-place"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Допиши.",
+          "stimulus": "The children ___ at school.",
+          "explanation": "Несколько детей: are.",
+          "checkOnly": true,
+          "acceptedText": [
+            "are"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-place-check-03",
+          "moduleId": "be-place",
+          "skills": [
+            "be-place"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу.",
+          "stimulus": "",
+          "explanation": "С I употребляем am.",
+          "checkOnly": true,
+          "audioOnly": false,
+          "ru": "Я дома.",
+          "answer": [
+            "I",
+            "am",
+            "at",
+            "home"
+          ],
+          "tokens": [
+            "home",
+            "at",
+            "am",
+            "I"
+          ],
+          "complete": "I am at home.",
+          "acceptedAnswers": [
+            [
+              "I",
+              "am",
+              "at",
+              "home"
+            ]
+          ]
+        },
+        {
+          "id": "be-place-check-04",
+          "moduleId": "be-place",
+          "skills": [
+            "be-place"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Послушай место.",
+          "stimulus": "",
+          "explanation": "В записи сказано at school.",
+          "speech": "We are at school.",
+          "audioOnly": true,
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "at school",
+              "lang": "en"
+            },
+            {
+              "text": "at home",
+              "lang": "en"
+            },
+            {
+              "text": "in the park",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-place-check-05",
+          "moduleId": "be-place",
+          "skills": [
+            "be-place"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Исправь ошибку.",
+          "stimulus": "The books is on the table.",
+          "explanation": "Книг несколько: are.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "The books are on the table.",
+              "lang": "en"
+            },
+            {
+              "text": "The books am on the table.",
+              "lang": "en"
+            },
+            {
+              "text": "The books is on the table.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-place-check-06",
+          "moduleId": "be-place",
+          "skills": [
+            "be-place"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь слово.",
+          "stimulus": "My sister ___ in the room.",
+          "explanation": "Одна сестра: is.",
+          "checkOnly": true,
+          "acceptedText": [
+            "is"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-place-check-07",
+          "moduleId": "be-place",
+          "skills": [
+            "be-place"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу.",
+          "stimulus": "",
+          "explanation": "They требует are.",
+          "checkOnly": true,
+          "audioOnly": false,
+          "ru": "Они в парке.",
+          "answer": [
+            "They",
+            "are",
+            "in",
+            "the",
+            "park"
+          ],
+          "tokens": [
+            "park",
+            "the",
+            "in",
+            "are",
+            "They"
+          ],
+          "complete": "They are in the park.",
+          "acceptedAnswers": [
+            [
+              "They",
+              "are",
+              "in",
+              "the",
+              "park"
+            ]
+          ]
+        },
+        {
+          "id": "be-place-check-08",
+          "moduleId": "be-place",
+          "skills": [
+            "be-place"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери верную форму.",
+          "stimulus": "You ___ at home.",
+          "explanation": "You требует are.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "are",
+              "lang": "en"
+            },
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-place-check-09",
+          "moduleId": "be-place",
+          "skills": [
+            "be-place"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Допиши форму.",
+          "stimulus": "The cat ___ under the bed.",
+          "explanation": "Одна кошка: is.",
+          "checkOnly": true,
+          "acceptedText": [
+            "is"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-place-check-10",
+          "moduleId": "be-place",
+          "skills": [
+            "be-place"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Исправь ошибку.",
+          "stimulus": "We is at school.",
+          "explanation": "We требует are.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "We are at school.",
+              "lang": "en"
+            },
+            {
+              "text": "We am at school.",
+              "lang": "en"
+            },
+            {
+              "text": "We is at school.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        }
+      ],
+      "prerequisites": [
+        "be"
+      ]
+    },
+    {
+      "id": "be-short",
+      "section": "to-be",
+      "title": "Используем сокращения",
+      "description": "Учимся читать и писать I’m, he’s, she’s, it’s, we’re, they’re.",
+      "rules": [
+        "I am = I’m; he is = he’s; she is = she’s; it is = it’s; we are = we’re; they are = they’re."
+      ],
+      "examples": [
+        {
+          "en": "I’m happy.",
+          "ru": "Я рада."
+        },
+        {
+          "en": "They’re at home.",
+          "ru": "Они дома."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "be-short-01",
+          "moduleId": "be-short",
+          "skills": [
+            "be-short"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Сократи I am.",
+          "stimulus": "I am happy.",
+          "explanation": "I am сокращается до I’m.",
+          "choices": [
+            {
+              "text": "I’m happy.",
+              "lang": "en"
+            },
+            {
+              "text": "I’s happy.",
+              "lang": "en"
+            },
+            {
+              "text": "I’re happy.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-short-02",
+          "moduleId": "be-short",
+          "skills": [
+            "be-short"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу с he’s.",
+          "stimulus": "",
+          "explanation": "He is сокращается до he’s.",
+          "audioOnly": false,
+          "ru": "Он дома.",
+          "answer": [
+            "He’s",
+            "at",
+            "home"
+          ],
+          "tokens": [
+            "home",
+            "at",
+            "He’s"
+          ],
+          "complete": "He’s at home.",
+          "acceptedAnswers": [
+            [
+              "He’s",
+              "at",
+              "home"
+            ]
+          ]
+        },
+        {
+          "id": "be-short-03",
+          "moduleId": "be-short",
+          "skills": [
+            "be-short"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Напиши сокращение she is.",
+          "stimulus": "she is",
+          "explanation": "She is сокращается до she’s.",
+          "acceptedText": [
+            "she's"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-short-04",
+          "moduleId": "be-short",
+          "skills": [
+            "be-short"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери сокращение it is.",
+          "stimulus": "It is small.",
+          "explanation": "It is сокращается до it’s.",
+          "choices": [
+            {
+              "text": "It’s small.",
+              "lang": "en"
+            },
+            {
+              "text": "It’re small.",
+              "lang": "en"
+            },
+            {
+              "text": "It’m small.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-short-05",
+          "moduleId": "be-short",
+          "skills": [
+            "be-short"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Послушай сокращение.",
+          "stimulus": "",
+          "explanation": "В записи звучит we’re.",
+          "speech": "We’re ready.",
+          "audioOnly": true,
+          "choices": [
+            {
+              "text": "we’re",
+              "lang": "en"
+            },
+            {
+              "text": "we’s",
+              "lang": "en"
+            },
+            {
+              "text": "we’m",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-short-06",
+          "moduleId": "be-short",
+          "skills": [
+            "be-short"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу с they’re.",
+          "stimulus": "",
+          "explanation": "They are сокращается до they’re.",
+          "audioOnly": false,
+          "ru": "Они в школе.",
+          "answer": [
+            "They’re",
+            "at",
+            "school"
+          ],
+          "tokens": [
+            "school",
+            "at",
+            "They’re"
+          ],
+          "complete": "They’re at school.",
+          "acceptedAnswers": [
+            [
+              "They’re",
+              "at",
+              "school"
+            ]
+          ]
+        },
+        {
+          "id": "be-short-07",
+          "moduleId": "be-short",
+          "skills": [
+            "be-short"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Напиши сокращение you are.",
+          "stimulus": "you are",
+          "explanation": "You are сокращается до you’re.",
+          "acceptedText": [
+            "you're"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-short-08",
+          "moduleId": "be-short",
+          "skills": [
+            "be-short"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Исправь ошибку.",
+          "stimulus": "She’re kind.",
+          "explanation": "She is сокращается до she’s.",
+          "choices": [
+            {
+              "text": "She’s kind.",
+              "lang": "en"
+            },
+            {
+              "text": "She’m kind.",
+              "lang": "en"
+            },
+            {
+              "text": "She’re kind.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-short-09",
+          "moduleId": "be-short",
+          "skills": [
+            "be-short"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу о себе.",
+          "stimulus": "",
+          "explanation": "I am сокращается до I’m.",
+          "audioOnly": false,
+          "ru": "Мне восемь лет.",
+          "answer": [
+            "I’m",
+            "eight"
+          ],
+          "tokens": [
+            "eight",
+            "I’m"
+          ],
+          "complete": "I’m eight.",
+          "acceptedAnswers": [
+            [
+              "I’m",
+              "eight"
+            ]
+          ]
+        },
+        {
+          "id": "be-short-10",
+          "moduleId": "be-short",
+          "skills": [
+            "be-short"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Сократи два первых слова.",
+          "stimulus": "They are ready. → ___ ready.",
+          "explanation": "They are сокращается до they’re.",
+          "acceptedText": [
+            "they’re"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-short-11",
+          "moduleId": "be-short",
+          "skills": [
+            "be-short"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери верное сокращение.",
+          "stimulus": "You are nice.",
+          "explanation": "You are сокращается до you’re.",
+          "choices": [
+            {
+              "text": "You’re nice.",
+              "lang": "en"
+            },
+            {
+              "text": "You’s nice.",
+              "lang": "en"
+            },
+            {
+              "text": "You’m nice.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-short-12",
+          "moduleId": "be-short",
+          "skills": [
+            "be-short"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу с it’s.",
+          "stimulus": "",
+          "explanation": "It is сокращается до it’s.",
+          "audioOnly": false,
+          "ru": "Это кошка.",
+          "answer": [
+            "It’s",
+            "a",
+            "cat"
+          ],
+          "tokens": [
+            "cat",
+            "a",
+            "It’s"
+          ],
+          "complete": "It’s a cat.",
+          "acceptedAnswers": [
+            [
+              "It’s",
+              "a",
+              "cat"
+            ]
+          ]
+        }
+      ],
+      "assessmentTasks": [
+        {
+          "id": "be-short-check-01",
+          "moduleId": "be-short",
+          "skills": [
+            "be-short"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери сокращение для I am.",
+          "stimulus": "I am nine.",
+          "explanation": "I am сокращается до I’m.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "I’m nine.",
+              "lang": "en"
+            },
+            {
+              "text": "I’s nine.",
+              "lang": "en"
+            },
+            {
+              "text": "I’re nine.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-short-check-02",
+          "moduleId": "be-short",
+          "skills": [
+            "be-short"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Напиши сокращение he is.",
+          "stimulus": "he is",
+          "explanation": "He is сокращается до he’s.",
+          "checkOnly": true,
+          "acceptedText": [
+            "he's"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-short-check-03",
+          "moduleId": "be-short",
+          "skills": [
+            "be-short"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу с сокращением.",
+          "stimulus": "",
+          "explanation": "She is = she’s.",
+          "checkOnly": true,
+          "audioOnly": false,
+          "ru": "Она милая.",
+          "answer": [
+            "She’s",
+            "nice"
+          ],
+          "tokens": [
+            "nice",
+            "She’s"
+          ],
+          "complete": "She’s nice.",
+          "acceptedAnswers": [
+            [
+              "She’s",
+              "nice"
+            ]
+          ]
+        },
+        {
+          "id": "be-short-check-04",
+          "moduleId": "be-short",
+          "skills": [
+            "be-short"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Исправь ошибку.",
+          "stimulus": "We’s ready.",
+          "explanation": "We are сокращается до we’re.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "We’re ready.",
+              "lang": "en"
+            },
+            {
+              "text": "We’m ready.",
+              "lang": "en"
+            },
+            {
+              "text": "We’s ready.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-short-check-05",
+          "moduleId": "be-short",
+          "skills": [
+            "be-short"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Послушай сокращение.",
+          "stimulus": "",
+          "explanation": "В записи звучит they’re.",
+          "speech": "They’re at home.",
+          "audioOnly": true,
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "they’re",
+              "lang": "en"
+            },
+            {
+              "text": "they’s",
+              "lang": "en"
+            },
+            {
+              "text": "they’m",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-short-check-06",
+          "moduleId": "be-short",
+          "skills": [
+            "be-short"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Напиши сокращение it is.",
+          "stimulus": "it is",
+          "explanation": "It is сокращается до it’s.",
+          "checkOnly": true,
+          "acceptedText": [
+            "it's"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-short-check-07",
+          "moduleId": "be-short",
+          "skills": [
+            "be-short"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу о нас.",
+          "stimulus": "",
+          "explanation": "We are = we’re.",
+          "checkOnly": true,
+          "audioOnly": false,
+          "ru": "Мы дома.",
+          "answer": [
+            "We’re",
+            "at",
+            "home"
+          ],
+          "tokens": [
+            "home",
+            "at",
+            "We’re"
+          ],
+          "complete": "We’re at home.",
+          "acceptedAnswers": [
+            [
+              "We’re",
+              "at",
+              "home"
+            ]
+          ]
+        },
+        {
+          "id": "be-short-check-08",
+          "moduleId": "be-short",
+          "skills": [
+            "be-short"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери форму.",
+          "stimulus": "You are kind.",
+          "explanation": "You are сокращается до you’re.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "You’re kind.",
+              "lang": "en"
+            },
+            {
+              "text": "You’s kind.",
+              "lang": "en"
+            },
+            {
+              "text": "You’m kind.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-short-check-09",
+          "moduleId": "be-short",
+          "skills": [
+            "be-short"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Напиши сокращение we are.",
+          "stimulus": "we are",
+          "explanation": "We are сокращается до we’re.",
+          "checkOnly": true,
+          "acceptedText": [
+            "we're"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-short-check-10",
+          "moduleId": "be-short",
+          "skills": [
+            "be-short"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Исправь ошибку.",
+          "stimulus": "He’re tall.",
+          "explanation": "He is сокращается до he’s.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "He’s tall.",
+              "lang": "en"
+            },
+            {
+              "text": "He’m tall.",
+              "lang": "en"
+            },
+            {
+              "text": "He’re tall.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        }
+      ],
+      "prerequisites": [
+        "be"
+      ]
+    },
+    {
+      "id": "be-negative",
+      "section": "to-be",
+      "title": "Говорим, что это не так",
+      "description": "Добавляем not после am, is или are.",
+      "rules": [
+        "Отрицание строится так: I am not; he is not; they are not. Сокращения: isn’t, aren’t."
+      ],
+      "examples": [
+        {
+          "en": "I am not sad.",
+          "ru": "Я не грущу."
+        },
+        {
+          "en": "The cats are not small.",
+          "ru": "Кошки не маленькие."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "be-negative-01",
+          "moduleId": "be-negative",
+          "skills": [
+            "be-negative"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери форму to be.",
+          "stimulus": "I ___ not sad.",
+          "explanation": "I требует am.",
+          "choices": [
+            {
+              "text": "am",
+              "lang": "en"
+            },
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-negative-02",
+          "moduleId": "be-negative",
+          "skills": [
+            "be-negative"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу.",
+          "stimulus": "",
+          "explanation": "You + are.",
+          "audioOnly": false,
+          "ru": "Ты не опоздал.",
+          "answer": [
+            "You",
+            "are",
+            "not",
+            "late"
+          ],
+          "tokens": [
+            "late",
+            "not",
+            "are",
+            "You"
+          ],
+          "complete": "You are not late.",
+          "acceptedAnswers": [
+            [
+              "You",
+              "are",
+              "not",
+              "late"
+            ]
+          ]
+        },
+        {
+          "id": "be-negative-03",
+          "moduleId": "be-negative",
+          "skills": [
+            "be-negative"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь форму to be.",
+          "stimulus": "He ___ not tall.",
+          "explanation": "He требует is.",
+          "acceptedText": [
+            "is"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-negative-04",
+          "moduleId": "be-negative",
+          "skills": [
+            "be-negative"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери форму to be.",
+          "stimulus": "She ___ not sad.",
+          "explanation": "She требует is.",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-negative-05",
+          "moduleId": "be-negative",
+          "skills": [
+            "be-negative"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу.",
+          "stimulus": "",
+          "explanation": "It + is.",
+          "audioOnly": false,
+          "ru": "Оно не большое.",
+          "answer": [
+            "It",
+            "is",
+            "not",
+            "big"
+          ],
+          "tokens": [
+            "big",
+            "not",
+            "is",
+            "It"
+          ],
+          "complete": "It is not big.",
+          "acceptedAnswers": [
+            [
+              "It",
+              "is",
+              "not",
+              "big"
+            ]
+          ]
+        },
+        {
+          "id": "be-negative-06",
+          "moduleId": "be-negative",
+          "skills": [
+            "be-negative"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь форму to be.",
+          "stimulus": "We ___ not tired.",
+          "explanation": "We требует are.",
+          "acceptedText": [
+            "are"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-negative-07",
+          "moduleId": "be-negative",
+          "skills": [
+            "be-negative"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери форму to be.",
+          "stimulus": "They ___ not at home.",
+          "explanation": "They требует are.",
+          "choices": [
+            {
+              "text": "are",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            },
+            {
+              "text": "is",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-negative-08",
+          "moduleId": "be-negative",
+          "skills": [
+            "be-negative"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу.",
+          "stimulus": "",
+          "explanation": "The dog + is.",
+          "audioOnly": false,
+          "ru": "Собака не чёрная.",
+          "answer": [
+            "The",
+            "dog",
+            "is",
+            "not",
+            "black"
+          ],
+          "tokens": [
+            "black",
+            "not",
+            "is",
+            "dog",
+            "The"
+          ],
+          "complete": "The dog is not black.",
+          "acceptedAnswers": [
+            [
+              "The",
+              "dog",
+              "is",
+              "not",
+              "black"
+            ]
+          ]
+        },
+        {
+          "id": "be-negative-09",
+          "moduleId": "be-negative",
+          "skills": [
+            "be-negative"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь форму to be.",
+          "stimulus": "The books ___ not new.",
+          "explanation": "The books требует are.",
+          "acceptedText": [
+            "are"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-negative-10",
+          "moduleId": "be-negative",
+          "skills": [
+            "be-negative"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери форму to be.",
+          "stimulus": "My mother ___ not angry.",
+          "explanation": "My mother требует is.",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-negative-11",
+          "moduleId": "be-negative",
+          "skills": [
+            "be-negative"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу.",
+          "stimulus": "",
+          "explanation": "The children + are.",
+          "audioOnly": false,
+          "ru": "Дети не грустят.",
+          "answer": [
+            "The",
+            "children",
+            "are",
+            "not",
+            "sad"
+          ],
+          "tokens": [
+            "sad",
+            "not",
+            "are",
+            "children",
+            "The"
+          ],
+          "complete": "The children are not sad.",
+          "acceptedAnswers": [
+            [
+              "The",
+              "children",
+              "are",
+              "not",
+              "sad"
+            ]
+          ]
+        },
+        {
+          "id": "be-negative-12",
+          "moduleId": "be-negative",
+          "skills": [
+            "be-negative"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь форму to be.",
+          "stimulus": "I ___ not cold.",
+          "explanation": "I требует am.",
+          "acceptedText": [
+            "am"
+          ],
+          "inputLabel": "Короткий ответ"
+        }
+      ],
+      "assessmentTasks": [
+        {
+          "id": "be-negative-check-01",
+          "moduleId": "be-negative",
+          "skills": [
+            "be-negative"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери отрицание.",
+          "stimulus": "The dog ___ big.",
+          "explanation": "Одна собака: is not.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "is not",
+              "lang": "en"
+            },
+            {
+              "text": "are not",
+              "lang": "en"
+            },
+            {
+              "text": "am not",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-negative-check-02",
+          "moduleId": "be-negative",
+          "skills": [
+            "be-negative"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь not после to be.",
+          "stimulus": "We are ___ tired.",
+          "explanation": "В отрицании not идёт после are.",
+          "checkOnly": true,
+          "acceptedText": [
+            "not"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-negative-check-03",
+          "moduleId": "be-negative",
+          "skills": [
+            "be-negative"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери отрицание.",
+          "stimulus": "",
+          "explanation": "I am + not.",
+          "checkOnly": true,
+          "audioOnly": false,
+          "ru": "Я не грущу.",
+          "answer": [
+            "I",
+            "am",
+            "not",
+            "sad"
+          ],
+          "tokens": [
+            "sad",
+            "not",
+            "am",
+            "I"
+          ],
+          "complete": "I am not sad.",
+          "acceptedAnswers": [
+            [
+              "I",
+              "am",
+              "not",
+              "sad"
+            ]
+          ]
+        },
+        {
+          "id": "be-negative-check-04",
+          "moduleId": "be-negative",
+          "skills": [
+            "be-negative"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Исправь ошибку.",
+          "stimulus": "They is not at home.",
+          "explanation": "They требует are.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "They are not at home.",
+              "lang": "en"
+            },
+            {
+              "text": "They am not at home.",
+              "lang": "en"
+            },
+            {
+              "text": "They is not at home.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-negative-check-05",
+          "moduleId": "be-negative",
+          "skills": [
+            "be-negative"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Послушай отрицание.",
+          "stimulus": "",
+          "explanation": "В записи звучит isn’t.",
+          "speech": "He isn’t tall.",
+          "audioOnly": true,
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "isn’t",
+              "lang": "en"
+            },
+            {
+              "text": "aren’t",
+              "lang": "en"
+            },
+            {
+              "text": "am not",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-negative-check-06",
+          "moduleId": "be-negative",
+          "skills": [
+            "be-negative"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Напиши краткую форму.",
+          "stimulus": "is not = ___",
+          "explanation": "Is not сокращается до isn’t.",
+          "checkOnly": true,
+          "acceptedText": [
+            "isn't"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-negative-check-07",
+          "moduleId": "be-negative",
+          "skills": [
+            "be-negative"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу с aren’t.",
+          "stimulus": "",
+          "explanation": "They are not = they aren’t.",
+          "checkOnly": true,
+          "audioOnly": false,
+          "ru": "Они не грустят.",
+          "answer": [
+            "They",
+            "aren’t",
+            "sad"
+          ],
+          "tokens": [
+            "sad",
+            "aren’t",
+            "They"
+          ],
+          "complete": "They aren’t sad.",
+          "acceptedAnswers": [
+            [
+              "They",
+              "aren’t",
+              "sad"
+            ]
+          ]
+        },
+        {
+          "id": "be-negative-check-08",
+          "moduleId": "be-negative",
+          "skills": [
+            "be-negative"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери верную фразу.",
+          "stimulus": "We ___ at school.",
+          "explanation": "We употребляет are.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "are not",
+              "lang": "en"
+            },
+            {
+              "text": "is not",
+              "lang": "en"
+            },
+            {
+              "text": "am not",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-negative-check-09",
+          "moduleId": "be-negative",
+          "skills": [
+            "be-negative"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Допиши отрицание.",
+          "stimulus": "My cat is ___ black.",
+          "explanation": "Not следует за is.",
+          "checkOnly": true,
+          "acceptedText": [
+            "not"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-negative-check-10",
+          "moduleId": "be-negative",
+          "skills": [
+            "be-negative"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Исправь ошибку.",
+          "stimulus": "She are not tired.",
+          "explanation": "She требует is.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "She is not tired.",
+              "lang": "en"
+            },
+            {
+              "text": "She am not tired.",
+              "lang": "en"
+            },
+            {
+              "text": "She are not tired.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        }
+      ],
+      "prerequisites": [
+        "be"
+      ]
+    },
+    {
+      "id": "be-question",
+      "section": "to-be",
+      "title": "Задаём вопросы",
+      "description": "Ставим am, is или are перед тем, о ком спрашиваем.",
+      "rules": [
+        "Вопрос: Am I...? Is he/she/it...? Are you/we/they...? Знак вопроса ставим в конце."
+      ],
+      "examples": [
+        {
+          "en": "Are you ready?",
+          "ru": "Ты готова?"
+        },
+        {
+          "en": "Is the cat small?",
+          "ru": "Кошка маленькая?"
+        }
+      ],
+      "tasks": [
+        {
+          "id": "be-question-01",
+          "moduleId": "be-question",
+          "skills": [
+            "be-question"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери начало вопроса.",
+          "stimulus": "___ you ready?",
+          "explanation": "С you вопрос начинается с are.",
+          "choices": [
+            {
+              "text": "Are",
+              "lang": "en"
+            },
+            {
+              "text": "Is",
+              "lang": "en"
+            },
+            {
+              "text": "Am",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-question-02",
+          "moduleId": "be-question",
+          "skills": [
+            "be-question"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери вопрос.",
+          "stimulus": "",
+          "explanation": "Is ставим перед he.",
+          "audioOnly": false,
+          "ru": "Он счастлив?",
+          "answer": [
+            "Is",
+            "he",
+            "happy"
+          ],
+          "tokens": [
+            "happy",
+            "he",
+            "Is"
+          ],
+          "complete": "Is he happy?",
+          "acceptedAnswers": [
+            [
+              "Is",
+              "he",
+              "happy"
+            ]
+          ]
+        },
+        {
+          "id": "be-question-03",
+          "moduleId": "be-question",
+          "skills": [
+            "be-question"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь первое слово.",
+          "stimulus": "___ the cat small?",
+          "explanation": "Один предмет: Is the cat...?",
+          "acceptedText": [
+            "Is"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-question-04",
+          "moduleId": "be-question",
+          "skills": [
+            "be-question"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Исправь порядок слов.",
+          "stimulus": "You are at home?",
+          "explanation": "Вопрос начинается с are.",
+          "choices": [
+            {
+              "text": "Are you at home?",
+              "lang": "en"
+            },
+            {
+              "text": "Is you at home?",
+              "lang": "en"
+            },
+            {
+              "text": "You are at home?",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-question-05",
+          "moduleId": "be-question",
+          "skills": [
+            "be-question"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Послушай вопрос.",
+          "stimulus": "",
+          "explanation": "С they задаём вопрос через are.",
+          "speech": "Are they ready?",
+          "audioOnly": true,
+          "choices": [
+            {
+              "text": "Are they ready?",
+              "lang": "en"
+            },
+            {
+              "text": "Is they ready?",
+              "lang": "en"
+            },
+            {
+              "text": "Am they ready?",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-question-06",
+          "moduleId": "be-question",
+          "skills": [
+            "be-question"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь первое слово.",
+          "stimulus": "___ she happy?",
+          "explanation": "С she вопрос начинается с is.",
+          "acceptedText": [
+            "Is"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-question-07",
+          "moduleId": "be-question",
+          "skills": [
+            "be-question"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери вопрос.",
+          "stimulus": "",
+          "explanation": "Are ставим перед we.",
+          "audioOnly": false,
+          "ru": "Мы друзья?",
+          "answer": [
+            "Are",
+            "we",
+            "friends"
+          ],
+          "tokens": [
+            "friends",
+            "we",
+            "Are"
+          ],
+          "complete": "Are we friends?",
+          "acceptedAnswers": [
+            [
+              "Are",
+              "we",
+              "friends"
+            ]
+          ]
+        },
+        {
+          "id": "be-question-08",
+          "moduleId": "be-question",
+          "skills": [
+            "be-question"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери начало вопроса.",
+          "stimulus": "___ your father at home?",
+          "explanation": "Один человек: is.",
+          "choices": [
+            {
+              "text": "Is",
+              "lang": "en"
+            },
+            {
+              "text": "Are",
+              "lang": "en"
+            },
+            {
+              "text": "Am",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-question-09",
+          "moduleId": "be-question",
+          "skills": [
+            "be-question"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Напиши первое слово.",
+          "stimulus": "___ I late?",
+          "explanation": "Вопрос с I начинается с am.",
+          "acceptedText": [
+            "Am"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-question-10",
+          "moduleId": "be-question",
+          "skills": [
+            "be-question"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Исправь ошибку.",
+          "stimulus": "Are the book new?",
+          "explanation": "Одна книга: is.",
+          "choices": [
+            {
+              "text": "Is the book new?",
+              "lang": "en"
+            },
+            {
+              "text": "Am the book new?",
+              "lang": "en"
+            },
+            {
+              "text": "Are the book new?",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-question-11",
+          "moduleId": "be-question",
+          "skills": [
+            "be-question"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Преврати фразу в вопрос.",
+          "stimulus": "You are tired.",
+          "explanation": "Вопрос к you начинается с are.",
+          "audioOnly": false,
+          "ru": "Ты устала?",
+          "answer": [
+            "Are",
+            "you",
+            "tired"
+          ],
+          "tokens": [
+            "tired",
+            "you",
+            "Are"
+          ],
+          "complete": "Are you tired?",
+          "acceptedAnswers": [
+            [
+              "Are",
+              "you",
+              "tired"
+            ]
+          ]
+        },
+        {
+          "id": "be-question-12",
+          "moduleId": "be-question",
+          "skills": [
+            "be-question"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери верный вопрос.",
+          "stimulus": "The children are here.",
+          "explanation": "С несколькими детьми употребляем are.",
+          "choices": [
+            {
+              "text": "Are the children here?",
+              "lang": "en"
+            },
+            {
+              "text": "Is the children here?",
+              "lang": "en"
+            },
+            {
+              "text": "Am the children here?",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        }
+      ],
+      "assessmentTasks": [
+        {
+          "id": "be-question-check-01",
+          "moduleId": "be-question",
+          "skills": [
+            "be-question"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери начало вопроса.",
+          "stimulus": "___ I ready?",
+          "explanation": "С I вопрос начинается с am.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "Am",
+              "lang": "en"
+            },
+            {
+              "text": "Is",
+              "lang": "en"
+            },
+            {
+              "text": "Are",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-question-check-02",
+          "moduleId": "be-question",
+          "skills": [
+            "be-question"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери вопрос о Томе.",
+          "stimulus": "",
+          "explanation": "Is ставим перед Tom.",
+          "checkOnly": true,
+          "audioOnly": false,
+          "ru": "Том дома?",
+          "answer": [
+            "Is",
+            "Tom",
+            "at",
+            "home"
+          ],
+          "tokens": [
+            "home",
+            "at",
+            "Tom",
+            "Is"
+          ],
+          "complete": "Is Tom at home?",
+          "acceptedAnswers": [
+            [
+              "Is",
+              "Tom",
+              "at",
+              "home"
+            ]
+          ]
+        },
+        {
+          "id": "be-question-check-03",
+          "moduleId": "be-question",
+          "skills": [
+            "be-question"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь форму to be.",
+          "stimulus": "___ they happy?",
+          "explanation": "С they вопрос начинается с are.",
+          "checkOnly": true,
+          "acceptedText": [
+            "Are"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-question-check-04",
+          "moduleId": "be-question",
+          "skills": [
+            "be-question"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Исправь порядок слов.",
+          "stimulus": "She is ready?",
+          "explanation": "Вопрос начинается с is.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "Is she ready?",
+              "lang": "en"
+            },
+            {
+              "text": "Are she ready?",
+              "lang": "en"
+            },
+            {
+              "text": "She is ready?",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-question-check-05",
+          "moduleId": "be-question",
+          "skills": [
+            "be-question"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Послушай вопрос.",
+          "stimulus": "",
+          "explanation": "С dogs употребляем are.",
+          "speech": "Are the dogs here?",
+          "audioOnly": true,
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "Are the dogs here?",
+              "lang": "en"
+            },
+            {
+              "text": "Is the dogs here?",
+              "lang": "en"
+            },
+            {
+              "text": "Am the dogs here?",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-question-check-06",
+          "moduleId": "be-question",
+          "skills": [
+            "be-question"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь первое слово.",
+          "stimulus": "___ it a cat?",
+          "explanation": "С it вопрос начинается с is.",
+          "checkOnly": true,
+          "acceptedText": [
+            "Is"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-question-check-07",
+          "moduleId": "be-question",
+          "skills": [
+            "be-question"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери вопрос о родителях.",
+          "stimulus": "",
+          "explanation": "Parents — несколько человек: are.",
+          "checkOnly": true,
+          "audioOnly": false,
+          "ru": "Твои родители добрые?",
+          "answer": [
+            "Are",
+            "your",
+            "parents",
+            "kind"
+          ],
+          "tokens": [
+            "kind",
+            "parents",
+            "your",
+            "Are"
+          ],
+          "complete": "Are your parents kind?",
+          "acceptedAnswers": [
+            [
+              "Are",
+              "your",
+              "parents",
+              "kind"
+            ]
+          ]
+        },
+        {
+          "id": "be-question-check-08",
+          "moduleId": "be-question",
+          "skills": [
+            "be-question"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери начало вопроса.",
+          "stimulus": "___ Ben nine?",
+          "explanation": "Ben — один человек: is.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "Is",
+              "lang": "en"
+            },
+            {
+              "text": "Are",
+              "lang": "en"
+            },
+            {
+              "text": "Am",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-question-check-09",
+          "moduleId": "be-question",
+          "skills": [
+            "be-question"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь первое слово.",
+          "stimulus": "___ you tired?",
+          "explanation": "С you вопрос начинается с are.",
+          "checkOnly": true,
+          "acceptedText": [
+            "Are"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-question-check-10",
+          "moduleId": "be-question",
+          "skills": [
+            "be-question"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Исправь ошибку.",
+          "stimulus": "Is the books new?",
+          "explanation": "Books — несколько: are.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "Are the books new?",
+              "lang": "en"
+            },
+            {
+              "text": "Am the books new?",
+              "lang": "en"
+            },
+            {
+              "text": "Is the books new?",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        }
+      ],
+      "prerequisites": [
+        "be"
+      ]
+    },
+    {
+      "id": "be-answer",
+      "section": "to-be",
+      "title": "Отвечаем коротко",
+      "description": "Отвечаем Yes или No и повторяем am, is или are.",
+      "rules": [
+        "Короткий ответ: Yes, I am. No, I am not. Для he/she — Yes, he/she is; для you/we/they — Yes, ... are."
+      ],
+      "examples": [
+        {
+          "en": "Are you ready? Yes, I am.",
+          "ru": "Ты готова? Да."
+        },
+        {
+          "en": "Is he at home? No, he is not.",
+          "ru": "Он дома? Нет."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "be-answer-01",
+          "moduleId": "be-answer",
+          "skills": [
+            "be-answer"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Скажи, что ты готова.",
+          "stimulus": "Are you ready?",
+          "explanation": "С I отвечаем I am.",
+          "choices": [
+            {
+              "text": "Yes, I am.",
+              "lang": "en"
+            },
+            {
+              "text": "Yes, I is.",
+              "lang": "en"
+            },
+            {
+              "text": "Yes, I are.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-answer-02",
+          "moduleId": "be-answer",
+          "skills": [
+            "be-answer"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Ответь отрицательно.",
+          "stimulus": "Is Max at school?",
+          "explanation": "Для he: is not.",
+          "audioOnly": false,
+          "ru": "Нет.",
+          "answer": [
+            "No",
+            "he",
+            "is",
+            "not"
+          ],
+          "tokens": [
+            "not",
+            "is",
+            "he",
+            "No"
+          ],
+          "complete": "No, he is not.",
+          "acceptedAnswers": [
+            [
+              "No",
+              "he",
+              "is",
+              "not"
+            ]
+          ]
+        },
+        {
+          "id": "be-answer-03",
+          "moduleId": "be-answer",
+          "skills": [
+            "be-answer"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Закончи ответ.",
+          "stimulus": "Is she kind? Yes, she ___ .",
+          "explanation": "Для she в коротком ответе используем is.",
+          "acceptedText": [
+            "is"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-answer-04",
+          "moduleId": "be-answer",
+          "skills": [
+            "be-answer"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Ответь по смыслу: дети дома.",
+          "stimulus": "Are the children at home? Yes.",
+          "explanation": "В коротком ответе they are.",
+          "choices": [
+            {
+              "text": "Yes, they are.",
+              "lang": "en"
+            },
+            {
+              "text": "Yes, they is.",
+              "lang": "en"
+            },
+            {
+              "text": "Yes, they am.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-answer-05",
+          "moduleId": "be-answer",
+          "skills": [
+            "be-answer"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Послушай короткий ответ.",
+          "stimulus": "",
+          "explanation": "В записи звучит No, I am not.",
+          "speech": "Are you cold? No, I am not.",
+          "audioOnly": true,
+          "choices": [
+            {
+              "text": "No, I am not.",
+              "lang": "en"
+            },
+            {
+              "text": "No, I is not.",
+              "lang": "en"
+            },
+            {
+              "text": "No, I are not.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-answer-06",
+          "moduleId": "be-answer",
+          "skills": [
+            "be-answer"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь форму в ответ.",
+          "stimulus": "Are we late? No, we ___ .",
+          "explanation": "Отрицательный ответ: we are not.",
+          "acceptedText": [
+            "are not",
+            "aren't"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-answer-07",
+          "moduleId": "be-answer",
+          "skills": [
+            "be-answer"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Ответь утвердительно.",
+          "stimulus": "Is Ben seven?",
+          "explanation": "Для he: is.",
+          "audioOnly": false,
+          "ru": "Да.",
+          "answer": [
+            "Yes",
+            "he",
+            "is"
+          ],
+          "tokens": [
+            "is",
+            "he",
+            "Yes"
+          ],
+          "complete": "Yes, he is.",
+          "acceptedAnswers": [
+            [
+              "Yes",
+              "he",
+              "is"
+            ]
+          ]
+        },
+        {
+          "id": "be-answer-08",
+          "moduleId": "be-answer",
+          "skills": [
+            "be-answer"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Дай отрицательный ответ.",
+          "stimulus": "Is it big? No.",
+          "explanation": "Для it употребляем is.",
+          "choices": [
+            {
+              "text": "No, it is not.",
+              "lang": "en"
+            },
+            {
+              "text": "No, it are not.",
+              "lang": "en"
+            },
+            {
+              "text": "No, it am not.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-answer-09",
+          "moduleId": "be-answer",
+          "skills": [
+            "be-answer"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Закончи ответ.",
+          "stimulus": "Are the books new? Yes, they ___ .",
+          "explanation": "Для they употребляем are.",
+          "acceptedText": [
+            "are"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-answer-10",
+          "moduleId": "be-answer",
+          "skills": [
+            "be-answer"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Исправь ответ.",
+          "stimulus": "Is she kind? Yes, she are.",
+          "explanation": "Для she употребляем is.",
+          "choices": [
+            {
+              "text": "Yes, she is.",
+              "lang": "en"
+            },
+            {
+              "text": "Yes, she am.",
+              "lang": "en"
+            },
+            {
+              "text": "Yes, she are.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-answer-11",
+          "moduleId": "be-answer",
+          "skills": [
+            "be-answer"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Ответь за себя и подругу.",
+          "stimulus": "Are you friends?",
+          "explanation": "Для we употребляем are.",
+          "audioOnly": false,
+          "ru": "Да.",
+          "answer": [
+            "Yes",
+            "we",
+            "are"
+          ],
+          "tokens": [
+            "are",
+            "we",
+            "Yes"
+          ],
+          "complete": "Yes, we are.",
+          "acceptedAnswers": [
+            [
+              "Yes",
+              "we",
+              "are"
+            ]
+          ]
+        },
+        {
+          "id": "be-answer-12",
+          "moduleId": "be-answer",
+          "skills": [
+            "be-answer"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Бену девять. Ответь на вопрос.",
+          "stimulus": "Is Ben nine?",
+          "explanation": "Для he употребляем is.",
+          "choices": [
+            {
+              "text": "Yes, he is.",
+              "lang": "en"
+            },
+            {
+              "text": "Yes, he are.",
+              "lang": "en"
+            },
+            {
+              "text": "Yes, he am.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        }
+      ],
+      "assessmentTasks": [
+        {
+          "id": "be-answer-check-01",
+          "moduleId": "be-answer",
+          "skills": [
+            "be-answer"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Дай короткий ответ.",
+          "stimulus": "Are you happy? Yes.",
+          "explanation": "С I отвечаем I am.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "Yes, I am.",
+              "lang": "en"
+            },
+            {
+              "text": "Yes, I is.",
+              "lang": "en"
+            },
+            {
+              "text": "Yes, I are.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-answer-check-02",
+          "moduleId": "be-answer",
+          "skills": [
+            "be-answer"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Ответь отрицательно.",
+          "stimulus": "Is Lily tired?",
+          "explanation": "Для she: is not.",
+          "checkOnly": true,
+          "audioOnly": false,
+          "ru": "Нет.",
+          "answer": [
+            "No",
+            "she",
+            "is",
+            "not"
+          ],
+          "tokens": [
+            "not",
+            "is",
+            "she",
+            "No"
+          ],
+          "complete": "No, she is not.",
+          "acceptedAnswers": [
+            [
+              "No",
+              "she",
+              "is",
+              "not"
+            ]
+          ]
+        },
+        {
+          "id": "be-answer-check-03",
+          "moduleId": "be-answer",
+          "skills": [
+            "be-answer"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Закончи ответ.",
+          "stimulus": "Is Tom seven? Yes, he ___ .",
+          "explanation": "Для he употребляем is.",
+          "checkOnly": true,
+          "acceptedText": [
+            "is"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-answer-check-04",
+          "moduleId": "be-answer",
+          "skills": [
+            "be-answer"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Ответь по смыслу.",
+          "stimulus": "Are the cats black? The cats are black.",
+          "explanation": "Для they употребляем are.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "Yes, they are.",
+              "lang": "en"
+            },
+            {
+              "text": "Yes, they is.",
+              "lang": "en"
+            },
+            {
+              "text": "Yes, they am.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-answer-check-05",
+          "moduleId": "be-answer",
+          "skills": [
+            "be-answer"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Послушай короткий ответ.",
+          "stimulus": "",
+          "explanation": "В записи звучит No, he is not.",
+          "speech": "Is he sad? No, he is not.",
+          "audioOnly": true,
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "No, he is not.",
+              "lang": "en"
+            },
+            {
+              "text": "No, he are not.",
+              "lang": "en"
+            },
+            {
+              "text": "No, he am not.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-answer-check-06",
+          "moduleId": "be-answer",
+          "skills": [
+            "be-answer"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь форму в ответ.",
+          "stimulus": "Is your sister at home? No, she ___ .",
+          "explanation": "Отрицательный ответ: she is not.",
+          "checkOnly": true,
+          "acceptedText": [
+            "is not",
+            "isn't"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-answer-check-07",
+          "moduleId": "be-answer",
+          "skills": [
+            "be-answer"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Ответь утвердительно.",
+          "stimulus": "Are the twins at home?",
+          "explanation": "Для they употребляем are.",
+          "checkOnly": true,
+          "audioOnly": false,
+          "ru": "Да.",
+          "answer": [
+            "Yes",
+            "they",
+            "are"
+          ],
+          "tokens": [
+            "are",
+            "they",
+            "Yes"
+          ],
+          "complete": "Yes, they are.",
+          "acceptedAnswers": [
+            [
+              "Yes",
+              "they",
+              "are"
+            ]
+          ]
+        },
+        {
+          "id": "be-answer-check-08",
+          "moduleId": "be-answer",
+          "skills": [
+            "be-answer"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Дай отрицательный ответ.",
+          "stimulus": "Are the pencils new? No.",
+          "explanation": "Для they употребляем are.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "No, they are not.",
+              "lang": "en"
+            },
+            {
+              "text": "No, they is not.",
+              "lang": "en"
+            },
+            {
+              "text": "No, they am not.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-answer-check-09",
+          "moduleId": "be-answer",
+          "skills": [
+            "be-answer"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Закончи ответ.",
+          "stimulus": "Are your parents ready? Yes, they ___ .",
+          "explanation": "Для they употребляем are.",
+          "checkOnly": true,
+          "acceptedText": [
+            "are"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-answer-check-10",
+          "moduleId": "be-answer",
+          "skills": [
+            "be-answer"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Исправь ответ.",
+          "stimulus": "Are your friends nice? Yes, they is.",
+          "explanation": "Для they употребляем are.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "Yes, they are.",
+              "lang": "en"
+            },
+            {
+              "text": "Yes, they am.",
+              "lang": "en"
+            },
+            {
+              "text": "Yes, they is.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        }
+      ],
+      "prerequisites": [
+        "be"
+      ]
+    },
+    {
+      "id": "be-wh",
+      "section": "to-be",
+      "title": "Задаём специальные вопросы",
+      "description": "Спрашиваем кто, какой, где и сколько лет.",
+      "rules": [
+        "Who is...? — Кто? What is...? — Что? Where is...? — Где? How old is...? — Сколько лет?"
+      ],
+      "examples": [
+        {
+          "en": "Who is he?",
+          "ru": "Кто он?"
+        },
+        {
+          "en": "Where are they?",
+          "ru": "Где они?"
+        }
+      ],
+      "tasks": [
+        {
+          "id": "be-wh-01",
+          "moduleId": "be-wh",
+          "skills": [
+            "be-wh"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Спроси, кто он.",
+          "stimulus": "___ is he?",
+          "explanation": "Who значит «кто».",
+          "choices": [
+            {
+              "text": "Who",
+              "lang": "en"
+            },
+            {
+              "text": "Where",
+              "lang": "en"
+            },
+            {
+              "text": "How old",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-wh-02",
+          "moduleId": "be-wh",
+          "skills": [
+            "be-wh"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери вопрос о месте.",
+          "stimulus": "",
+          "explanation": "Where спрашивает о месте.",
+          "audioOnly": false,
+          "ru": "Где она?",
+          "answer": [
+            "Where",
+            "is",
+            "she"
+          ],
+          "tokens": [
+            "she",
+            "is",
+            "Where"
+          ],
+          "complete": "Where is she?",
+          "acceptedAnswers": [
+            [
+              "Where",
+              "is",
+              "she"
+            ]
+          ]
+        },
+        {
+          "id": "be-wh-03",
+          "moduleId": "be-wh",
+          "skills": [
+            "be-wh"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь слово: сколько лет.",
+          "stimulus": "___ old is Ben?",
+          "explanation": "Вопрос о возрасте начинается How old.",
+          "acceptedText": [
+            "How"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-wh-04",
+          "moduleId": "be-wh",
+          "skills": [
+            "be-wh"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Исправь порядок слов.",
+          "stimulus": "Where they are?",
+          "explanation": "Вопрос: Where + are + they.",
+          "choices": [
+            {
+              "text": "Where are they?",
+              "lang": "en"
+            },
+            {
+              "text": "Where is they?",
+              "lang": "en"
+            },
+            {
+              "text": "Where they are?",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-wh-05",
+          "moduleId": "be-wh",
+          "skills": [
+            "be-wh"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Послушай вопрос о человеке.",
+          "stimulus": "",
+          "explanation": "В записи спрашивают «кто он?».",
+          "speech": "Who is he?",
+          "audioOnly": true,
+          "choices": [
+            {
+              "text": "Who is he?",
+              "lang": "en"
+            },
+            {
+              "text": "Where is he?",
+              "lang": "en"
+            },
+            {
+              "text": "How old is he?",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-wh-06",
+          "moduleId": "be-wh",
+          "skills": [
+            "be-wh"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь слово: где.",
+          "stimulus": "___ are the pencils?",
+          "explanation": "Where спрашивает о месте.",
+          "acceptedText": [
+            "Where"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-wh-07",
+          "moduleId": "be-wh",
+          "skills": [
+            "be-wh"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери вопрос о цвете.",
+          "stimulus": "",
+          "explanation": "What colour спрашивает о цвете.",
+          "audioOnly": false,
+          "ru": "Какого цвета рюкзак?",
+          "answer": [
+            "What",
+            "colour",
+            "is",
+            "the",
+            "bag"
+          ],
+          "tokens": [
+            "bag",
+            "the",
+            "is",
+            "colour",
+            "What"
+          ],
+          "complete": "What colour is the bag?",
+          "acceptedAnswers": [
+            [
+              "What",
+              "colour",
+              "is",
+              "the",
+              "bag"
+            ]
+          ]
+        },
+        {
+          "id": "be-wh-08",
+          "moduleId": "be-wh",
+          "skills": [
+            "be-wh"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Как спросить «кто она»?",
+          "stimulus": "Кто она?",
+          "explanation": "Who значит «кто».",
+          "choices": [
+            {
+              "text": "Who is she?",
+              "lang": "en"
+            },
+            {
+              "text": "Where is she?",
+              "lang": "en"
+            },
+            {
+              "text": "How old is she?",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-wh-09",
+          "moduleId": "be-wh",
+          "skills": [
+            "be-wh"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь форму to be.",
+          "stimulus": "How old ___ you?",
+          "explanation": "С you употребляем are.",
+          "acceptedText": [
+            "are"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-wh-10",
+          "moduleId": "be-wh",
+          "skills": [
+            "be-wh"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Исправь ошибку.",
+          "stimulus": "Where is the children?",
+          "explanation": "The children — несколько: are.",
+          "choices": [
+            {
+              "text": "Where are the children?",
+              "lang": "en"
+            },
+            {
+              "text": "Where am the children?",
+              "lang": "en"
+            },
+            {
+              "text": "Where is the children?",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-wh-11",
+          "moduleId": "be-wh",
+          "skills": [
+            "be-wh"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери вопрос «что это».",
+          "stimulus": "",
+          "explanation": "What is it? спрашивает, что это.",
+          "audioOnly": false,
+          "ru": "Что это?",
+          "answer": [
+            "What",
+            "is",
+            "it"
+          ],
+          "tokens": [
+            "it",
+            "is",
+            "What"
+          ],
+          "complete": "What is it?",
+          "acceptedAnswers": [
+            [
+              "What",
+              "is",
+              "it"
+            ]
+          ]
+        },
+        {
+          "id": "be-wh-12",
+          "moduleId": "be-wh",
+          "skills": [
+            "be-wh"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери вопрос о возрасте.",
+          "stimulus": "Сколько лет Мие?",
+          "explanation": "How old спрашивает возраст.",
+          "choices": [
+            {
+              "text": "How old is Mia?",
+              "lang": "en"
+            },
+            {
+              "text": "Where is Mia?",
+              "lang": "en"
+            },
+            {
+              "text": "Who is Mia?",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        }
+      ],
+      "assessmentTasks": [
+        {
+          "id": "be-wh-check-01",
+          "moduleId": "be-wh",
+          "skills": [
+            "be-wh"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Спроси, кто она.",
+          "stimulus": "___ is she?",
+          "explanation": "Who значит «кто».",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "Who",
+              "lang": "en"
+            },
+            {
+              "text": "Where",
+              "lang": "en"
+            },
+            {
+              "text": "How old",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-wh-check-02",
+          "moduleId": "be-wh",
+          "skills": [
+            "be-wh"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери вопрос о месте.",
+          "stimulus": "",
+          "explanation": "Where спрашивает о месте.",
+          "checkOnly": true,
+          "audioOnly": false,
+          "ru": "Где собака?",
+          "answer": [
+            "Where",
+            "is",
+            "the",
+            "dog"
+          ],
+          "tokens": [
+            "dog",
+            "the",
+            "is",
+            "Where"
+          ],
+          "complete": "Where is the dog?",
+          "acceptedAnswers": [
+            [
+              "Where",
+              "is",
+              "the",
+              "dog"
+            ]
+          ]
+        },
+        {
+          "id": "be-wh-check-03",
+          "moduleId": "be-wh",
+          "skills": [
+            "be-wh"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь слова для вопроса о возрасте.",
+          "stimulus": "___ ___ is Kate?",
+          "explanation": "How old спрашивает о возрасте.",
+          "checkOnly": true,
+          "acceptedText": [
+            "How old"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-wh-check-04",
+          "moduleId": "be-wh",
+          "skills": [
+            "be-wh"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Исправь порядок слов.",
+          "stimulus": "Where the boys are?",
+          "explanation": "Вопрос: Where + are + the boys.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "Where are the boys?",
+              "lang": "en"
+            },
+            {
+              "text": "Where is the boys?",
+              "lang": "en"
+            },
+            {
+              "text": "Where the boys are?",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-wh-check-05",
+          "moduleId": "be-wh",
+          "skills": [
+            "be-wh"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Послушай вопрос о месте.",
+          "stimulus": "",
+          "explanation": "Where спрашивает о месте.",
+          "speech": "Where is my bag?",
+          "audioOnly": true,
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "Where is my bag?",
+              "lang": "en"
+            },
+            {
+              "text": "Who is my bag?",
+              "lang": "en"
+            },
+            {
+              "text": "How old is my bag?",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-wh-check-06",
+          "moduleId": "be-wh",
+          "skills": [
+            "be-wh"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Спроси, кто твой учитель.",
+          "stimulus": "___ is your teacher?",
+          "explanation": "Who спрашивает о человеке.",
+          "checkOnly": true,
+          "acceptedText": [
+            "Who"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-wh-check-07",
+          "moduleId": "be-wh",
+          "skills": [
+            "be-wh"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери вопрос о цвете.",
+          "stimulus": "",
+          "explanation": "What colour спрашивает о цвете.",
+          "checkOnly": true,
+          "audioOnly": false,
+          "ru": "Какого цвета твоя шляпа?",
+          "answer": [
+            "What",
+            "colour",
+            "is",
+            "your",
+            "hat"
+          ],
+          "tokens": [
+            "hat",
+            "your",
+            "is",
+            "colour",
+            "What"
+          ],
+          "complete": "What colour is your hat?",
+          "acceptedAnswers": [
+            [
+              "What",
+              "colour",
+              "is",
+              "your",
+              "hat"
+            ]
+          ]
+        },
+        {
+          "id": "be-wh-check-08",
+          "moduleId": "be-wh",
+          "skills": [
+            "be-wh"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери вопрос «Что это?».",
+          "stimulus": "Что это?",
+          "explanation": "What спрашивает о предмете.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "What is that?",
+              "lang": "en"
+            },
+            {
+              "text": "Where is that?",
+              "lang": "en"
+            },
+            {
+              "text": "Who is that?",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "be-wh-check-09",
+          "moduleId": "be-wh",
+          "skills": [
+            "be-wh"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь форму to be.",
+          "stimulus": "How old ___ your sister?",
+          "explanation": "Одна сестра: is.",
+          "checkOnly": true,
+          "acceptedText": [
+            "is"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "be-wh-check-10",
+          "moduleId": "be-wh",
+          "skills": [
+            "be-wh"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Исправь ошибку.",
+          "stimulus": "Who are your mother?",
+          "explanation": "Один человек: is.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "Who is your mother?",
+              "lang": "en"
+            },
+            {
+              "text": "Who am your mother?",
+              "lang": "en"
+            },
+            {
+              "text": "Who are your mother?",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        }
+      ],
+      "prerequisites": [
+        "be"
+      ]
+    },
+    {
+      "id": "possessives",
+      "section": "grammar",
+      "title": "Мой, твой, его и её",
+      "description": "Показываем, кому принадлежат вещи.",
+      "rules": [
+        "my — мой; your — твой; his — его; her — её; its — его/её для животного или предмета; our — наш; their — их. Ставим это слово перед названием вещи."
+      ],
+      "examples": [
+        {
+          "en": "my book",
+          "ru": "моя книга"
+        },
+        {
+          "en": "Their bags are blue.",
+          "ru": "Их рюкзаки синие."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "possessives-01",
+          "moduleId": "possessives",
+          "skills": [
+            "possessives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Кому принадлежит рюкзак?",
+          "stimulus": "I have a bag. It is ___ bag.",
+          "explanation": "I говорю о своём рюкзаке: my.",
+          "choices": [
+            {
+              "text": "my",
+              "lang": "en"
+            },
+            {
+              "text": "your",
+              "lang": "en"
+            },
+            {
+              "text": "his",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "possessives-02",
+          "moduleId": "possessives",
+          "skills": [
+            "possessives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу о твоей книге.",
+          "stimulus": "",
+          "explanation": "Your — твой или твоя.",
+          "audioOnly": false,
+          "ru": "Это твоя книга.",
+          "answer": [
+            "This",
+            "is",
+            "your",
+            "book"
+          ],
+          "tokens": [
+            "book",
+            "your",
+            "is",
+            "This"
+          ],
+          "complete": "This is your book.",
+          "acceptedAnswers": [
+            [
+              "This",
+              "is",
+              "your",
+              "book"
+            ]
+          ]
+        },
+        {
+          "id": "possessives-03",
+          "moduleId": "possessives",
+          "skills": [
+            "possessives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь слово: его.",
+          "stimulus": "Ben has a ball. It is ___ ball.",
+          "explanation": "Ben — мальчик: his.",
+          "acceptedText": [
+            "his"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "possessives-04",
+          "moduleId": "possessives",
+          "skills": [
+            "possessives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери слово о маминой шляпе.",
+          "stimulus": "Mum has a hat. It is ___ hat.",
+          "explanation": "Для мамы: her.",
+          "choices": [
+            {
+              "text": "her",
+              "lang": "en"
+            },
+            {
+              "text": "his",
+              "lang": "en"
+            },
+            {
+              "text": "my",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "possessives-05",
+          "moduleId": "possessives",
+          "skills": [
+            "possessives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Чья миска у кота?",
+          "stimulus": "The cat has a bowl. It is ___ bowl.",
+          "explanation": "Для животного: its.",
+          "choices": [
+            {
+              "text": "its",
+              "lang": "en"
+            },
+            {
+              "text": "their",
+              "lang": "en"
+            },
+            {
+              "text": "our",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "possessives-06",
+          "moduleId": "possessives",
+          "skills": [
+            "possessives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу о нашем доме.",
+          "stimulus": "",
+          "explanation": "Our значит «наш/наша».",
+          "audioOnly": false,
+          "ru": "Это наш дом.",
+          "answer": [
+            "This",
+            "is",
+            "our",
+            "house"
+          ],
+          "tokens": [
+            "house",
+            "our",
+            "is",
+            "This"
+          ],
+          "complete": "This is our house.",
+          "acceptedAnswers": [
+            [
+              "This",
+              "is",
+              "our",
+              "house"
+            ]
+          ]
+        },
+        {
+          "id": "possessives-07",
+          "moduleId": "possessives",
+          "skills": [
+            "possessives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь слово: их.",
+          "stimulus": "The children have books. These are ___ books.",
+          "explanation": "Для нескольких владельцев: their.",
+          "acceptedText": [
+            "their"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "possessives-08",
+          "moduleId": "possessives",
+          "skills": [
+            "possessives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Исправь ошибку.",
+          "stimulus": "Anna has a doll. It is his doll.",
+          "explanation": "Anna — девочка: her doll.",
+          "choices": [
+            {
+              "text": "Anna has a doll. It is her doll.",
+              "lang": "en"
+            },
+            {
+              "text": "Anna has a doll. It is my doll.",
+              "lang": "en"
+            },
+            {
+              "text": "Anna has a doll. It is his doll.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "possessives-09",
+          "moduleId": "possessives",
+          "skills": [
+            "possessives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу о моём папе.",
+          "stimulus": "",
+          "explanation": "My значит «мой».",
+          "audioOnly": false,
+          "ru": "Мой папа добрый.",
+          "answer": [
+            "My",
+            "father",
+            "is",
+            "kind"
+          ],
+          "tokens": [
+            "kind",
+            "is",
+            "father",
+            "My"
+          ],
+          "complete": "My father is kind.",
+          "acceptedAnswers": [
+            [
+              "My",
+              "father",
+              "is",
+              "kind"
+            ]
+          ]
+        },
+        {
+          "id": "possessives-10",
+          "moduleId": "possessives",
+          "skills": [
+            "possessives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Послушай и выбери слово.",
+          "stimulus": "",
+          "explanation": "В записи сказано their.",
+          "speech": "Their bags are here.",
+          "audioOnly": true,
+          "choices": [
+            {
+              "text": "their",
+              "lang": "en"
+            },
+            {
+              "text": "our",
+              "lang": "en"
+            },
+            {
+              "text": "his",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "possessives-11",
+          "moduleId": "possessives",
+          "skills": [
+            "possessives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь слово: твой.",
+          "stimulus": "You have a pen. It is ___ pen.",
+          "explanation": "Для you используем your.",
+          "acceptedText": [
+            "your"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "possessives-12",
+          "moduleId": "possessives",
+          "skills": [
+            "possessives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери слово о птице и её гнезде.",
+          "stimulus": "The bird has a nest. It is ___ nest.",
+          "explanation": "Для животного используем its.",
+          "choices": [
+            {
+              "text": "its",
+              "lang": "en"
+            },
+            {
+              "text": "her",
+              "lang": "en"
+            },
+            {
+              "text": "our",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        }
+      ],
+      "assessmentTasks": [
+        {
+          "id": "possessives-check-01",
+          "moduleId": "possessives",
+          "skills": [
+            "possessives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери слово о своей книге.",
+          "stimulus": "I have a book. It is ___ book.",
+          "explanation": "I и my говорят о себе.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "my",
+              "lang": "en"
+            },
+            {
+              "text": "his",
+              "lang": "en"
+            },
+            {
+              "text": "their",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "possessives-check-02",
+          "moduleId": "possessives",
+          "skills": [
+            "possessives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь слово: её.",
+          "stimulus": "Lily has a cat. It is ___ cat.",
+          "explanation": "Lily — девочка: her.",
+          "checkOnly": true,
+          "acceptedText": [
+            "her"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "possessives-check-03",
+          "moduleId": "possessives",
+          "skills": [
+            "possessives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу о его мяче.",
+          "stimulus": "",
+          "explanation": "His значит «его».",
+          "checkOnly": true,
+          "audioOnly": false,
+          "ru": "Это его мяч.",
+          "answer": [
+            "This",
+            "is",
+            "his",
+            "ball"
+          ],
+          "tokens": [
+            "ball",
+            "his",
+            "is",
+            "This"
+          ],
+          "complete": "This is his ball.",
+          "acceptedAnswers": [
+            [
+              "This",
+              "is",
+              "his",
+              "ball"
+            ]
+          ]
+        },
+        {
+          "id": "possessives-check-04",
+          "moduleId": "possessives",
+          "skills": [
+            "possessives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Исправь ошибку.",
+          "stimulus": "We have a dog. It is their dog.",
+          "explanation": "We — мы: our dog.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "We have a dog. It is our dog.",
+              "lang": "en"
+            },
+            {
+              "text": "We have a dog. It is his dog.",
+              "lang": "en"
+            },
+            {
+              "text": "We have a dog. It is their dog.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "possessives-check-05",
+          "moduleId": "possessives",
+          "skills": [
+            "possessives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Послушай слово о принадлежности.",
+          "stimulus": "",
+          "explanation": "В записи звучит your.",
+          "speech": "Is this your bag?",
+          "audioOnly": true,
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "your",
+              "lang": "en"
+            },
+            {
+              "text": "my",
+              "lang": "en"
+            },
+            {
+              "text": "her",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "possessives-check-06",
+          "moduleId": "possessives",
+          "skills": [
+            "possessives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь слово: их.",
+          "stimulus": "Tom and Ben have bikes. These are ___ bikes.",
+          "explanation": "Несколько владельцев: their.",
+          "checkOnly": true,
+          "acceptedText": [
+            "their"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "possessives-check-07",
+          "moduleId": "possessives",
+          "skills": [
+            "possessives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу о её маме.",
+          "stimulus": "",
+          "explanation": "Her значит «её».",
+          "checkOnly": true,
+          "audioOnly": false,
+          "ru": "Её мама милая.",
+          "answer": [
+            "Her",
+            "mother",
+            "is",
+            "nice"
+          ],
+          "tokens": [
+            "nice",
+            "is",
+            "mother",
+            "Her"
+          ],
+          "complete": "Her mother is nice.",
+          "acceptedAnswers": [
+            [
+              "Her",
+              "mother",
+              "is",
+              "nice"
+            ]
+          ]
+        },
+        {
+          "id": "possessives-check-08",
+          "moduleId": "possessives",
+          "skills": [
+            "possessives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери слово для собачьей миски.",
+          "stimulus": "The dog has a bowl. It is ___ bowl.",
+          "explanation": "Для животного: its.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "its",
+              "lang": "en"
+            },
+            {
+              "text": "his",
+              "lang": "en"
+            },
+            {
+              "text": "our",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "possessives-check-09",
+          "moduleId": "possessives",
+          "skills": [
+            "possessives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь слово: наш.",
+          "stimulus": "We like ___ school.",
+          "explanation": "We используем с our.",
+          "checkOnly": true,
+          "acceptedText": [
+            "our"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "possessives-check-10",
+          "moduleId": "possessives",
+          "skills": [
+            "possessives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Кому принадлежат книги?",
+          "stimulus": "The girls have books. They are ___ books.",
+          "explanation": "У девочек несколько владелиц: their.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "their",
+              "lang": "en"
+            },
+            {
+              "text": "my",
+              "lang": "en"
+            },
+            {
+              "text": "his",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        }
+      ],
+      "prerequisites": [
+        "be"
+      ]
+    },
+    {
+      "id": "demonstratives",
+      "section": "grammar",
+      "title": "Этот, тот, эти и те",
+      "description": "Выбираем слово по расстоянию и числу предметов.",
+      "rules": [
+        "this — этот/эта/это рядом, один; that — тот/та/то далеко, один; these — эти рядом, несколько; those — те далеко, несколько. This/that + is; these/those + are."
+      ],
+      "examples": [
+        {
+          "en": "This is my bag.",
+          "ru": "Это мой рюкзак рядом."
+        },
+        {
+          "en": "Those are trees over there.",
+          "ru": "Вон те деревья."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "demonstratives-01",
+          "moduleId": "demonstratives",
+          "skills": [
+            "demonstratives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери близкий предмет в единственном числе.",
+          "stimulus": "___ is a book in my hand.",
+          "explanation": "This — близко и один предмет.",
+          "choices": [
+            {
+              "text": "This",
+              "lang": "en"
+            },
+            {
+              "text": "That",
+              "lang": "en"
+            },
+            {
+              "text": "These",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "demonstratives-02",
+          "moduleId": "demonstratives",
+          "skills": [
+            "demonstratives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу о далёком мяче.",
+          "stimulus": "",
+          "explanation": "That — далеко, один предмет.",
+          "audioOnly": false,
+          "ru": "То — мяч.",
+          "answer": [
+            "That",
+            "is",
+            "a",
+            "ball"
+          ],
+          "tokens": [
+            "ball",
+            "a",
+            "is",
+            "That"
+          ],
+          "complete": "That is a ball.",
+          "acceptedAnswers": [
+            [
+              "That",
+              "is",
+              "a",
+              "ball"
+            ]
+          ]
+        },
+        {
+          "id": "demonstratives-03",
+          "moduleId": "demonstratives",
+          "skills": [
+            "demonstratives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь слово: эти.",
+          "stimulus": "___ are my pens here.",
+          "explanation": "These — близко и несколько предметов.",
+          "acceptedText": [
+            "These"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "demonstratives-04",
+          "moduleId": "demonstratives",
+          "skills": [
+            "demonstratives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери далёкие предметы.",
+          "stimulus": "___ are stars in the sky.",
+          "explanation": "Those — далеко и несколько.",
+          "choices": [
+            {
+              "text": "Those",
+              "lang": "en"
+            },
+            {
+              "text": "This",
+              "lang": "en"
+            },
+            {
+              "text": "That",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "demonstratives-05",
+          "moduleId": "demonstratives",
+          "skills": [
+            "demonstratives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Исправь ошибку: один предмет рядом.",
+          "stimulus": "These is my book.",
+          "explanation": "Один предмет рядом: this is.",
+          "choices": [
+            {
+              "text": "This is my book.",
+              "lang": "en"
+            },
+            {
+              "text": "Those are my book.",
+              "lang": "en"
+            },
+            {
+              "text": "These is my book.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "demonstratives-06",
+          "moduleId": "demonstratives",
+          "skills": [
+            "demonstratives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу о близких яблоках.",
+          "stimulus": "",
+          "explanation": "These — близко и больше одного.",
+          "audioOnly": false,
+          "ru": "Это яблоки рядом.",
+          "answer": [
+            "These",
+            "are",
+            "apples"
+          ],
+          "tokens": [
+            "apples",
+            "are",
+            "These"
+          ],
+          "complete": "These are apples.",
+          "acceptedAnswers": [
+            [
+              "These",
+              "are",
+              "apples"
+            ]
+          ]
+        },
+        {
+          "id": "demonstratives-07",
+          "moduleId": "demonstratives",
+          "skills": [
+            "demonstratives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь слово: та (далеко).",
+          "stimulus": "___ is a tree over there.",
+          "explanation": "That — далеко и один предмет.",
+          "acceptedText": [
+            "That"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "demonstratives-08",
+          "moduleId": "demonstratives",
+          "skills": [
+            "demonstratives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Послушай и выбери слово.",
+          "stimulus": "",
+          "explanation": "В записи звучит those.",
+          "speech": "Those are birds.",
+          "audioOnly": true,
+          "choices": [
+            {
+              "text": "Those",
+              "lang": "en"
+            },
+            {
+              "text": "This",
+              "lang": "en"
+            },
+            {
+              "text": "These",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "demonstratives-09",
+          "moduleId": "demonstratives",
+          "skills": [
+            "demonstratives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Сколько предметов? Выбери форму.",
+          "stimulus": "One cup here: ___ is my cup.",
+          "explanation": "Один предмет здесь: this.",
+          "choices": [
+            {
+              "text": "This",
+              "lang": "en"
+            },
+            {
+              "text": "These",
+              "lang": "en"
+            },
+            {
+              "text": "Those",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "demonstratives-10",
+          "moduleId": "demonstratives",
+          "skills": [
+            "demonstratives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери фразу о тех книгах.",
+          "stimulus": "",
+          "explanation": "Those — далеко и несколько.",
+          "audioOnly": false,
+          "ru": "Вон те книги.",
+          "answer": [
+            "Those",
+            "are",
+            "books"
+          ],
+          "tokens": [
+            "books",
+            "are",
+            "Those"
+          ],
+          "complete": "Those are books.",
+          "acceptedAnswers": [
+            [
+              "Those",
+              "are",
+              "books"
+            ]
+          ]
+        },
+        {
+          "id": "demonstratives-11",
+          "moduleId": "demonstratives",
+          "skills": [
+            "demonstratives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь слово: эти (рядом).",
+          "stimulus": "___ are flowers here.",
+          "explanation": "Несколько предметов рядом: these.",
+          "acceptedText": [
+            "These"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "demonstratives-12",
+          "moduleId": "demonstratives",
+          "skills": [
+            "demonstratives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери близкую игрушку.",
+          "stimulus": "___ is my toy here.",
+          "explanation": "Одна игрушка рядом: this.",
+          "choices": [
+            {
+              "text": "This",
+              "lang": "en"
+            },
+            {
+              "text": "Those",
+              "lang": "en"
+            },
+            {
+              "text": "These",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        }
+      ],
+      "assessmentTasks": [
+        {
+          "id": "demonstratives-check-01",
+          "moduleId": "demonstratives",
+          "skills": [
+            "demonstratives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Близко, один карандаш.",
+          "stimulus": "___ is my pencil here.",
+          "explanation": "This — близко, один.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "This",
+              "lang": "en"
+            },
+            {
+              "text": "That",
+              "lang": "en"
+            },
+            {
+              "text": "These",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "demonstratives-check-02",
+          "moduleId": "demonstratives",
+          "skills": [
+            "demonstratives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь слово: те (далеко).",
+          "stimulus": "___ are birds over there.",
+          "explanation": "Those — далеко и несколько.",
+          "checkOnly": true,
+          "acceptedText": [
+            "Those"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "demonstratives-check-03",
+          "moduleId": "demonstratives",
+          "skills": [
+            "demonstratives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери предложение о близких книгах.",
+          "stimulus": "",
+          "explanation": "These — близко, несколько.",
+          "checkOnly": true,
+          "audioOnly": false,
+          "ru": "Это книги рядом.",
+          "answer": [
+            "These",
+            "are",
+            "books"
+          ],
+          "tokens": [
+            "books",
+            "are",
+            "These"
+          ],
+          "complete": "These are books.",
+          "acceptedAnswers": [
+            [
+              "These",
+              "are",
+              "books"
+            ]
+          ]
+        },
+        {
+          "id": "demonstratives-check-04",
+          "moduleId": "demonstratives",
+          "skills": [
+            "demonstratives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Исправь ошибку: далёкий один предмет.",
+          "stimulus": "Those is a tree.",
+          "explanation": "Один предмет далеко: that is.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "That is a tree.",
+              "lang": "en"
+            },
+            {
+              "text": "These are a tree.",
+              "lang": "en"
+            },
+            {
+              "text": "Those is a tree.",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "demonstratives-check-05",
+          "moduleId": "demonstratives",
+          "skills": [
+            "demonstratives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Послушай указательное слово.",
+          "stimulus": "",
+          "explanation": "В записи звучит that.",
+          "speech": "That is a house.",
+          "audioOnly": true,
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "That",
+              "lang": "en"
+            },
+            {
+              "text": "This",
+              "lang": "en"
+            },
+            {
+              "text": "These",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "demonstratives-check-06",
+          "moduleId": "demonstratives",
+          "skills": [
+            "demonstratives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь слово: этот, рядом.",
+          "stimulus": "___ is a red ball in my hand.",
+          "explanation": "Один предмет близко: this.",
+          "checkOnly": true,
+          "acceptedText": [
+            "This"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "demonstratives-check-07",
+          "moduleId": "demonstratives",
+          "skills": [
+            "demonstratives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "build",
+          "prompt": "Собери предложение о дальних звёздах.",
+          "stimulus": "",
+          "explanation": "Those — далеко, несколько.",
+          "checkOnly": true,
+          "audioOnly": false,
+          "ru": "Вон те звёзды.",
+          "answer": [
+            "Those",
+            "are",
+            "stars"
+          ],
+          "tokens": [
+            "stars",
+            "are",
+            "Those"
+          ],
+          "complete": "Those are stars.",
+          "acceptedAnswers": [
+            [
+              "Those",
+              "are",
+              "stars"
+            ]
+          ]
+        },
+        {
+          "id": "demonstratives-check-08",
+          "moduleId": "demonstratives",
+          "skills": [
+            "demonstratives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Один предмет далеко.",
+          "stimulus": "___ is a kite over there.",
+          "explanation": "Один предмет далеко: that.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "That",
+              "lang": "en"
+            },
+            {
+              "text": "This",
+              "lang": "en"
+            },
+            {
+              "text": "Those",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "demonstratives-check-09",
+          "moduleId": "demonstratives",
+          "skills": [
+            "demonstratives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "input",
+          "prompt": "Вставь слово: эти, рядом.",
+          "stimulus": "___ are my shoes here.",
+          "explanation": "Несколько предметов рядом: these.",
+          "checkOnly": true,
+          "acceptedText": [
+            "These"
+          ],
+          "inputLabel": "Короткий ответ"
+        },
+        {
+          "id": "demonstratives-check-10",
+          "moduleId": "demonstratives",
+          "skills": [
+            "demonstratives"
+          ],
+          "themes": [],
+          "difficulty": 1,
+          "kind": "choice",
+          "prompt": "Выбери форму для нескольких предметов.",
+          "stimulus": "___ are houses over there.",
+          "explanation": "Несколько далеко: those.",
+          "checkOnly": true,
+          "choices": [
+            {
+              "text": "Those",
+              "lang": "en"
+            },
+            {
+              "text": "That",
+              "lang": "en"
+            },
+            {
+              "text": "This",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        }
+      ],
+      "prerequisites": [
+        "be"
+      ]
+    },
+    {
+      "id": "family-find",
+      "section": "family-tree",
+      "title": "Найди на дереве",
+      "description": "Послушай героев и выбери портрет.",
+      "rules": [
+        "Сверху бабушка и дедушка. Их дети — David и Kate. У David и Sarah двое детей, у Kate и Tom — один.",
+        "Сначала найди того, кто говорит. My значит «мой» или «моя»."
+      ],
+      "examples": [
+        {
+          "en": "Show me my brother.",
+          "ru": "Покажи моего брата."
+        },
+        {
+          "en": "This is my aunt.",
+          "ru": "Это моя тётя."
+        }
+      ],
+      "tasks": [
+        {
+          "kind": "choice",
+          "prompt": "Говорит Lily. Нажми на нужный портрет.",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "Tom",
+              "lang": "en"
+            },
+            {
+              "text": "Ben",
+              "lang": "en"
+            },
+            {
+              "text": "Lily",
+              "lang": "en"
+            },
+            {
+              "text": "Kate",
+              "lang": "en"
+            },
+            {
+              "text": "Max",
+              "lang": "en"
+            },
+            {
+              "text": "David",
+              "lang": "en"
+            },
+            {
+              "text": "Sarah",
+              "lang": "en"
+            },
+            {
+              "text": "George",
+              "lang": "en"
+            },
+            {
+              "text": "Mary",
+              "lang": "en"
+            }
+          ],
+          "correct": 4,
+          "audioOnly": true,
+          "speech": "I am Lily. Show me my brother.",
+          "treePick": true,
+          "focus": "Lily",
+          "explanation": "Max — брат для Lily. Max is Lily’s brother.",
+          "id": "family-find-learn-01",
+          "moduleId": "family-find",
+          "skills": [
+            "family-find"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "choice",
+          "prompt": "Говорит Lily. Нажми на нужный портрет.",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "Ben",
+              "lang": "en"
+            },
+            {
+              "text": "David",
+              "lang": "en"
+            },
+            {
+              "text": "Max",
+              "lang": "en"
+            },
+            {
+              "text": "Lily",
+              "lang": "en"
+            },
+            {
+              "text": "Tom",
+              "lang": "en"
+            },
+            {
+              "text": "Mary",
+              "lang": "en"
+            },
+            {
+              "text": "Sarah",
+              "lang": "en"
+            },
+            {
+              "text": "Kate",
+              "lang": "en"
+            },
+            {
+              "text": "George",
+              "lang": "en"
+            }
+          ],
+          "correct": 6,
+          "audioOnly": true,
+          "speech": "I am Lily. Show me my mother.",
+          "treePick": true,
+          "focus": "Lily",
+          "explanation": "Sarah — мама для Lily. Sarah is Lily’s mother.",
+          "id": "family-find-learn-02",
+          "moduleId": "family-find",
+          "skills": [
+            "family-find"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "choice",
+          "prompt": "Говорит Lily. Нажми на нужный портрет.",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "Tom",
+              "lang": "en"
+            },
+            {
+              "text": "Ben",
+              "lang": "en"
+            },
+            {
+              "text": "David",
+              "lang": "en"
+            },
+            {
+              "text": "Mary",
+              "lang": "en"
+            },
+            {
+              "text": "Kate",
+              "lang": "en"
+            },
+            {
+              "text": "George",
+              "lang": "en"
+            },
+            {
+              "text": "Sarah",
+              "lang": "en"
+            },
+            {
+              "text": "Lily",
+              "lang": "en"
+            },
+            {
+              "text": "Max",
+              "lang": "en"
+            }
+          ],
+          "correct": 2,
+          "audioOnly": true,
+          "speech": "I am Lily. Show me my father.",
+          "treePick": true,
+          "focus": "Lily",
+          "explanation": "David — папа для Lily. David is Lily’s father.",
+          "id": "family-find-learn-03",
+          "moduleId": "family-find",
+          "skills": [
+            "family-find"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "choice",
+          "prompt": "Говорит Lily. Нажми на нужный портрет.",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "Tom",
+              "lang": "en"
+            },
+            {
+              "text": "George",
+              "lang": "en"
+            },
+            {
+              "text": "Max",
+              "lang": "en"
+            },
+            {
+              "text": "Ben",
+              "lang": "en"
+            },
+            {
+              "text": "Lily",
+              "lang": "en"
+            },
+            {
+              "text": "Sarah",
+              "lang": "en"
+            },
+            {
+              "text": "Kate",
+              "lang": "en"
+            },
+            {
+              "text": "David",
+              "lang": "en"
+            },
+            {
+              "text": "Mary",
+              "lang": "en"
+            }
+          ],
+          "correct": 6,
+          "audioOnly": true,
+          "speech": "I am Lily. Show me my aunt.",
+          "treePick": true,
+          "focus": "Lily",
+          "explanation": "Kate — тётя для Lily. Kate is Lily’s aunt.",
+          "id": "family-find-learn-04",
+          "moduleId": "family-find",
+          "skills": [
+            "family-find"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "choice",
+          "prompt": "Говорит Lily. Нажми на нужный портрет.",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "Max",
+              "lang": "en"
+            },
+            {
+              "text": "Mary",
+              "lang": "en"
+            },
+            {
+              "text": "Lily",
+              "lang": "en"
+            },
+            {
+              "text": "Tom",
+              "lang": "en"
+            },
+            {
+              "text": "Kate",
+              "lang": "en"
+            },
+            {
+              "text": "Sarah",
+              "lang": "en"
+            },
+            {
+              "text": "David",
+              "lang": "en"
+            },
+            {
+              "text": "Ben",
+              "lang": "en"
+            },
+            {
+              "text": "George",
+              "lang": "en"
+            }
+          ],
+          "correct": 3,
+          "audioOnly": true,
+          "speech": "I am Lily. Show me my uncle.",
+          "treePick": true,
+          "focus": "Lily",
+          "explanation": "Tom — дядя для Lily. Tom is Lily’s uncle.",
+          "id": "family-find-learn-05",
+          "moduleId": "family-find",
+          "skills": [
+            "family-find"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "choice",
+          "prompt": "Говорит Lily. Нажми на нужный портрет.",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "Kate",
+              "lang": "en"
+            },
+            {
+              "text": "Lily",
+              "lang": "en"
+            },
+            {
+              "text": "George",
+              "lang": "en"
+            },
+            {
+              "text": "Tom",
+              "lang": "en"
+            },
+            {
+              "text": "Mary",
+              "lang": "en"
+            },
+            {
+              "text": "David",
+              "lang": "en"
+            },
+            {
+              "text": "Max",
+              "lang": "en"
+            },
+            {
+              "text": "Ben",
+              "lang": "en"
+            },
+            {
+              "text": "Sarah",
+              "lang": "en"
+            }
+          ],
+          "correct": 7,
+          "audioOnly": true,
+          "speech": "I am Lily. Show me my cousin.",
+          "treePick": true,
+          "focus": "Lily",
+          "explanation": "Ben — двоюродный брат для Lily. Ben is Lily’s cousin.",
+          "id": "family-find-learn-06",
+          "moduleId": "family-find",
+          "skills": [
+            "family-find"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "choice",
+          "prompt": "Говорит Lily. Нажми на нужный портрет.",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "Sarah",
+              "lang": "en"
+            },
+            {
+              "text": "David",
+              "lang": "en"
+            },
+            {
+              "text": "Tom",
+              "lang": "en"
+            },
+            {
+              "text": "Max",
+              "lang": "en"
+            },
+            {
+              "text": "Mary",
+              "lang": "en"
+            },
+            {
+              "text": "Ben",
+              "lang": "en"
+            },
+            {
+              "text": "Kate",
+              "lang": "en"
+            },
+            {
+              "text": "Lily",
+              "lang": "en"
+            },
+            {
+              "text": "George",
+              "lang": "en"
+            }
+          ],
+          "correct": 4,
+          "audioOnly": true,
+          "speech": "I am Lily. Show me my grandmother.",
+          "treePick": true,
+          "focus": "Lily",
+          "explanation": "Mary — бабушка для Lily. Mary is Lily’s grandmother.",
+          "id": "family-find-learn-07",
+          "moduleId": "family-find",
+          "skills": [
+            "family-find"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "choice",
+          "prompt": "Говорит Lily. Нажми на нужный портрет.",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "Sarah",
+              "lang": "en"
+            },
+            {
+              "text": "Lily",
+              "lang": "en"
+            },
+            {
+              "text": "David",
+              "lang": "en"
+            },
+            {
+              "text": "Mary",
+              "lang": "en"
+            },
+            {
+              "text": "Ben",
+              "lang": "en"
+            },
+            {
+              "text": "Tom",
+              "lang": "en"
+            },
+            {
+              "text": "Kate",
+              "lang": "en"
+            },
+            {
+              "text": "Max",
+              "lang": "en"
+            },
+            {
+              "text": "George",
+              "lang": "en"
+            }
+          ],
+          "correct": 8,
+          "audioOnly": true,
+          "speech": "I am Lily. Show me my grandfather.",
+          "treePick": true,
+          "focus": "Lily",
+          "explanation": "George — дедушка для Lily. George is Lily’s grandfather.",
+          "id": "family-find-learn-08",
+          "moduleId": "family-find",
+          "skills": [
+            "family-find"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "choice",
+          "prompt": "Говорит Max. Нажми на нужный портрет.",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "David",
+              "lang": "en"
+            },
+            {
+              "text": "Tom",
+              "lang": "en"
+            },
+            {
+              "text": "Sarah",
+              "lang": "en"
+            },
+            {
+              "text": "George",
+              "lang": "en"
+            },
+            {
+              "text": "Ben",
+              "lang": "en"
+            },
+            {
+              "text": "Kate",
+              "lang": "en"
+            },
+            {
+              "text": "Mary",
+              "lang": "en"
+            },
+            {
+              "text": "Max",
+              "lang": "en"
+            },
+            {
+              "text": "Lily",
+              "lang": "en"
+            }
+          ],
+          "correct": 8,
+          "audioOnly": true,
+          "speech": "I am Max. Show me my sister.",
+          "treePick": true,
+          "focus": "Max",
+          "explanation": "Lily — сестра для Max. Lily is Max’s sister.",
+          "id": "family-find-learn-09",
+          "moduleId": "family-find",
+          "skills": [
+            "family-find"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "choice",
+          "prompt": "Говорит Sarah. Нажми на нужный портрет.",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "Max",
+              "lang": "en"
+            },
+            {
+              "text": "George",
+              "lang": "en"
+            },
+            {
+              "text": "Ben",
+              "lang": "en"
+            },
+            {
+              "text": "Mary",
+              "lang": "en"
+            },
+            {
+              "text": "David",
+              "lang": "en"
+            },
+            {
+              "text": "Lily",
+              "lang": "en"
+            },
+            {
+              "text": "Kate",
+              "lang": "en"
+            },
+            {
+              "text": "Tom",
+              "lang": "en"
+            },
+            {
+              "text": "Sarah",
+              "lang": "en"
+            }
+          ],
+          "correct": 5,
+          "audioOnly": true,
+          "speech": "I am Sarah. Show me my daughter.",
+          "treePick": true,
+          "focus": "Sarah",
+          "explanation": "Lily — дочь для Sarah. Lily is Sarah’s daughter.",
+          "id": "family-find-learn-10",
+          "moduleId": "family-find",
+          "skills": [
+            "family-find"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "choice",
+          "prompt": "Говорит David. Нажми на нужный портрет.",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "Mary",
+              "lang": "en"
+            },
+            {
+              "text": "Lily",
+              "lang": "en"
+            },
+            {
+              "text": "Kate",
+              "lang": "en"
+            },
+            {
+              "text": "George",
+              "lang": "en"
+            },
+            {
+              "text": "Tom",
+              "lang": "en"
+            },
+            {
+              "text": "David",
+              "lang": "en"
+            },
+            {
+              "text": "Max",
+              "lang": "en"
+            },
+            {
+              "text": "Sarah",
+              "lang": "en"
+            },
+            {
+              "text": "Ben",
+              "lang": "en"
+            }
+          ],
+          "correct": 6,
+          "audioOnly": true,
+          "speech": "I am David. Show me my son.",
+          "treePick": true,
+          "focus": "David",
+          "explanation": "Max — сын для David. Max is David’s son.",
+          "id": "family-find-learn-11",
+          "moduleId": "family-find",
+          "skills": [
+            "family-find"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "choice",
+          "prompt": "Говорит Kate. Нажми на нужный портрет.",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "Ben",
+              "lang": "en"
+            },
+            {
+              "text": "Mary",
+              "lang": "en"
+            },
+            {
+              "text": "Kate",
+              "lang": "en"
+            },
+            {
+              "text": "Tom",
+              "lang": "en"
+            },
+            {
+              "text": "Sarah",
+              "lang": "en"
+            },
+            {
+              "text": "David",
+              "lang": "en"
+            },
+            {
+              "text": "George",
+              "lang": "en"
+            },
+            {
+              "text": "Max",
+              "lang": "en"
+            },
+            {
+              "text": "Lily",
+              "lang": "en"
+            }
+          ],
+          "correct": 5,
+          "audioOnly": true,
+          "speech": "I am Kate. Show me my brother.",
+          "treePick": true,
+          "focus": "Kate",
+          "explanation": "David — брат для Kate. David is Kate’s brother.",
+          "id": "family-find-learn-12",
+          "moduleId": "family-find",
+          "skills": [
+            "family-find"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        }
+      ],
+      "assessmentTasks": [
+        {
+          "kind": "choice",
+          "prompt": "Говорит Tom. Нажми на нужный портрет.",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "Kate",
+              "lang": "en"
+            },
+            {
+              "text": "Ben",
+              "lang": "en"
+            },
+            {
+              "text": "George",
+              "lang": "en"
+            },
+            {
+              "text": "Tom",
+              "lang": "en"
+            },
+            {
+              "text": "Mary",
+              "lang": "en"
+            },
+            {
+              "text": "Sarah",
+              "lang": "en"
+            },
+            {
+              "text": "Max",
+              "lang": "en"
+            },
+            {
+              "text": "David",
+              "lang": "en"
+            },
+            {
+              "text": "Lily",
+              "lang": "en"
+            }
+          ],
+          "correct": 1,
+          "audioOnly": true,
+          "speech": "I am Tom. Show me my son.",
+          "treePick": true,
+          "focus": "Tom",
+          "explanation": "Ben — сын для Tom. Ben is Tom’s son.",
+          "id": "family-find-test-01",
+          "moduleId": "family-find",
+          "skills": [
+            "family-find"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Говорит Ben. Нажми на нужный портрет.",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "Max",
+              "lang": "en"
+            },
+            {
+              "text": "Ben",
+              "lang": "en"
+            },
+            {
+              "text": "Mary",
+              "lang": "en"
+            },
+            {
+              "text": "Tom",
+              "lang": "en"
+            },
+            {
+              "text": "George",
+              "lang": "en"
+            },
+            {
+              "text": "Sarah",
+              "lang": "en"
+            },
+            {
+              "text": "Lily",
+              "lang": "en"
+            },
+            {
+              "text": "David",
+              "lang": "en"
+            },
+            {
+              "text": "Kate",
+              "lang": "en"
+            }
+          ],
+          "correct": 8,
+          "audioOnly": true,
+          "speech": "I am Ben. Show me my mother.",
+          "treePick": true,
+          "focus": "Ben",
+          "explanation": "Kate — мама для Ben. Kate is Ben’s mother.",
+          "id": "family-find-test-02",
+          "moduleId": "family-find",
+          "skills": [
+            "family-find"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Говорит Ben. Нажми на нужный портрет.",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "Max",
+              "lang": "en"
+            },
+            {
+              "text": "Kate",
+              "lang": "en"
+            },
+            {
+              "text": "Tom",
+              "lang": "en"
+            },
+            {
+              "text": "George",
+              "lang": "en"
+            },
+            {
+              "text": "Ben",
+              "lang": "en"
+            },
+            {
+              "text": "Mary",
+              "lang": "en"
+            },
+            {
+              "text": "David",
+              "lang": "en"
+            },
+            {
+              "text": "Sarah",
+              "lang": "en"
+            },
+            {
+              "text": "Lily",
+              "lang": "en"
+            }
+          ],
+          "correct": 2,
+          "audioOnly": true,
+          "speech": "I am Ben. Show me my father.",
+          "treePick": true,
+          "focus": "Ben",
+          "explanation": "Tom — папа для Ben. Tom is Ben’s father.",
+          "id": "family-find-test-03",
+          "moduleId": "family-find",
+          "skills": [
+            "family-find"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Говорит Ben. Нажми на нужный портрет.",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "Ben",
+              "lang": "en"
+            },
+            {
+              "text": "Tom",
+              "lang": "en"
+            },
+            {
+              "text": "Kate",
+              "lang": "en"
+            },
+            {
+              "text": "Lily",
+              "lang": "en"
+            },
+            {
+              "text": "Max",
+              "lang": "en"
+            },
+            {
+              "text": "David",
+              "lang": "en"
+            },
+            {
+              "text": "George",
+              "lang": "en"
+            },
+            {
+              "text": "Sarah",
+              "lang": "en"
+            },
+            {
+              "text": "Mary",
+              "lang": "en"
+            }
+          ],
+          "correct": 5,
+          "audioOnly": true,
+          "speech": "I am Ben. Show me my uncle.",
+          "treePick": true,
+          "focus": "Ben",
+          "explanation": "David — дядя для Ben. David is Ben’s uncle.",
+          "id": "family-find-test-04",
+          "moduleId": "family-find",
+          "skills": [
+            "family-find"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Говорит Ben. Нажми на нужный портрет.",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "Tom",
+              "lang": "en"
+            },
+            {
+              "text": "Lily",
+              "lang": "en"
+            },
+            {
+              "text": "George",
+              "lang": "en"
+            },
+            {
+              "text": "Kate",
+              "lang": "en"
+            },
+            {
+              "text": "David",
+              "lang": "en"
+            },
+            {
+              "text": "Mary",
+              "lang": "en"
+            },
+            {
+              "text": "Max",
+              "lang": "en"
+            },
+            {
+              "text": "Sarah",
+              "lang": "en"
+            },
+            {
+              "text": "Ben",
+              "lang": "en"
+            }
+          ],
+          "correct": 7,
+          "audioOnly": true,
+          "speech": "I am Ben. Show me my aunt.",
+          "treePick": true,
+          "focus": "Ben",
+          "explanation": "Sarah — тётя для Ben. Sarah is Ben’s aunt.",
+          "id": "family-find-test-05",
+          "moduleId": "family-find",
+          "skills": [
+            "family-find"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Говорит Ben. Нажми на нужный портрет.",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "David",
+              "lang": "en"
+            },
+            {
+              "text": "George",
+              "lang": "en"
+            },
+            {
+              "text": "Lily",
+              "lang": "en"
+            },
+            {
+              "text": "Kate",
+              "lang": "en"
+            },
+            {
+              "text": "Max",
+              "lang": "en"
+            },
+            {
+              "text": "Ben",
+              "lang": "en"
+            },
+            {
+              "text": "Tom",
+              "lang": "en"
+            },
+            {
+              "text": "Mary",
+              "lang": "en"
+            },
+            {
+              "text": "Sarah",
+              "lang": "en"
+            }
+          ],
+          "correct": 7,
+          "audioOnly": true,
+          "speech": "I am Ben. Show me my grandma.",
+          "treePick": true,
+          "focus": "Ben",
+          "explanation": "Mary — бабушка для Ben. Mary is Ben’s grandma.",
+          "id": "family-find-test-06",
+          "moduleId": "family-find",
+          "skills": [
+            "family-find"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Говорит Ben. Нажми на нужный портрет.",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "George",
+              "lang": "en"
+            },
+            {
+              "text": "Mary",
+              "lang": "en"
+            },
+            {
+              "text": "Max",
+              "lang": "en"
+            },
+            {
+              "text": "Kate",
+              "lang": "en"
+            },
+            {
+              "text": "Sarah",
+              "lang": "en"
+            },
+            {
+              "text": "David",
+              "lang": "en"
+            },
+            {
+              "text": "Lily",
+              "lang": "en"
+            },
+            {
+              "text": "Tom",
+              "lang": "en"
+            },
+            {
+              "text": "Ben",
+              "lang": "en"
+            }
+          ],
+          "correct": 0,
+          "audioOnly": true,
+          "speech": "I am Ben. Show me my grandpa.",
+          "treePick": true,
+          "focus": "Ben",
+          "explanation": "George — дедушка для Ben. George is Ben’s grandpa.",
+          "id": "family-find-test-07",
+          "moduleId": "family-find",
+          "skills": [
+            "family-find"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Говорит Max. Нажми на нужный портрет.",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "Lily",
+              "lang": "en"
+            },
+            {
+              "text": "Mary",
+              "lang": "en"
+            },
+            {
+              "text": "George",
+              "lang": "en"
+            },
+            {
+              "text": "Tom",
+              "lang": "en"
+            },
+            {
+              "text": "Sarah",
+              "lang": "en"
+            },
+            {
+              "text": "Max",
+              "lang": "en"
+            },
+            {
+              "text": "David",
+              "lang": "en"
+            },
+            {
+              "text": "Ben",
+              "lang": "en"
+            },
+            {
+              "text": "Kate",
+              "lang": "en"
+            }
+          ],
+          "correct": 7,
+          "audioOnly": true,
+          "speech": "I am Max. Show me my cousin.",
+          "treePick": true,
+          "focus": "Max",
+          "explanation": "Ben — двоюродный брат для Max. Ben is Max’s cousin.",
+          "id": "family-find-test-08",
+          "moduleId": "family-find",
+          "skills": [
+            "family-find"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Говорит Max. Нажми на нужный портрет.",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "Mary",
+              "lang": "en"
+            },
+            {
+              "text": "Kate",
+              "lang": "en"
+            },
+            {
+              "text": "Ben",
+              "lang": "en"
+            },
+            {
+              "text": "George",
+              "lang": "en"
+            },
+            {
+              "text": "Max",
+              "lang": "en"
+            },
+            {
+              "text": "Lily",
+              "lang": "en"
+            },
+            {
+              "text": "David",
+              "lang": "en"
+            },
+            {
+              "text": "Sarah",
+              "lang": "en"
+            },
+            {
+              "text": "Tom",
+              "lang": "en"
+            }
+          ],
+          "correct": 7,
+          "audioOnly": true,
+          "speech": "I am Max. Show me my mum.",
+          "treePick": true,
+          "focus": "Max",
+          "explanation": "Sarah — мама для Max. Sarah is Max’s mum.",
+          "id": "family-find-test-09",
+          "moduleId": "family-find",
+          "skills": [
+            "family-find"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Говорит Max. Нажми на нужный портрет.",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "Lily",
+              "lang": "en"
+            },
+            {
+              "text": "Max",
+              "lang": "en"
+            },
+            {
+              "text": "Mary",
+              "lang": "en"
+            },
+            {
+              "text": "Sarah",
+              "lang": "en"
+            },
+            {
+              "text": "Tom",
+              "lang": "en"
+            },
+            {
+              "text": "Kate",
+              "lang": "en"
+            },
+            {
+              "text": "Ben",
+              "lang": "en"
+            },
+            {
+              "text": "George",
+              "lang": "en"
+            },
+            {
+              "text": "David",
+              "lang": "en"
+            }
+          ],
+          "correct": 8,
+          "audioOnly": true,
+          "speech": "I am Max. Show me my dad.",
+          "treePick": true,
+          "focus": "Max",
+          "explanation": "David — папа для Max. David is Max’s dad.",
+          "id": "family-find-test-10",
+          "moduleId": "family-find",
+          "skills": [
+            "family-find"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Говорит George. Нажми на нужный портрет.",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "George",
+              "lang": "en"
+            },
+            {
+              "text": "David",
+              "lang": "en"
+            },
+            {
+              "text": "Max",
+              "lang": "en"
+            },
+            {
+              "text": "Lily",
+              "lang": "en"
+            },
+            {
+              "text": "Kate",
+              "lang": "en"
+            },
+            {
+              "text": "Ben",
+              "lang": "en"
+            },
+            {
+              "text": "Mary",
+              "lang": "en"
+            },
+            {
+              "text": "Tom",
+              "lang": "en"
+            },
+            {
+              "text": "Sarah",
+              "lang": "en"
+            }
+          ],
+          "correct": 4,
+          "audioOnly": true,
+          "speech": "I am George. Show me my daughter.",
+          "treePick": true,
+          "focus": "George",
+          "explanation": "Kate — дочь для George. Kate is George’s daughter.",
+          "id": "family-find-test-11",
+          "moduleId": "family-find",
+          "skills": [
+            "family-find"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Говорит Mary. Нажми на нужный портрет.",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "David",
+              "lang": "en"
+            },
+            {
+              "text": "Mary",
+              "lang": "en"
+            },
+            {
+              "text": "George",
+              "lang": "en"
+            },
+            {
+              "text": "Ben",
+              "lang": "en"
+            },
+            {
+              "text": "Sarah",
+              "lang": "en"
+            },
+            {
+              "text": "Lily",
+              "lang": "en"
+            },
+            {
+              "text": "Tom",
+              "lang": "en"
+            },
+            {
+              "text": "Max",
+              "lang": "en"
+            },
+            {
+              "text": "Kate",
+              "lang": "en"
+            }
+          ],
+          "correct": 0,
+          "audioOnly": true,
+          "speech": "I am Mary. Show me my son.",
+          "treePick": true,
+          "focus": "Mary",
+          "explanation": "David — сын для Mary. David is Mary’s son.",
+          "id": "family-find-test-12",
+          "moduleId": "family-find",
+          "skills": [
+            "family-find"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Говорит Mary. Нажми на нужный портрет.",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "Lily",
+              "lang": "en"
+            },
+            {
+              "text": "George",
+              "lang": "en"
+            },
+            {
+              "text": "Max",
+              "lang": "en"
+            },
+            {
+              "text": "Mary",
+              "lang": "en"
+            },
+            {
+              "text": "Sarah",
+              "lang": "en"
+            },
+            {
+              "text": "Kate",
+              "lang": "en"
+            },
+            {
+              "text": "Tom",
+              "lang": "en"
+            },
+            {
+              "text": "Ben",
+              "lang": "en"
+            },
+            {
+              "text": "David",
+              "lang": "en"
+            }
+          ],
+          "correct": 0,
+          "audioOnly": true,
+          "speech": "I am Mary. Show me my granddaughter.",
+          "treePick": true,
+          "focus": "Mary",
+          "explanation": "Lily — внучка для Mary. Lily is Mary’s granddaughter.",
+          "id": "family-find-test-13",
+          "moduleId": "family-find",
+          "skills": [
+            "family-find"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Говорит David. Нажми на нужный портрет.",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "David",
+              "lang": "en"
+            },
+            {
+              "text": "Sarah",
+              "lang": "en"
+            },
+            {
+              "text": "Mary",
+              "lang": "en"
+            },
+            {
+              "text": "Kate",
+              "lang": "en"
+            },
+            {
+              "text": "Tom",
+              "lang": "en"
+            },
+            {
+              "text": "Max",
+              "lang": "en"
+            },
+            {
+              "text": "Lily",
+              "lang": "en"
+            },
+            {
+              "text": "George",
+              "lang": "en"
+            },
+            {
+              "text": "Ben",
+              "lang": "en"
+            }
+          ],
+          "correct": 3,
+          "audioOnly": true,
+          "speech": "I am David. Show me my sister.",
+          "treePick": true,
+          "focus": "David",
+          "explanation": "Kate — сестра для David. Kate is David’s sister.",
+          "id": "family-find-test-14",
+          "moduleId": "family-find",
+          "skills": [
+            "family-find"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "family-roles",
+      "section": "family-tree",
+      "title": "Кто кому кем приходится?",
+      "description": "Меняем рассказчика и соединяем пары стилусом.",
+      "rules": [
+        "Читай от имени с маленьким хвостиком ’s. Lily’s brother — брат Лили.",
+        "Один и тот же Max — брат для Lily и сын для Sarah. Cousin — двоюродный брат или сестра."
+      ],
+      "examples": [
+        {
+          "en": "Who is Sarah to Lily?",
+          "ru": "Кем Сара приходится Лили?"
+        },
+        {
+          "en": "Lily is Sarah’s daughter.",
+          "ru": "Лили — дочь Сары."
+        }
+      ],
+      "tasks": [
+        {
+          "kind": "choice",
+          "prompt": "Кем приходится один герой другому?",
+          "stimulus": "Who is Max to Lily?",
+          "ru": "",
+          "choices": [
+            {
+              "text": "sister",
+              "lang": "en"
+            },
+            {
+              "text": "brother",
+              "lang": "en"
+            },
+            {
+              "text": "mother",
+              "lang": "en"
+            }
+          ],
+          "correct": 1,
+          "figure": {
+            "type": "family",
+            "focus": "Lily"
+          },
+          "explanation": "Max — брат для Lily. Max is Lily’s brother.",
+          "id": "family-roles-learn-01",
+          "moduleId": "family-roles",
+          "skills": [
+            "family-roles"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кем приходится один герой другому?",
+          "stimulus": "David is Lily’s ___.",
+          "ru": "",
+          "choices": [
+            {
+              "text": "brother",
+              "lang": "en"
+            },
+            {
+              "text": "mother",
+              "lang": "en"
+            },
+            {
+              "text": "father",
+              "lang": "en"
+            }
+          ],
+          "correct": 2,
+          "figure": {
+            "type": "family",
+            "focus": "Lily"
+          },
+          "explanation": "David — папа для Lily. David is Lily’s father.",
+          "id": "family-roles-learn-02",
+          "moduleId": "family-roles",
+          "skills": [
+            "family-roles"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кем приходится один герой другому?",
+          "stimulus": "Who is Tom to Lily?",
+          "ru": "",
+          "choices": [
+            {
+              "text": "mother",
+              "lang": "en"
+            },
+            {
+              "text": "son",
+              "lang": "en"
+            },
+            {
+              "text": "uncle",
+              "lang": "en"
+            }
+          ],
+          "correct": 2,
+          "figure": {
+            "type": "family",
+            "focus": "Lily"
+          },
+          "explanation": "Tom — дядя для Lily. Tom is Lily’s uncle.",
+          "id": "family-roles-learn-03",
+          "moduleId": "family-roles",
+          "skills": [
+            "family-roles"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кем приходится один герой другому?",
+          "stimulus": "Mary is Lily’s ___.",
+          "ru": "",
+          "choices": [
+            {
+              "text": "grandmother",
+              "lang": "en"
+            },
+            {
+              "text": "son",
+              "lang": "en"
+            },
+            {
+              "text": "father",
+              "lang": "en"
+            }
+          ],
+          "correct": 0,
+          "figure": {
+            "type": "family",
+            "focus": "Lily"
+          },
+          "explanation": "Mary — бабушка для Lily. Mary is Lily’s grandmother.",
+          "id": "family-roles-learn-04",
+          "moduleId": "family-roles",
+          "skills": [
+            "family-roles"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кем приходится один герой другому?",
+          "stimulus": "Who is Lily to Max?",
+          "ru": "",
+          "choices": [
+            {
+              "text": "daughter",
+              "lang": "en"
+            },
+            {
+              "text": "sister",
+              "lang": "en"
+            },
+            {
+              "text": "father",
+              "lang": "en"
+            }
+          ],
+          "correct": 1,
+          "figure": {
+            "type": "family",
+            "focus": "Max"
+          },
+          "explanation": "Lily — сестра для Max. Lily is Max’s sister.",
+          "id": "family-roles-learn-05",
+          "moduleId": "family-roles",
+          "skills": [
+            "family-roles"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кем приходится один герой другому?",
+          "stimulus": "Max is David’s ___.",
+          "ru": "",
+          "choices": [
+            {
+              "text": "son",
+              "lang": "en"
+            },
+            {
+              "text": "daughter",
+              "lang": "en"
+            },
+            {
+              "text": "aunt",
+              "lang": "en"
+            }
+          ],
+          "correct": 0,
+          "figure": {
+            "type": "family",
+            "focus": "David"
+          },
+          "explanation": "Max — сын для David. Max is David’s son.",
+          "id": "family-roles-learn-06",
+          "moduleId": "family-roles",
+          "skills": [
+            "family-roles"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кем приходится один герой другому?",
+          "stimulus": "Who is Ben to Tom?",
+          "ru": "",
+          "choices": [
+            {
+              "text": "son",
+              "lang": "en"
+            },
+            {
+              "text": "sister",
+              "lang": "en"
+            },
+            {
+              "text": "brother",
+              "lang": "en"
+            }
+          ],
+          "correct": 0,
+          "figure": {
+            "type": "family",
+            "focus": "Tom"
+          },
+          "explanation": "Ben — сын для Tom. Ben is Tom’s son.",
+          "id": "family-roles-learn-07",
+          "moduleId": "family-roles",
+          "skills": [
+            "family-roles"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кем приходится один герой другому?",
+          "stimulus": "Tom is Ben’s ___.",
+          "ru": "",
+          "choices": [
+            {
+              "text": "brother",
+              "lang": "en"
+            },
+            {
+              "text": "mother",
+              "lang": "en"
+            },
+            {
+              "text": "father",
+              "lang": "en"
+            }
+          ],
+          "correct": 2,
+          "figure": {
+            "type": "family",
+            "focus": "Ben"
+          },
+          "explanation": "Tom — папа для Ben. Tom is Ben’s father.",
+          "id": "family-roles-learn-08",
+          "moduleId": "family-roles",
+          "skills": [
+            "family-roles"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кем приходится один герой другому?",
+          "stimulus": "Who is Sarah to Ben?",
+          "ru": "",
+          "choices": [
+            {
+              "text": "aunt",
+              "lang": "en"
+            },
+            {
+              "text": "mother",
+              "lang": "en"
+            },
+            {
+              "text": "son",
+              "lang": "en"
+            }
+          ],
+          "correct": 0,
+          "figure": {
+            "type": "family",
+            "focus": "Ben"
+          },
+          "explanation": "Sarah — тётя для Ben. Sarah is Ben’s aunt.",
+          "id": "family-roles-learn-09",
+          "moduleId": "family-roles",
+          "skills": [
+            "family-roles"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кем приходится один герой другому?",
+          "stimulus": "George is Ben’s ___.",
+          "ru": "",
+          "choices": [
+            {
+              "text": "son",
+              "lang": "en"
+            },
+            {
+              "text": "father",
+              "lang": "en"
+            },
+            {
+              "text": "grandpa",
+              "lang": "en"
+            }
+          ],
+          "correct": 2,
+          "figure": {
+            "type": "family",
+            "focus": "Ben"
+          },
+          "explanation": "George — дедушка для Ben. George is Ben’s grandpa.",
+          "id": "family-roles-learn-10",
+          "moduleId": "family-roles",
+          "skills": [
+            "family-roles"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кем приходится один герой другому?",
+          "stimulus": "Who is Sarah to Max?",
+          "ru": "",
+          "choices": [
+            {
+              "text": "mum",
+              "lang": "en"
+            },
+            {
+              "text": "father",
+              "lang": "en"
+            },
+            {
+              "text": "daughter",
+              "lang": "en"
+            }
+          ],
+          "correct": 0,
+          "figure": {
+            "type": "family",
+            "focus": "Max"
+          },
+          "explanation": "Sarah — мама для Max. Sarah is Max’s mum.",
+          "id": "family-roles-learn-11",
+          "moduleId": "family-roles",
+          "skills": [
+            "family-roles"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кем приходится один герой другому?",
+          "stimulus": "Kate is George’s ___.",
+          "ru": "",
+          "choices": [
+            {
+              "text": "daughter",
+              "lang": "en"
+            },
+            {
+              "text": "aunt",
+              "lang": "en"
+            },
+            {
+              "text": "uncle",
+              "lang": "en"
+            }
+          ],
+          "correct": 0,
+          "figure": {
+            "type": "family",
+            "focus": "George"
+          },
+          "explanation": "Kate — дочь для George. Kate is George’s daughter.",
+          "id": "family-roles-learn-12",
+          "moduleId": "family-roles",
+          "skills": [
+            "family-roles"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кем приходится один герой другому?",
+          "stimulus": "Who is Lily to Mary?",
+          "ru": "",
+          "choices": [
+            {
+              "text": "brother",
+              "lang": "en"
+            },
+            {
+              "text": "sister",
+              "lang": "en"
+            },
+            {
+              "text": "granddaughter",
+              "lang": "en"
+            }
+          ],
+          "correct": 2,
+          "figure": {
+            "type": "family",
+            "focus": "Mary"
+          },
+          "explanation": "Lily — внучка для Mary. Lily is Mary’s granddaughter.",
+          "id": "family-roles-learn-13",
+          "moduleId": "family-roles",
+          "skills": [
+            "family-roles"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "matching",
+          "prompt": "Соедини имена и родственные связи. Говорит Lily.",
+          "stimulus": "",
+          "figure": {
+            "type": "family",
+            "focus": "Lily"
+          },
+          "pairs": [
+            {
+              "left": "Sarah",
+              "right": "mother"
+            },
+            {
+              "left": "Ben",
+              "right": "cousin"
+            },
+            {
+              "left": "Max",
+              "right": "brother"
+            }
+          ],
+          "explanation": "Sarah — mother · Ben — cousin · Max — brother",
+          "id": "family-roles-learn-14",
+          "moduleId": "family-roles",
+          "skills": [
+            "family-roles"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "matching",
+          "prompt": "Соедини имена и родственные связи. Говорит Ben.",
+          "stimulus": "",
+          "figure": {
+            "type": "family",
+            "focus": "Ben"
+          },
+          "pairs": [
+            {
+              "left": "David",
+              "right": "uncle"
+            },
+            {
+              "left": "Kate",
+              "right": "mother"
+            },
+            {
+              "left": "Tom",
+              "right": "father"
+            }
+          ],
+          "explanation": "David — uncle · Kate — mother · Tom — father",
+          "id": "family-roles-learn-15",
+          "moduleId": "family-roles",
+          "skills": [
+            "family-roles"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        }
+      ],
+      "assessmentTasks": [
+        {
+          "kind": "choice",
+          "prompt": "Кем приходится один герой другому?",
+          "stimulus": "Who is Sarah to Lily?",
+          "ru": "",
+          "choices": [
+            {
+              "text": "sister",
+              "lang": "en"
+            },
+            {
+              "text": "brother",
+              "lang": "en"
+            },
+            {
+              "text": "mother",
+              "lang": "en"
+            }
+          ],
+          "correct": 2,
+          "figure": {
+            "type": "family",
+            "focus": "Lily"
+          },
+          "explanation": "Sarah — мама для Lily. Sarah is Lily’s mother.",
+          "id": "family-roles-test-01",
+          "moduleId": "family-roles",
+          "skills": [
+            "family-roles"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кем приходится один герой другому?",
+          "stimulus": "Kate is Lily’s ___.",
+          "ru": "",
+          "choices": [
+            {
+              "text": "brother",
+              "lang": "en"
+            },
+            {
+              "text": "mother",
+              "lang": "en"
+            },
+            {
+              "text": "aunt",
+              "lang": "en"
+            }
+          ],
+          "correct": 2,
+          "figure": {
+            "type": "family",
+            "focus": "Lily"
+          },
+          "explanation": "Kate — тётя для Lily. Kate is Lily’s aunt.",
+          "id": "family-roles-test-02",
+          "moduleId": "family-roles",
+          "skills": [
+            "family-roles"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кем приходится один герой другому?",
+          "stimulus": "Who is Ben to Lily?",
+          "ru": "",
+          "choices": [
+            {
+              "text": "mother",
+              "lang": "en"
+            },
+            {
+              "text": "son",
+              "lang": "en"
+            },
+            {
+              "text": "cousin",
+              "lang": "en"
+            }
+          ],
+          "correct": 2,
+          "figure": {
+            "type": "family",
+            "focus": "Lily"
+          },
+          "explanation": "Ben — двоюродный брат для Lily. Ben is Lily’s cousin.",
+          "id": "family-roles-test-03",
+          "moduleId": "family-roles",
+          "skills": [
+            "family-roles"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кем приходится один герой другому?",
+          "stimulus": "George is Lily’s ___.",
+          "ru": "",
+          "choices": [
+            {
+              "text": "grandfather",
+              "lang": "en"
+            },
+            {
+              "text": "son",
+              "lang": "en"
+            },
+            {
+              "text": "father",
+              "lang": "en"
+            }
+          ],
+          "correct": 0,
+          "figure": {
+            "type": "family",
+            "focus": "Lily"
+          },
+          "explanation": "George — дедушка для Lily. George is Lily’s grandfather.",
+          "id": "family-roles-test-04",
+          "moduleId": "family-roles",
+          "skills": [
+            "family-roles"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кем приходится один герой другому?",
+          "stimulus": "Who is Lily to Sarah?",
+          "ru": "",
+          "choices": [
+            {
+              "text": "daughter",
+              "lang": "en"
+            },
+            {
+              "text": "aunt",
+              "lang": "en"
+            },
+            {
+              "text": "father",
+              "lang": "en"
+            }
+          ],
+          "correct": 0,
+          "figure": {
+            "type": "family",
+            "focus": "Sarah"
+          },
+          "explanation": "Lily — дочь для Sarah. Lily is Sarah’s daughter.",
+          "id": "family-roles-test-05",
+          "moduleId": "family-roles",
+          "skills": [
+            "family-roles"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кем приходится один герой другому?",
+          "stimulus": "David is Kate’s ___.",
+          "ru": "",
+          "choices": [
+            {
+              "text": "aunt",
+              "lang": "en"
+            },
+            {
+              "text": "brother",
+              "lang": "en"
+            },
+            {
+              "text": "daughter",
+              "lang": "en"
+            }
+          ],
+          "correct": 1,
+          "figure": {
+            "type": "family",
+            "focus": "Kate"
+          },
+          "explanation": "David — брат для Kate. David is Kate’s brother.",
+          "id": "family-roles-test-06",
+          "moduleId": "family-roles",
+          "skills": [
+            "family-roles"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кем приходится один герой другому?",
+          "stimulus": "Who is Kate to Ben?",
+          "ru": "",
+          "choices": [
+            {
+              "text": "mother",
+              "lang": "en"
+            },
+            {
+              "text": "brother",
+              "lang": "en"
+            },
+            {
+              "text": "sister",
+              "lang": "en"
+            }
+          ],
+          "correct": 0,
+          "figure": {
+            "type": "family",
+            "focus": "Ben"
+          },
+          "explanation": "Kate — мама для Ben. Kate is Ben’s mother.",
+          "id": "family-roles-test-07",
+          "moduleId": "family-roles",
+          "skills": [
+            "family-roles"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кем приходится один герой другому?",
+          "stimulus": "David is Ben’s ___.",
+          "ru": "",
+          "choices": [
+            {
+              "text": "mother",
+              "lang": "en"
+            },
+            {
+              "text": "uncle",
+              "lang": "en"
+            },
+            {
+              "text": "brother",
+              "lang": "en"
+            }
+          ],
+          "correct": 1,
+          "figure": {
+            "type": "family",
+            "focus": "Ben"
+          },
+          "explanation": "David — дядя для Ben. David is Ben’s uncle.",
+          "id": "family-roles-test-08",
+          "moduleId": "family-roles",
+          "skills": [
+            "family-roles"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кем приходится один герой другому?",
+          "stimulus": "Who is Mary to Ben?",
+          "ru": "",
+          "choices": [
+            {
+              "text": "mother",
+              "lang": "en"
+            },
+            {
+              "text": "grandma",
+              "lang": "en"
+            },
+            {
+              "text": "son",
+              "lang": "en"
+            }
+          ],
+          "correct": 1,
+          "figure": {
+            "type": "family",
+            "focus": "Ben"
+          },
+          "explanation": "Mary — бабушка для Ben. Mary is Ben’s grandma.",
+          "id": "family-roles-test-09",
+          "moduleId": "family-roles",
+          "skills": [
+            "family-roles"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кем приходится один герой другому?",
+          "stimulus": "Ben is Max’s ___.",
+          "ru": "",
+          "choices": [
+            {
+              "text": "father",
+              "lang": "en"
+            },
+            {
+              "text": "cousin",
+              "lang": "en"
+            },
+            {
+              "text": "son",
+              "lang": "en"
+            }
+          ],
+          "correct": 1,
+          "figure": {
+            "type": "family",
+            "focus": "Max"
+          },
+          "explanation": "Ben — двоюродный брат для Max. Ben is Max’s cousin.",
+          "id": "family-roles-test-10",
+          "moduleId": "family-roles",
+          "skills": [
+            "family-roles"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кем приходится один герой другому?",
+          "stimulus": "Who is David to Max?",
+          "ru": "",
+          "choices": [
+            {
+              "text": "father",
+              "lang": "en"
+            },
+            {
+              "text": "dad",
+              "lang": "en"
+            },
+            {
+              "text": "daughter",
+              "lang": "en"
+            }
+          ],
+          "correct": 1,
+          "figure": {
+            "type": "family",
+            "focus": "Max"
+          },
+          "explanation": "David — папа для Max. David is Max’s dad.",
+          "id": "family-roles-test-11",
+          "moduleId": "family-roles",
+          "skills": [
+            "family-roles"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кем приходится один герой другому?",
+          "stimulus": "David is Mary’s ___.",
+          "ru": "",
+          "choices": [
+            {
+              "text": "aunt",
+              "lang": "en"
+            },
+            {
+              "text": "daughter",
+              "lang": "en"
+            },
+            {
+              "text": "son",
+              "lang": "en"
+            }
+          ],
+          "correct": 2,
+          "figure": {
+            "type": "family",
+            "focus": "Mary"
+          },
+          "explanation": "David — сын для Mary. David is Mary’s son.",
+          "id": "family-roles-test-12",
+          "moduleId": "family-roles",
+          "skills": [
+            "family-roles"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кем приходится один герой другому?",
+          "stimulus": "Who is Kate to David?",
+          "ru": "",
+          "choices": [
+            {
+              "text": "sister",
+              "lang": "en"
+            },
+            {
+              "text": "mother",
+              "lang": "en"
+            },
+            {
+              "text": "brother",
+              "lang": "en"
+            }
+          ],
+          "correct": 0,
+          "figure": {
+            "type": "family",
+            "focus": "David"
+          },
+          "explanation": "Kate — сестра для David. Kate is David’s sister.",
+          "id": "family-roles-test-13",
+          "moduleId": "family-roles",
+          "skills": [
+            "family-roles"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "matching",
+          "prompt": "Соедини имена и родственные связи. Говорит Max.",
+          "stimulus": "",
+          "figure": {
+            "type": "family",
+            "focus": "Max"
+          },
+          "pairs": [
+            {
+              "left": "Mary",
+              "right": "grandmother"
+            },
+            {
+              "left": "Lily",
+              "right": "sister"
+            },
+            {
+              "left": "Tom",
+              "right": "uncle"
+            }
+          ],
+          "explanation": "Mary — grandmother · Lily — sister · Tom — uncle",
+          "id": "family-roles-test-14",
+          "moduleId": "family-roles",
+          "skills": [
+            "family-roles"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "family-story",
+      "section": "family-tree",
+      "title": "Рассказы о семье",
+      "description": "Послушай короткие истории и составь фразы.",
+      "rules": [
+        "Сначала послушай всю историю. Во второй раз обрати внимание на имя, место или число из вопроса."
+      ],
+      "examples": [
+        {
+          "en": "My parents are at home.",
+          "ru": "Мои родители дома."
+        }
+      ],
+      "tasks": [
+        {
+          "kind": "choice",
+          "prompt": "Сколько лет Максу?",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "six",
+              "lang": "en"
+            },
+            {
+              "text": "eight",
+              "lang": "en"
+            },
+            {
+              "text": "ten",
+              "lang": "en"
+            }
+          ],
+          "correct": 0,
+          "audioOnly": true,
+          "speech": "I am Lily. My brother Max is six. I am eight.",
+          "explanation": "Максу шесть, а Лили восемь.",
+          "id": "family-story-learn-01",
+          "moduleId": "family-story",
+          "skills": [
+            "family-story"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кем работает папа Бена?",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "a doctor",
+              "lang": "en"
+            },
+            {
+              "text": "a driver",
+              "lang": "en"
+            },
+            {
+              "text": "a cook",
+              "lang": "en"
+            }
+          ],
+          "correct": 2,
+          "audioOnly": true,
+          "speech": "My name is Ben. Tom is my dad. He is a cook.",
+          "explanation": "Папа Бена Том — повар.",
+          "id": "family-story-learn-02",
+          "moduleId": "family-story",
+          "skills": [
+            "family-story"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кто в саду?",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "Mum",
+              "lang": "en"
+            },
+            {
+              "text": "Dad",
+              "lang": "en"
+            },
+            {
+              "text": "Max",
+              "lang": "en"
+            }
+          ],
+          "correct": 1,
+          "audioOnly": true,
+          "speech": "I am Max. My dad is in the garden. My mum is at home.",
+          "explanation": "В саду папа Макса.",
+          "id": "family-story-learn-03",
+          "moduleId": "family-story",
+          "skills": [
+            "family-story"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кем рассказчику приходится Бен?",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "uncle",
+              "lang": "en"
+            },
+            {
+              "text": "brother",
+              "lang": "en"
+            },
+            {
+              "text": "cousin",
+              "lang": "en"
+            }
+          ],
+          "correct": 2,
+          "audioOnly": true,
+          "speech": "This is my cousin Ben. He is seven. He likes football.",
+          "explanation": "Бен — двоюродный брат.",
+          "id": "family-story-learn-04",
+          "moduleId": "family-story",
+          "skills": [
+            "family-story"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кто есть у бабушки и дедушки?",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "a dog",
+              "lang": "en"
+            },
+            {
+              "text": "a fish",
+              "lang": "en"
+            },
+            {
+              "text": "a cat",
+              "lang": "en"
+            }
+          ],
+          "correct": 0,
+          "audioOnly": true,
+          "speech": "Mary and George are my grandparents. They have a little dog.",
+          "explanation": "У бабушки и дедушки маленькая собака.",
+          "id": "family-story-learn-05",
+          "moduleId": "family-story",
+          "skills": [
+            "family-story"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "choice",
+          "prompt": "Как зовут сына Кейт?",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "David",
+              "lang": "en"
+            },
+            {
+              "text": "Ben",
+              "lang": "en"
+            },
+            {
+              "text": "George",
+              "lang": "en"
+            }
+          ],
+          "correct": 1,
+          "audioOnly": true,
+          "speech": "My aunt is Kate. Her son is Ben. He is at school.",
+          "explanation": "Сына Кейт зовут Бен.",
+          "id": "family-story-learn-06",
+          "moduleId": "family-story",
+          "skills": [
+            "family-story"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "choice",
+          "prompt": "Где дочь Сары?",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "in the garden",
+              "lang": "en"
+            },
+            {
+              "text": "in the kitchen",
+              "lang": "en"
+            },
+            {
+              "text": "at school",
+              "lang": "en"
+            }
+          ],
+          "correct": 1,
+          "audioOnly": true,
+          "speech": "I am Sarah. Lily is my daughter. She is in the kitchen.",
+          "explanation": "Лили на кухне.",
+          "id": "family-story-learn-07",
+          "moduleId": "family-story",
+          "skills": [
+            "family-story"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кем работает брат Кейт?",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "a doctor",
+              "lang": "en"
+            },
+            {
+              "text": "a cook",
+              "lang": "en"
+            },
+            {
+              "text": "a teacher",
+              "lang": "en"
+            }
+          ],
+          "correct": 2,
+          "audioOnly": true,
+          "speech": "My name is Kate. My brother David is a teacher. I am a doctor.",
+          "explanation": "Дэвид — учитель.",
+          "id": "family-story-learn-08",
+          "moduleId": "family-story",
+          "skills": [
+            "family-story"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "build",
+          "prompt": "Собери фразу по-английски.",
+          "stimulus": "",
+          "speech": "They are my parents.",
+          "ru": "Это мои родители.",
+          "answer": [
+            "They",
+            "are",
+            "my",
+            "parents"
+          ],
+          "tokens": [
+            "my",
+            "They",
+            "are",
+            "parents"
+          ],
+          "complete": "They are my parents.",
+          "explanation": "They are my parents. — Это мои родители.",
+          "id": "family-story-learn-09",
+          "moduleId": "family-story",
+          "skills": [
+            "family-story"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "acceptedAnswers": [
+            [
+              "They",
+              "are",
+              "my",
+              "parents"
+            ]
+          ]
+        },
+        {
+          "kind": "build",
+          "prompt": "Собери фразу по-английски.",
+          "stimulus": "",
+          "speech": "My sister is eight.",
+          "ru": "Моей сестре восемь лет.",
+          "answer": [
+            "My",
+            "sister",
+            "is",
+            "eight"
+          ],
+          "tokens": [
+            "eight",
+            "sister",
+            "is",
+            "My"
+          ],
+          "complete": "My sister is eight.",
+          "explanation": "My sister is eight. — Моей сестре восемь лет.",
+          "id": "family-story-learn-10",
+          "moduleId": "family-story",
+          "skills": [
+            "family-story"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "acceptedAnswers": [
+            [
+              "My",
+              "sister",
+              "is",
+              "eight"
+            ]
+          ]
+        },
+        {
+          "kind": "build",
+          "prompt": "Собери фразу по-английски.",
+          "stimulus": "",
+          "speech": "Ben is my cousin.",
+          "ru": "Бен — мой двоюродный брат.",
+          "answer": [
+            "Ben",
+            "is",
+            "my",
+            "cousin"
+          ],
+          "tokens": [
+            "my",
+            "is",
+            "cousin",
+            "Ben"
+          ],
+          "complete": "Ben is my cousin.",
+          "explanation": "Ben is my cousin. — Бен — мой двоюродный брат.",
+          "id": "family-story-learn-11",
+          "moduleId": "family-story",
+          "skills": [
+            "family-story"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "acceptedAnswers": [
+            [
+              "Ben",
+              "is",
+              "my",
+              "cousin"
+            ]
+          ]
+        },
+        {
+          "kind": "build",
+          "prompt": "Собери фразу по-английски.",
+          "stimulus": "",
+          "speech": "My uncle is a cook.",
+          "ru": "Мой дядя — повар.",
+          "answer": [
+            "My",
+            "uncle",
+            "is",
+            "a",
+            "cook"
+          ],
+          "tokens": [
+            "a",
+            "cook",
+            "is",
+            "uncle",
+            "My"
+          ],
+          "complete": "My uncle is a cook.",
+          "explanation": "My uncle is a cook. — Мой дядя — повар.",
+          "id": "family-story-learn-12",
+          "moduleId": "family-story",
+          "skills": [
+            "family-story"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "acceptedAnswers": [
+            [
+              "My",
+              "uncle",
+              "is",
+              "a",
+              "cook"
+            ]
+          ]
+        }
+      ],
+      "assessmentTasks": [
+        {
+          "kind": "choice",
+          "prompt": "Где дети?",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "at the park",
+              "lang": "en"
+            },
+            {
+              "text": "at home",
+              "lang": "en"
+            },
+            {
+              "text": "at school",
+              "lang": "en"
+            }
+          ],
+          "correct": 0,
+          "audioOnly": true,
+          "speech": "This is Lily. Her brother is Max. They are at the park.",
+          "explanation": "Оба ребёнка в парке.",
+          "id": "family-story-test-01",
+          "moduleId": "family-story",
+          "skills": [
+            "family-story"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кому восемь лет?",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "Max",
+              "lang": "en"
+            },
+            {
+              "text": "Ben",
+              "lang": "en"
+            },
+            {
+              "text": "Lily",
+              "lang": "en"
+            }
+          ],
+          "correct": 2,
+          "audioOnly": true,
+          "speech": "Ben is seven. His cousin Lily is eight. Max is six.",
+          "explanation": "Лили восемь лет.",
+          "id": "family-story-test-02",
+          "moduleId": "family-story",
+          "skills": [
+            "family-story"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Как зовут дочь Джорджа?",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "Mary",
+              "lang": "en"
+            },
+            {
+              "text": "Lily",
+              "lang": "en"
+            },
+            {
+              "text": "Kate",
+              "lang": "en"
+            }
+          ],
+          "correct": 2,
+          "audioOnly": true,
+          "speech": "I am George. My son is David. My daughter is Kate.",
+          "explanation": "Кейт — дочь Джорджа.",
+          "id": "family-story-test-03",
+          "moduleId": "family-story",
+          "skills": [
+            "family-story"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кто любит груши?",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "Ben",
+              "lang": "en"
+            },
+            {
+              "text": "Lily",
+              "lang": "en"
+            },
+            {
+              "text": "Mary",
+              "lang": "en"
+            }
+          ],
+          "correct": 0,
+          "audioOnly": true,
+          "speech": "I am Mary. My granddaughter Lily likes apples. My grandson Ben likes pears.",
+          "explanation": "Внук Бен любит груши.",
+          "id": "family-story-test-04",
+          "moduleId": "family-story",
+          "skills": [
+            "family-story"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кто сейчас в школе?",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "my daughter",
+              "lang": "en"
+            },
+            {
+              "text": "my son",
+              "lang": "en"
+            },
+            {
+              "text": "my sister",
+              "lang": "en"
+            }
+          ],
+          "correct": 0,
+          "audioOnly": true,
+          "speech": "I am David. My son is in the garden. My daughter is at school.",
+          "explanation": "В школе дочь Дэвида.",
+          "id": "family-story-test-05",
+          "moduleId": "family-story",
+          "skills": [
+            "family-story"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кто читает?",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "Mum",
+              "lang": "en"
+            },
+            {
+              "text": "Grandma",
+              "lang": "en"
+            },
+            {
+              "text": "Grandpa",
+              "lang": "en"
+            }
+          ],
+          "correct": 1,
+          "audioOnly": true,
+          "speech": "My grandparents are at home. Grandma is reading. Grandpa is sleeping.",
+          "explanation": "Читает бабушка.",
+          "id": "family-story-test-06",
+          "moduleId": "family-story",
+          "skills": [
+            "family-story"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Кто это рассказывает?",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "Max",
+              "lang": "en"
+            },
+            {
+              "text": "Lily",
+              "lang": "en"
+            },
+            {
+              "text": "Ben",
+              "lang": "en"
+            }
+          ],
+          "correct": 1,
+          "audioOnly": true,
+          "speech": "My parents are Sarah and David. My brother is Max.",
+          "explanation": "У Лили брат Макс.",
+          "id": "family-story-test-07",
+          "moduleId": "family-story",
+          "skills": [
+            "family-story"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "choice",
+          "prompt": "Сколько у Бена двоюродных братьев и сестёр вместе?",
+          "stimulus": "",
+          "ru": "",
+          "choices": [
+            {
+              "text": "two",
+              "lang": "en"
+            },
+            {
+              "text": "one",
+              "lang": "en"
+            },
+            {
+              "text": "three",
+              "lang": "en"
+            }
+          ],
+          "correct": 0,
+          "audioOnly": true,
+          "speech": "I am Ben. My cousins are Lily and Max. We play together.",
+          "explanation": "Лили и Макс — двое.",
+          "id": "family-story-test-08",
+          "moduleId": "family-story",
+          "skills": [
+            "family-story"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true
+        },
+        {
+          "kind": "build",
+          "prompt": "Собери фразу по-английски.",
+          "stimulus": "",
+          "speech": "My grandparents are at home.",
+          "ru": "Мои бабушка и дедушка дома.",
+          "answer": [
+            "My",
+            "grandparents",
+            "are",
+            "at",
+            "home"
+          ],
+          "tokens": [
+            "are",
+            "at",
+            "grandparents",
+            "home",
+            "My"
+          ],
+          "complete": "My grandparents are at home.",
+          "explanation": "My grandparents are at home. — Мои бабушка и дедушка дома.",
+          "id": "family-story-test-09",
+          "moduleId": "family-story",
+          "skills": [
+            "family-story"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true,
+          "acceptedAnswers": [
+            [
+              "My",
+              "grandparents",
+              "are",
+              "at",
+              "home"
+            ]
+          ]
+        },
+        {
+          "kind": "build",
+          "prompt": "Собери фразу по-английски.",
+          "stimulus": "",
+          "speech": "My aunt is a doctor.",
+          "ru": "Моя тётя — врач.",
+          "answer": [
+            "My",
+            "aunt",
+            "is",
+            "a",
+            "doctor"
+          ],
+          "tokens": [
+            "doctor",
+            "aunt",
+            "a",
+            "is",
+            "My"
+          ],
+          "complete": "My aunt is a doctor.",
+          "explanation": "My aunt is a doctor. — Моя тётя — врач.",
+          "id": "family-story-test-10",
+          "moduleId": "family-story",
+          "skills": [
+            "family-story"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true,
+          "acceptedAnswers": [
+            [
+              "My",
+              "aunt",
+              "is",
+              "a",
+              "doctor"
+            ]
+          ]
+        },
+        {
+          "kind": "build",
+          "prompt": "Собери фразу по-английски.",
+          "stimulus": "",
+          "speech": "My brother is six.",
+          "ru": "Моему брату шесть лет.",
+          "answer": [
+            "My",
+            "brother",
+            "is",
+            "six"
+          ],
+          "tokens": [
+            "six",
+            "brother",
+            "My",
+            "is"
+          ],
+          "complete": "My brother is six.",
+          "explanation": "My brother is six. — Моему брату шесть лет.",
+          "id": "family-story-test-11",
+          "moduleId": "family-story",
+          "skills": [
+            "family-story"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true,
+          "acceptedAnswers": [
+            [
+              "My",
+              "brother",
+              "is",
+              "six"
+            ]
+          ]
+        },
+        {
+          "kind": "build",
+          "prompt": "Собери фразу по-английски.",
+          "stimulus": "",
+          "speech": "This is my daughter.",
+          "ru": "Это моя дочь.",
+          "answer": [
+            "This",
+            "is",
+            "my",
+            "daughter"
+          ],
+          "tokens": [
+            "my",
+            "This",
+            "is",
+            "daughter"
+          ],
+          "complete": "This is my daughter.",
+          "explanation": "This is my daughter. — Это моя дочь.",
+          "id": "family-story-test-12",
+          "moduleId": "family-story",
+          "skills": [
+            "family-story"
+          ],
+          "themes": [
+            "family"
+          ],
+          "difficulty": 1,
+          "checkOnly": true,
+          "acceptedAnswers": [
+            [
+              "This",
+              "is",
+              "my",
+              "daughter"
+            ]
+          ]
+        }
+      ],
+      "prerequisites": []
     }
   ]
 };
@@ -39143,6 +50098,7 @@ const SONGS = [
     "title": "Ni hao China!",
     "credit": "Видео: Appu Series",
     "video": "media/ni-hao-china.mp4",
+    "karaoke": "media/ni-hao-china-karaoke.mp4",
     "poster": "media/ni-hao-china.jpg",
     "sections": {
       "chorus": {
@@ -39410,7 +50366,7 @@ function validStrokes(a){return Array.isArray(a)&&a.length<=150&&a.every(s=>s&&O
 function normalAnswer(text){return String(text).normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'").replace(/[.!?,]/g,'').replace(/-/g,' ').trim().replace(/\s+/g,' ');}
 function inputBody(q,r,a,test){return `<form id="text-answer-form" class="written-answer"><label for="written-answer">${esc(q.inputLabel||(q.stimulus.includes('___')?'Пропущенное слово':'Ответ по-английски'))}</label><input id="written-answer" type="text" lang="en" maxlength="200" autocapitalize="none" autocomplete="off" autocorrect="off" spellcheck="false" value="${esc(a?.response??r.draft?.text??'')}" placeholder="Напиши по-английски"><button class="primary" id="submit-answer" type="submit" disabled>${test?'Ответить':'Проверить'}</button></form>`;}
 function bindInputAnswer(q,r){const field=$('written-answer');field.oninput=()=>{if(solved)return;r.draft={text:field.value};$('submit-answer').disabled=!field.value.trim();save();};$('submit-answer').disabled=solved||!field.value.trim();$('text-answer-form').onsubmit=e=>{e.preventDefault();if(solved||!field.value.trim())return;submitAnswer(q.acceptedText.some(a=>normalAnswer(a)===normalAnswer(field.value)),field.value);};}
-function matchingBody(q,r,a,test){const links=a?.links||r.draft?.links||[];return `<p class="matching-tip">Проведи линию или нажми слово и перевод.</p><div class="matching-board" id="matching-board"><svg id="match-lines" aria-hidden="true"></svg><div class="match-column">${q.pairs.map((pair,i)=>`<button class="match-word" data-match-left="${i}" lang="en">${esc(pair.left)}</button>`).join('')}</div><div class="match-column">${q.rightOrder.map(i=>`<button class="match-word" data-match-right="${i}">${esc(q.pairs[i].right)}</button>`).join('')}</div></div><div class="button-row"><button class="primary" id="submit-answer" ${links.length===q.pairs.length?'':'disabled'}>${test?'Ответить':'Проверить пары'}</button><button class="text-button" id="clear-matches">Убрать линии</button></div>`;}
+function matchingBody(q,r,a,test){const links=a?.links||r.draft?.links||[];return `<p class="matching-tip">Проведи линию или нажми по очереди на два слова.</p><div class="matching-board" id="matching-board"><svg id="match-lines" aria-hidden="true"></svg><div class="match-column">${q.pairs.map((pair,i)=>`<button class="match-word" data-match-left="${i}" lang="en">${esc(pair.left)}</button>`).join('')}</div><div class="match-column">${q.rightOrder.map(i=>`<button class="match-word" data-match-right="${i}">${esc(q.pairs[i].right)}</button>`).join('')}</div></div><div class="button-row"><button class="primary" id="submit-answer" ${links.length===q.pairs.length?'':'disabled'}>${test?'Ответить':'Проверить пары'}</button><button class="text-button" id="clear-matches">Убрать линии</button></div>`;}
 function bindMatching(q,r,a){
  let links=JSON.parse(JSON.stringify(a?.links||r.draft?.links||[])),from=null,drag=null;
  const board=$('matching-board'),svg=$('match-lines');
@@ -39455,6 +50411,247 @@ function bindPen(q,r,a){
  repaint();
 }
 
+// Словарные задания используют тот же журнал ответов и повторений, что и уроки.
+const wordModes={listen:'Найди картинку',read:'Вспомни перевод',letters:'Собери слово',write:'Диктант',pen:'Напиши стилусом'};
+const wordKey=(mode,en)=>'vocab:'+mode+':'+en;
+function registerWords(){
+ Object.assign(TOPIC_ICONS,{emotions:'😊',appearance:'🪞',greetings:'👋','question-words':'❓'});
+ const near=['mother mum','father dad','grandmother grandma','grandfather grandpa','hello hi','goodbye bye','well fine','bag backpack','sleepy tired','beautiful pretty handsome','scared nervous worried','kind friendly','what which'];
+ for(const topic of TOPICS){
+  const words=VOCAB.filter(w=>w.topic===topic.id);
+  const mid='words-'+topic.id;
+  const m={id:mid,title:topic.title,wordTopic:topic.id,practiceOnly:true,tasks:[],examples:[],rules:['Послушай слово или прочитай задание. В диктанте можно прослушать запись медленнее. Слова из нескольких частей пиши с пробелами.']};
+  MODULES.set(mid,m);
+  for(const w of words){
+   const pool=shuffled(words.filter(v=>v!==w&&v.ru!==w.ru&&!near.some(group=>[v.en,w.en].every(en=>group.split(' ').includes(en)))));
+   const picks=[w];
+   for(const v of pool)if(picks.length<3&&!picks.some(x=>x.emoji===v.emoji||x.ru===v.ru))picks.push(v);
+   for(const v of pool)if(picks.length<3&&!picks.includes(v)&&!picks.some(x=>x.ru===v.ru))picks.push(v);
+   const answer=Array.from(w.en);
+   for(const mode of Object.keys(wordModes)){
+    const q={id:wordKey(mode,w.en),moduleId:mid,word:w.en,wordMode:mode,stimulus:'',explanation:`${w.en} — ${w.ru}. ${w.example}`};
+    if(mode==='listen')Object.assign(q,{kind:'choice',prompt:'Послушай и выбери подходящую картинку.',audioOnly:true,speech:w.en,choices:picks.map(v=>({scene:{word:v.en}})),correct:0});
+    if(mode==='read')Object.assign(q,{kind:'choice',prompt:'Выбери перевод.',stimulus:w.en,choices:picks.map(v=>({text:v.ru,en:v.en,lang:'ru'})),correct:0});
+    if(mode==='letters')Object.assign(q,{kind:'build',prompt:'Собери по буквам.'+(w.en.includes(' ')?' Пробел обозначен знаком ␣.':''),ru:w.ru,answer,tokens:answer,complete:w.en});
+    if(mode==='write')Object.assign(q,{kind:'input',prompt:'Послушай и напиши по-английски.',speech:w.en,audioOnly:true,acceptedText:[w.en]});
+    if(mode==='pen')Object.assign(q,{kind:'handwriting',prompt:'Послушай и напиши от руки.',speech:w.en,audioOnly:true,manual:true,expectedText:w.en});
+    TASKS.set(q.id,q);m.tasks.push(q);
+   }
+  }
+ }
+}
+function wordTask(w,mode,reverse=false){
+ const q=TASKS.get(wordKey(mode,w.en));
+ if(mode!=='read'||!reverse)return q;
+ return {...q,reverse:true,stimulus:w.ru,choices:q.choices.map(c=>({text:c.en,lang:'en'}))};
+}
+function wordPriority(w,mode){
+ const r=state.review[wordKey(mode,w.en)];
+ if(!r)return 1;
+ return r.due<=now()?0:2+r.streak;
+}
+function startWordMode(mode){
+ const owner='words-'+wordTopic;
+ const saved=state.practice;
+ if(saved?.owner===owner&&saved.items[0].wordMode===mode){resumePractice();return;}
+ const list=shuffled(VOCAB.filter(w=>w.topic===wordTopic)).sort((a,b)=>wordPriority(a,mode)-wordPriority(b,mode));
+ const items=list.slice(0,8).map((w,i)=>wordTask(w,mode,i%2===1));
+ if(!replacePractice(makeRun(items,'module',owner)))return;
+ view='session';resultTarget=null;render();
+}
+function wordTools(topic,words,w){
+ const data=mode=>words.filter(v=>state.review[wordKey(mode,v.en)]?.streak>0).length;
+ const active=state.practice?.owner==='words-'+topic.id?state.practice.items[0].wordMode:null;
+ const modes=Object.entries(wordModes).map(([id,name])=>`<button class="word-tool" data-drill="${id}"><strong>${name}</strong><small>${active===id?'Продолжить':data(id)+' / '+words.length+(id==='pen'?' вместе':' самостоятельно')}</small></button>`).join('');
+ const detail=w?`<p class="word-skills">${Object.entries(wordModes).map(([id,name])=>{
+   const r=state.review[wordKey(id,w.en)];
+   return `<span>${name} ${!r?'·':r.streak?'✓':'↻'}</span>`;
+ }).join('')}</p>`:'';
+ return `<div class="drill-grid">${modes}</div>${topic.id==='family'?'<button class="text-button" data-section="family-tree">🌳 Открыть семейное дерево Лили</button>':''}<h2 class="subheading">Карточки</h2>${detail}`;
+}
+function openWords(topic){
+ stopSpeech();wordTopic=topic;activeWord=null;navigate('dictionary');
+}
+function wordChoice(q,c){
+ if(q.wordMode!=='listen')return '';
+ return `<span class="picture-caption">${esc(WORDS.get(c.scene.word).ru)}</span>`;
+}
+function letterText(q,token){return q.wordMode==='letters'&&token===' '?'␣':token;}
+
+const lilyFamily=[
+ ['George',66,'grandfather','👴🏻'],['Mary',63,'grandmother','👵🏼'],
+ ['David',38,'father','👨🏽‍🦱'],['Sarah',36,'mother','👩🏻‍🦰'],['Kate',33,'aunt','👩🏽‍🦱'],['Tom',35,'uncle','👨🏼‍🦰'],
+ ['Lily',8,'me','👧🏻'],['Max',6,'brother','👦🏽'],['Ben',7,'cousin','👦🏼']
+];
+function lilyTree(focus='',choices=null,explore=false){
+ const connector=d=>`<svg class="branches" viewBox="0 0 400 28" preserveAspectRatio="none" aria-hidden="true"><path d="${d}"/></svg>`;
+ function portrait([name,age,role,emoji]){
+  const i=choices?.findIndex(c=>c.text===name);
+  const tag=choices||explore?'button':'div';
+  return `<${tag} class="relative ${focus===name?'speaker':''}" ${choices?'data-choice="'+i+'"':explore?'data-relative="'+name+'"':''}><span aria-hidden="true">${emoji}</span><b lang="en">${name}</b><small>${age} ${age===33||age===63?'года':'лет'}</small></${tag}>`;
+ }
+ return `<div class="tree">
+ <div class="generation grandparents">${lilyFamily.slice(0,2).map(portrait).join('')}</div>
+ ${connector('M200 0V13H50V28M200 13H250V28')}
+ <div class="generation">${lilyFamily.slice(2,6).map(portrait).join('')}</div>
+ ${connector('M100 0V13H50V28M100 13H150V28M300 0V28')}
+ <div class="generation children">${lilyFamily.slice(6).map(portrait).join('')}</div></div>`;
+}
+function familyPanel(){
+ return `<div class="family-panel"><div class="family-intro"><strong>👧🏻 Я Лили. Познакомимся?</strong><button class="secondary" id="own-family">Моя семья</button></div>
+ ${lilyTree('Lily',null,true)}<div class="kin-speech" id="kin-speech" aria-live="polite">Нажми на портрет, и Лили расскажет, кто это.</div></div>`;
+}
+function bindFamily(){
+ $('own-family').onclick=()=>{stopSpeech();view='own-family';render();};
+ document.querySelectorAll('[data-relative]').forEach(b=>b.onclick=()=>{
+  const [name,age,role]=lilyFamily.find(p=>p[0]===b.dataset.relative);
+  const line=role==='me'?'I am Lily. I am eight.':`This is my ${role}, ${name}. ${name} is ${age}.`;
+  const ru=role==='me'?'Я Лили. Мне восемь лет.':WORDS.get(role).ru;
+  document.querySelectorAll('[data-relative]').forEach(el=>el.classList.toggle('speaker',el===b));
+  $('kin-speech').innerHTML=`<b lang="en">${esc(line)}</b><p>${esc(ru)}</p>`;speak(line);
+ });
+}
+const personalRoles=['me','mother','father','sister','brother','grandmother','grandfather','aunt','uncle','cousin','friend'];
+function personalTree(){
+ const members=state.relatives;
+ const groups=[['grandfather','grandmother'],['mother','father','aunt','uncle'],['me','sister','brother','cousin','friend']];
+ const title=role=>role==='me'?'Я':WORDS.get(role).ru.split(';')[0];
+ const cards=groups.map(roles=>members.map(({name,role},i)=>roles.includes(role)?`<button class="relative" data-person="${i}"><span>${role==='me'?'🙂':WORDS.get(role).emoji}</span><b>${esc(name)}</b><small>${role==='me'?'me':role}</small></button>`:'').join('')).filter(Boolean);
+ const lines=members.map(({name,role})=>role==='me'?`My name is ${name}.`:`This is my ${role}, ${name}.`);
+ $('activity').innerHTML=`<button class="text-button" data-section="family-tree">К семье Лили</button>`+heading('Моя семья','Добавь себя и родных по поколениям. Можно придумать имена. Нажми на портрет и повтори фразу.')+
+ `<form id="add-person" class="school-form"><label>Кто это?<select id="kin-role">${personalRoles.filter(role=>role!=='me'||!members.some(p=>p.role==='me')).map(role=>`<option value="${role}">${title(role)} · ${role}</option>`).join('')}</select></label><label>Имя по-английски<input id="kin-name" maxlength="24" required placeholder="Lily" autocomplete="off"></label><button class="primary" type="submit">Добавить</button></form>
+ <div class="my-tree">${cards.map(row=>`<div>${row}</div>`).join('')}</div>
+ ${lines.length?'<h2>Мой рассказ</h2>':''}
+ ${lines.map((line,i)=>`<div class="family-line"><button class="text-button" data-speech="${esc(line)}">${icon('volume-2')}${esc(line)}</button><button class="secondary" data-remove-person="${i}" aria-label="Убрать ${esc(members[i].name)}">Убрать</button></div>`).join('')}`;
+ $('add-person').onsubmit=e=>{
+  e.preventDefault();const name=$('kin-name').value.trim(),role=$('kin-role').value;
+  if(!/^[A-Za-z][A-Za-z '-]{0,23}$/.test(name)){toast('Напиши имя английскими буквами.');return;}
+  if(members.length>=20){toast('На дереве уже 20 героев.');return;}
+  members.push({name,role});render();
+ };
+ document.querySelectorAll('[data-person]').forEach(b=>b.onclick=()=>speak(lines[b.dataset.person]));
+ document.querySelectorAll('[data-remove-person]').forEach(b=>b.onclick=()=>{stopSpeech();members.splice(Number(b.dataset.removePerson),1);render();});
+ $('side-panel').innerHTML='<div class="side-card blue-card"><h3>Попробуй сама</h3><p>Представь каждого героя. Затем закрой рассказ ладонью и повтори по памяти.</p></div>';
+}
+
+const defaultPlan={topic:'family',main:'to-be',extra:'pronouns',level:'basic'};
+function schoolSummary(){
+ const p=state.plan;
+ const main=p.main==='auto'?'По порядку курса':planOptions().find(m=>m.id===p.main).title;
+ const extra=MODULES.get(p.extra)?.title;
+ return `<div class="side-card"><h3>Сейчас в школе</h3><p>${mixed(main)}</p>${extra?'<p>'+mixed(extra)+'</p>':''}<p>${esc(TOPICS.find(t=>t.id===p.topic).title)}</p><button class="text-button" id="edit-school">Выбрать темы</button></div>`;
+}
+function planOptions(){
+ return [{id:'to-be',title:'Глагол to be'},...CURRICULUM.modules.filter(m=>!m.practiceOnly&&m.section!=='to-be')];
+}
+function readPlan(p){
+ return {
+  topic:TOPICS.some(t=>t.id===p?.topic)?p.topic:defaultPlan.topic,
+  main:planOptions().some(m=>m.id===p?.main)||p?.main==='auto'?p.main:defaultPlan.main,
+  extra:p?.extra==='none'||MODULES.get(p?.extra)?.assessmentTasks?.length?p.extra:defaultPlan.extra,
+  level:['basic','questions','all'].includes(p?.level)?p.level:defaultPlan.level
+ };
+}
+function planModules(){
+ const p=state.plan;
+ if(p.main==='auto')return [];
+ if(p.main!=='to-be')return [MODULES.get(p.main)];
+ return CURRICULUM.modules.filter(m=>m.section==='to-be').slice(0,{basic:5,questions:9,all:10}[p.level]);
+}
+function schoolFocus(){
+ const list=planModules();
+ return list.find(m=>moduleCount(m.id)<m.tasks.length)||list.slice().sort((a,b)=>(latest(a.id)?.score||0)-(latest(b.id)?.score||0))[0];
+}
+function scheduledWords(count,test){
+ const pool=VOCAB.filter(w=>w.topic===state.plan.topic);
+ const modes=test?['listen','read','write','letters']:['listen','read','letters'];
+ const used=new Set();
+ return modes.slice(0,count).map((mode,i)=>{
+  const candidates=shuffled(pool.filter(w=>!used.has(w.en)));
+  const seen=w=>state.words.includes(w.en)||Object.keys(wordModes).some(k=>state.review[wordKey(k,w.en)]);
+  const priority=w=>test?(seen(w)?0:1):wordPriority(w,mode);
+  const w=candidates.sort((a,b)=>priority(a)-priority(b))[0];used.add(w.en);
+  return wordTask(w,mode,!!(i%2&&Math.random()<.5));
+ });
+}
+function schoolItems(test=false){
+ const p=state.plan,focus=recommend();
+ const primary=planModules();
+ const practiced=primary.filter(m=>moduleCount(m.id)>0);
+ const core=test&&practiced.length?practiced:[test&&focus.practiceOnly?MODULES.get('be'):focus];
+ const family=p.topic==='family'?['family-find','family-roles','family-story'].map(id=>MODULES.get(id)):[];
+ const extra=MODULES.get(p.extra);
+ const items=[],previous=new Set(state.tests.weekly?.history[0]?.items?.map(q=>q.id));
+ function add(q){if(q&&!q.manual&&!items.some(x=>x.id===q.id))items.push(q);}
+ function take(modules,n){
+  const pool=shuffled(modules.flatMap(m=>test?m.assessmentTasks:m.tasks));
+  const rank=q=>test?Number(previous.has(q.id)):Number(!!state.training[q.moduleId]?.done[q.id]);
+  for(const q of pool.sort((a,b)=>rank(a)-rank(b))){
+   if(!n)break;
+   if(!items.some(x=>x.id===q.id)){add(q);n--;}
+  }
+ }
+ if(!test){
+  const scope=new Set([focus.id,p.extra,'words-'+p.topic,...family.map(m=>m.id)]);
+  dueTasks().filter(q=>scope.has(q.moduleId)&&!q.manual).slice(0,2).forEach(add);
+ }
+ scheduledWords(test?4:3,test).forEach(add);
+ if(family.length){
+  const studied=family.filter(m=>moduleCount(m.id)>0);
+  take(test&&studied.length?studied:family,test?2:1);
+ }
+ if(extra&&extra!==focus)take([extra],test?2:1);
+ if(test&&core.length>1){
+  for(const m of shuffled(core)){
+   if(items.length>=12)break;
+   take([m],1);
+  }
+ }
+ take(core,(test?12:10)-items.length);
+ return test?shuffled(items):items;
+}
+function weeklyStart(){
+ const t=testing('weekly');
+ if(!t.active)t.active=makeRun(schoolItems(true),'test','weekly');
+ stopSpeech();resultTarget='weekly';activeModule=activeSection=null;tab='today';view='session';save();render();
+}
+function weekCard(){
+ const t=testing('weekly'),last=t.history[0];
+ const due=!last||now()-last.finishedAt>=7*86400000;
+ const line=t.active?`Сохранено ответов — ${t.active.answers.length} из ${t.active.items.length}.`:last?`Последний результат — ${last.score} из ${last.total}. ${due?'Пора проверить себя снова.':'Следующая проверка с '+new Date(last.finishedAt+7*86400000).toLocaleDateString('ru-RU')+'.'}`:'12 заданий по школьным темам без подсказок. Можно пройти в конце недели.';
+ return `<section class="week-card"><h3>Проверка недели</h3><p>${line}</p><div class="button-row"><button id="week-start" class="secondary">${t.active?'Продолжить проверку':due?'Проверить себя':'Пройти ещё раз'}</button>${last?'<button class="text-button" data-result="weekly">Посмотреть разбор</button>':''}</div></section>`;
+}
+function weeklyGroups(r){
+ const groups=new Map();
+ for(const [i,q] of r.items.entries()){
+  const name=q.wordMode?wordModes[q.wordMode]:MODULES.get(q.moduleId).title;
+  if(!groups.has(name))groups.set(name,{right:0,n:0});
+  const g=groups.get(name);g.n++;if(r.answers[i].correct)g.right++;
+ }
+ return `<div class="skill-results">${[...groups].map(([name,g])=>`<div><span>${mixed(name)}</span><strong>${g.right} / ${g.n} · ${g.right===g.n?'Верно':'Повторить'}</strong></div>`).join('')}</div>`;
+}
+function schoolSettings(){
+ const p=state.plan;
+ const select=(key,label,list)=>`<label>${label}<select id="plan-${key}">${list.map(o=>`<option value="${esc(o.id)}" ${p[key]===o.id?'selected':''}>${esc(o.title)}</option>`).join('')}</select></label>`;
+ const last=state.tests.weekly?.history[0];
+ return `<section class="school-settings"><h3>Сейчас в школе</h3><p>Настройки действуют со следующего занятия. Начатые задания сохраняются.</p><div class="school-form">
+ ${select('topic','Словарь',TOPICS)}
+ ${select('main','Основная тема',[...planOptions(),{id:'auto',title:'По порядку курса'}])}
+ ${select('extra','Дополнительно',[{id:'none',title:'Без дополнительной темы'},...CURRICULUM.modules.filter(m=>!m.practiceOnly)])}
+ ${select('level','Уровень to be',[{id:'basic',title:'Утверждения и описание'},{id:'questions',title:'До вопросов и ответов'},{id:'all',title:'Все 10 уроков'}])}
+ </div><button class="primary" type="button" id="save-plan">Сохранить темы</button><span id="plan-saved" role="status"></span></section>
+ <h3>Проверка недели</h3>${last?weeklyGroups(last)+`<button class="parent-result" data-parent-result="weekly">Разбор и история · ${last.score} из ${last.total}</button>`:'<p>Здесь появятся результаты после первой проверки.</p>'}`;
+}
+function bindPlan(){
+ const main=$('plan-main');
+ main.onchange=()=>{$('plan-level').disabled=main.value!=='to-be';};main.onchange();
+ $('save-plan').onclick=()=>{
+  state.plan=readPlan(Object.fromEntries(Object.keys(defaultPlan).map(k=>[k,$('plan-'+k).value])));
+  save();$('plan-saved').textContent=storageAvailable?' Темы сохранены':' Только до закрытия страницы';
+  if(tab==='today'&&view==='home')render();
+ };
+}
+
 const STORE='capybara-english-curriculum-v1';
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -39474,14 +50671,15 @@ const TASKS=new Map(CURRICULUM.modules.flatMap(m=>[...m.tasks,...(m.assessmentTa
 const WORDS=new Map(VOCAB.map(w=>[w.en,w]));
 const TOPIC_ICONS={backpack:'🎒',school:'🏫',animals:'🐱',family:'👨‍👩‍👧‍👦',home:'🏠',food:'🍎',body:'✋',nature:'🌳',qualities:'🎨',actions:'🏃',professions:'🧑‍⚕️',sport:'🏅',calendar:'📅'};
 const now=()=>Date.now();
-function freshState(){return {version:1,voice:'',rate:.85,focusModule:null,words:[],training:{},tests:{},review:{},practice:null,daily:null};}
+registerWords();
+function freshState(){return {version:1,plan:{...defaultPlan},relatives:[],voice:'',rate:.85,focusModule:null,words:[],training:{},tests:{},review:{},practice:null,daily:null};}
 let state=freshState(),storageAvailable=true,tab='today',view='home',activeModule=null,activeSection=null,wordTopic=null,activeWord=null,resultTarget=null,resultIndex=0;
 let activeSongId=SONGS[0]?.id||null,selectedSongWord=null;
 let solved=false,selected=[],clockHour=12,clockMinute=0,voices=[],toastTimer=null,speechTimer=null,speechGeneration=0;
 function validScene(c){return c&&WORDS.has(c.word)&&(c.count===undefined||Number.isInteger(c.count)&&c.count>=1&&c.count<=20)&&(c.size===undefined||['small','big'].includes(c.size))&&(c.position===undefined||['on','under','beside'].includes(c.position));}
 function validSnapshot(q){
  if(!q||!TASKS.has(q.id)||q.moduleId!==TASKS.get(q.id).moduleId||q.kind!==TASKS.get(q.id).kind||typeof q.prompt!=='string'||typeof q.stimulus!=='string')return false;
- if(q.kind==='choice')return Array.isArray(q.choices)&&q.choices.length>=2&&q.choices.length<=6&&q.choices.every(c=>c&&(typeof c.text==='string'||validScene(c.scene)))&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<q.choices.length;
+ if(q.kind==='choice')return Array.isArray(q.choices)&&q.choices.length>=2&&q.choices.length<=(q.treePick?9:6)&&q.choices.every(c=>c&&(typeof c.text==='string'||validScene(c.scene)))&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<q.choices.length;
  if(q.kind==='build')return Array.isArray(q.tokens)&&q.tokens.length>0&&q.tokens.every(w=>typeof w==='string')&&Array.isArray(q.answer)&&q.answer.length===q.tokens.length&&q.answer.every(w=>typeof w==='string')&&typeof q.complete==='string';
  if(q.kind==='input')return Array.isArray(q.acceptedText)&&q.acceptedText.length>0&&q.acceptedText.every(w=>typeof w==='string'&&w.length>0);
  if(q.kind==='matching')return Array.isArray(q.pairs)&&q.pairs.length>=2&&q.pairs.length<=6&&q.pairs.every(p=>p&&typeof p.left==='string'&&typeof p.right==='string')&&validOrder(q.rightOrder,q.pairs.length);
@@ -39506,6 +50704,8 @@ function cleanRun(raw){
 try{
  const raw=JSON.parse(localStorage.getItem(STORE));
  if(raw?.version===1){
+  state.plan=readPlan(raw.plan);
+  state.relatives=Array.isArray(raw.relatives)?raw.relatives.filter(p=>personalRoles.includes(p?.role)&&typeof p.name==='string'&&p.name.length<=24).slice(0,20):[];
   state.voice=typeof raw.voice==='string'?raw.voice:'';state.rate=Number.isFinite(raw.rate)?Math.max(.65,Math.min(1,raw.rate)):.85;
   state.focusModule=MODULES.has(raw.focusModule)?raw.focusModule:null;
   state.words=Array.isArray(raw.words)?[...new Set(raw.words.filter(en=>WORDS.has(en)))]:[];
@@ -39533,7 +50733,7 @@ function speak(text,slow=false){
  u.onstart=u.onend=()=>clearTimeout(speechTimer);u.onerror=e=>{clearTimeout(speechTimer);if(!['canceled','interrupted'].includes(e.error))toast('Проверьте громкость, голос и подключение к интернету.');};speechSynthesis.speak(u);speechTimer=setTimeout(()=>{if(generation===speechGeneration)toast('Если звука нет, проверьте настройки английского голоса.');},6000);
 }
 function shuffled(a){const c=a.slice();for(let i=c.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[c[i],c[j]]=[c[j],c[i]];}return c;}
-function validTarget(id){return typeof id==='string'&&(id.startsWith('module:')&&MODULES.has(id.slice(7))&&!MODULES.get(id.slice(7)).practiceOnly||id.startsWith('section:')&&CURRICULUM.sections.some(s=>s.id===id.slice(8))&&CURRICULUM.modules.some(m=>m.section===id.slice(8)&&!m.practiceOnly));}
+function validTarget(id){return id==='weekly'||typeof id==='string'&&(id.startsWith('module:')&&MODULES.has(id.slice(7))&&!MODULES.get(id.slice(7)).practiceOnly||id.startsWith('section:')&&CURRICULUM.sections.some(s=>s.id===id.slice(8))&&CURRICULUM.modules.some(m=>m.section===id.slice(8)&&!m.practiceOnly));}
 function training(id){return state.training[id]||= {cursor:MODULES.get(id).tasks[0].id,done:{}};}
 function testing(target){return state.tests[target]||= {active:null,history:[]};}
 function moduleCount(id){return Object.keys(state.training[id]?.done||{}).length;}
@@ -39541,7 +50741,7 @@ function latest(id){return state.tests['module:'+id]?.history[0];}
 function percent(id){return Math.round(moduleCount(id)/MODULES.get(id).tasks.length*100);}
 function dueTasks(){return Object.entries(state.review).filter(([id,r])=>r.due<=now()).sort((a,b)=>a[1].due-b[1].due).map(([id])=>TASKS.get(id));}
 function localDate(){const d=new Date();return `${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`;}
-function recommend(){const focus=MODULES.get(state.focusModule);return focus&&moduleCount(focus.id)<focus.tasks.length?focus:CURRICULUM.modules.find(m=>moduleCount(m.id)<m.tasks.length&&m.prerequisites.every(id=>moduleCount(id)>0))||CURRICULUM.modules.find(m=>moduleCount(m.id)<m.tasks.length)||CURRICULUM.modules[0];}
+function recommend(){const school=schoolFocus();if(school)return school;const focus=MODULES.get(state.focusModule);return focus&&moduleCount(focus.id)<focus.tasks.length?focus:CURRICULUM.modules.find(m=>moduleCount(m.id)<m.tasks.length&&m.prerequisites.every(id=>moduleCount(id)>0))||CURRICULUM.modules.find(m=>moduleCount(m.id)<m.tasks.length)||CURRICULUM.modules[0];}
 function navigate(next){stopSpeech();resultTarget=null;tab=next;view='home';activeModule=null;activeSection=null;solved=false;render();}
 function heading(title,sub='',counter=''){return `<div class="activity-header"><div><h1 id="activity-title">${mixed(title)}</h1><p>${mixed(sub)}</p></div>${counter?`<span class="task-counter">${esc(counter)}</span>`:''}</div>`;}
 function backbar(){return `<div class="breadcrumbs"><button class="text-button" data-home="learn">Все разделы</button>${activeSection?`<button class="text-button" data-section="${activeSection}">${esc(CURRICULUM.sections.find(s=>s.id===activeSection)?.title)}</button>`:''}</div>`;}
@@ -39549,10 +50749,11 @@ function render(){
  $('main-nav').innerHTML=[['today','☀️','Сегодня'],['learn','📚','Учимся'],['dictionary','🎒','Словарь'],['songs','🎵','Песни'],['review','🔁','Повторяем']].map(([id,e,t])=>`<button data-nav="${id}" class="nav-button ${tab===id?'active':''}" ${tab===id?'aria-current="page"':''}><span aria-hidden="true">${e}</span>${t}</button>`).join('');
  $('main-nav').querySelectorAll('button').forEach(b=>b.onclick=()=>navigate(b.dataset.nav));
  $('side-panel').hidden=false;
- if(view==='session')renderSession();else if(view==='result')renderResult();else if(view==='practice-finish')renderPracticeFinish();else if(view==='module')renderModule();else if(view==='section')renderSection();else if(tab==='today')renderToday();else if(tab==='learn')renderLearn();else if(tab==='dictionary')renderDictionary();else if(tab==='songs')renderSongs();else renderReview();
+ if(view==='own-family')personalTree();else if(view==='session')renderSession();else if(view==='result')renderResult();else if(view==='practice-finish')renderPracticeFinish();else if(view==='module')renderModule();else if(view==='section')renderSection();else if(tab==='today')renderToday();else if(tab==='learn')renderLearn();else if(tab==='dictionary')renderDictionary();else if(tab==='songs')renderSongs();else renderReview();
  bindNavigation();save();
 }
 function bindNavigation(){
+ if($('own-family'))bindFamily();
  $('activity').querySelectorAll('[data-module]').forEach(b=>b.onclick=()=>openModule(b.dataset.module));
  $('activity').querySelectorAll('[data-section]').forEach(b=>b.onclick=()=>openSection(b.dataset.section));
  $('activity').querySelectorAll('[data-home]').forEach(b=>b.onclick=()=>navigate(b.dataset.home));
@@ -39567,8 +50768,13 @@ function progressSide(){
 function moduleCard(m){const last=latest(m.id);return `<button class="module-card" data-module="${m.id}"><span class="module-title">${mixed(m.title)}</span><span>${mixed(m.description)}</span><span class="mini-progress"><span style="width:${percent(m.id)}%"></span></span><span class="module-status">Тренировка: ${moduleCount(m.id)}/${m.tasks.length}${last?` · Проверка: ${last.score}/${last.total}`:''}</span></button>`;}
 function renderToday(){
  const m=recommend(),due=dueTasks().length,active=state.practice,dayDone=state.daily?.date===localDate()&&state.daily.complete;
- $('activity').innerHTML=heading('Пора учиться с капибарой','Короткое занятие: новое и повторение.')+`<div class="welcome"><img src="assets/capybara.svg" alt="Капибара"><div><span class="eyebrow">СЕГОДНЯ</span><h2>${dayDone?'Сегодня уже позанимались!':mixed(m.title)}</h2><p>${dayDone?'Можно выбрать ещё один блок или повторить трудное.':mixed(m.description)}</p><div class="button-row"><button class="primary" id="daily-start">${active&&active.mode==='daily'?`Продолжить · ${active.answers.length}/${active.items.length}`:'Короткое занятие'}</button><button class="secondary" data-module="${m.id}">Сначала объяснение</button></div></div></div>${active&&active.mode!=='daily'?`<div class="resume-card"><p>Осталась незавершённая тренировка.</p><button class="secondary" id="resume-practice">Продолжить</button></div>`:''}<div class="summary-grid"><div><strong>${due}</strong><span>заданий пора повторить</span></div><div><strong>${CURRICULUM.modules.length}</strong><span>учебных блоков</span></div><div><strong>${VOCAB.length}</strong><span>слов в словаре</span></div></div><h2 class="subheading">Выбрать направление</h2><div class="section-grid">${CURRICULUM.sections.map(s=>`<button class="section-card" data-section="${s.id}"><span aria-hidden="true">${s.icon}</span><strong>${s.title}</strong></button>`).join('')}</div>`;
- $('daily-start').onclick=startDaily;if($('resume-practice'))$('resume-practice').onclick=resumePractice;progressSide();
+ $('activity').innerHTML=heading('Пора учиться с капибарой','Сегодня тренируем слова и строим фразы.')+`<div class="welcome"><img src="assets/capybara.svg" alt="Капибара"><div><span class="eyebrow">СЕГОДНЯ</span><h2>${dayDone?'Сегодня уже позанимались!':mixed(m.title)}</h2><p>${dayDone?'Можно выбрать ещё один блок или повторить трудное.':mixed(m.description)}</p><p>Словарь · ${esc(TOPICS.find(t=>t.id===state.plan.topic).title)}</p><div class="button-row"><button class="primary" id="daily-start">${active&&active.mode==='daily'?`Продолжить · ${active.answers.length}/${active.items.length}`:'Короткое занятие'}</button><button class="secondary" data-module="${m.id}">Сначала объяснение</button></div></div></div>${active&&active.mode!=='daily'?`<div class="resume-card"><p>Осталась незавершённая тренировка.</p><button class="secondary" id="resume-practice">Продолжить</button></div>`:''}${weekCard()}<div class="summary-grid"><div><strong>${due}</strong><span>заданий пора повторить</span></div><div><strong>${CURRICULUM.modules.length}</strong><span>учебных блоков</span></div><div><strong>${VOCAB.length}</strong><span>слов в словаре</span></div></div><h2 class="subheading">Выбрать направление</h2><div class="section-grid">${CURRICULUM.sections.map(s=>`<button class="section-card" data-section="${s.id}"><span aria-hidden="true">${s.icon}</span><strong>${s.title}</strong></button>`).join('')}</div>`;
+ $('week-start').onclick=weeklyStart;$('daily-start').onclick=startDaily;if($('resume-practice'))$('resume-practice').onclick=resumePractice;progressSide();
+ $('side-panel').insertAdjacentHTML('afterbegin',schoolSummary());
+ $('edit-school').onclick=()=>{
+  $('settings').click();document.querySelector('.parent-details').open=true;
+  document.querySelector('.school-settings').scrollIntoView({block:'start'});
+ };
 }
 function renderLearn(){
  $('activity').innerHTML=heading('Чему будем учиться?','Словарные темы можно использовать в разных учебных блоках.')+`<div class="section-grid">${CURRICULUM.sections.map(s=>{const mods=CURRICULUM.modules.filter(m=>m.section===s.id);return `<button class="section-card" data-section="${s.id}"><span aria-hidden="true">${s.icon}</span><strong>${s.title}</strong><p>${s.description}</p><small>${mods.length} блоков · ${mods.filter(m=>latest(m.id)).length} проверено</small></button>`;}).join('')}</div>`;progressSide();
@@ -39576,16 +50782,16 @@ function renderLearn(){
 function openSection(id){stopSpeech();resultTarget=null;activeSection=id;activeModule=null;tab='learn';view='section';render();}
 function renderSection(){
  const section=CURRICULUM.sections.find(s=>s.id===activeSection),mods=CURRICULUM.modules.filter(m=>m.section===activeSection),target='section:'+activeSection,t=testing(target);
- $('activity').innerHTML=backbar()+heading(section.title,section.description)+`<div class="module-grid">${mods.map(moduleCard).join('')}</div>${mods.some(m=>!m.practiceOnly)?`<div class="test-card"><span class="eyebrow">ПРОВЕРКА РАЗДЕЛА</span><h3>Соединим навыки</h3><p>Новые примеры из блоков с самостоятельной проверкой, затем дополнительные задания. Одна попытка на ответ; оценка и разбор появятся в конце.</p><div class="button-row"><button class="primary" data-test="${target}">${t.active?'Продолжить проверку':'Проверить раздел'}</button>${t.history.length?`<button class="secondary" data-result="${target}">Результаты · ${t.history[0].score}/${t.history[0].total}</button>`:''}</div></div>`:''}`;progressSide();
+ $('activity').innerHTML=backbar()+heading(section.title,section.description)+(section.id==='family-tree'?familyPanel():'')+`<div class="module-grid">${mods.map(moduleCard).join('')}</div>${mods.some(m=>!m.practiceOnly)?`<div class="test-card"><span class="eyebrow">ПРОВЕРКА РАЗДЕЛА</span><h3>Соединим навыки</h3><p>Новые примеры из блоков с самостоятельной проверкой, затем дополнительные задания. Одна попытка на ответ; оценка и разбор появятся в конце.</p><div class="button-row"><button class="primary" data-test="${target}">${t.active?'Продолжить проверку':'Проверить раздел'}</button>${t.history.length?`<button class="secondary" data-result="${target}">Результаты · ${t.history[0].score}/${t.history[0].total}</button>`:''}</div></div>`:''}`;progressSide();
 }
-function openModule(id){if(!MODULES.has(id))return;stopSpeech();resultTarget=null;state.focusModule=id;activeModule=id;activeSection=MODULES.get(id).section;tab='learn';view='module';render();}
+function openModule(id){if(!MODULES.has(id))return;if(MODULES.get(id).wordTopic){openWords(MODULES.get(id).wordTopic);return;}stopSpeech();resultTarget=null;state.focusModule=id;activeModule=id;activeSection=MODULES.get(id).section;tab='learn';view='module';render();}
 function renderModule(){
  const m=MODULES.get(activeModule),p=training(m.id),target='module:'+m.id,t=testing(target),active=state.practice?.owner===m.id&&state.practice.mode==='module';
  $('activity').innerHTML=backbar()+heading(m.title,m.description)+`<div class="lesson-rules"><h2>Разберёмся</h2>${m.rules.map(r=>`<p>${mixed(r)}</p>`).join('')}</div>${m.id==='letters'?`<div class="alphabet-grid">${'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(c=>`<button class="secondary" data-speech="${c}" aria-label="Послушать название буквы ${c}">${c}</button>`).join('')}</div>`:''}<div class="examples">${m.examples.map(e=>`<div class="example"><div><p lang="en">${esc(e.en)}</p><p class="muted">${mixed(e.ru)}</p></div><button class="icon-button" data-speech="${esc(e.en)}" aria-label="Послушать пример">${icon('volume-2')}</button></div>`).join('')}</div><div class="training-card"><span class="eyebrow">ПОТРЕНИРУЕМСЯ</span><p>${Object.keys(p.done).length} из ${m.tasks.length} заданий выполнено. В тренировке можно исправлять ошибки.</p><div class="button-row"><button class="primary" id="practice-start">${active?`Продолжить · ${state.practice.answers.length}/${state.practice.items.length}`:'Тренироваться'}</button>${Object.keys(p.done).length?'<button class="secondary" id="practice-again">Повторить все задания</button>':''}</div></div>${m.practiceOnly?`<p class="guided-note">${m.adventure?'Приключение проходит шаг за шагом. Здесь можно пользоваться объяснениями.':'Письмо и рисунки проверяем вместе со взрослым. Результат не считается самостоятельной проверкой.'}</p>`:`<div class="test-card"><span class="eyebrow">ПРОВЕРИМ СЕБЯ</span><p>10 новых примеров из отдельного набора. Считается первая попытка. Подсказки отключены.</p><div class="button-row"><button class="primary" data-test="${target}">${t.active?`Продолжить · ${t.active.answers.length}/${t.active.items.length}`:'Начать проверку'}</button>${t.history.length?`<button class="secondary" data-result="${target}">Результаты · ${t.history[0].score}/${t.history[0].total}</button>`:''}</div></div>`}${m.prerequisites.length?`<div class="prerequisites"><h3>Перед этим полезно потренировать</h3><div class="button-row">${m.prerequisites.map(id=>`<button class="text-button" data-module="${id}">${mixed(MODULES.get(id).title)}</button>`).join('')}</div></div>`:''}`;
  $('practice-start').onclick=()=>startPractice(m.id);if($('practice-again'))$('practice-again').onclick=()=>startPractice(m.id,true);
  $('side-panel').innerHTML=`<div class="side-card blue-card"><h3>Этот блок</h3><p>Тренировка: ${moduleCount(m.id)}/${m.tasks.length}</p><p>Последняя проверка: ${t.history[0]?`${t.history[0].score}/${t.history[0].total}`:'пока нет'}</p><p>Это разные показатели: выполненное с подсказкой упражнение не считается самостоятельной проверкой.</p></div><div class="side-card"><h3>Не спеши</h3><p>Послушай примеры и повтори вслух. Можно возвращаться к объяснению во время тренировки.</p></div>`;
 }
-function snapshot(q,test=false){const c=JSON.parse(JSON.stringify(q));if(test&&c.kind==='choice'){const order=shuffled(c.choices.map((_,i)=>i));c.choices=order.map(i=>c.choices[i]);c.correct=order.indexOf(q.correct);}if(c.kind==='build')c.tokens=shuffled(c.tokens);if(c.kind==='matching')c.rightOrder=shuffled(c.pairs.map((_,i)=>i));return c;}
+function snapshot(q,test=false){const c=JSON.parse(JSON.stringify(q));if(c.kind==='choice'){const order=shuffled(c.choices.map((_,i)=>i));c.choices=order.map(i=>c.choices[i]);c.correct=order.indexOf(q.correct);}if(c.kind==='build')c.tokens=shuffled(c.tokens);if(c.kind==='matching')c.rightOrder=shuffled(c.pairs.map((_,i)=>i));return c;}
 function makeRun(items,mode,owner){return {id:now().toString(36)+'-'+Math.random().toString(36).slice(2),mode,owner,startedAt:now(),position:0,answers:[],items:items.map(q=>snapshot(q,mode==='test')),attempts:0,hinted:false};}
 function replacePractice(run){if(state.practice&&!confirm('Начать другую тренировку? Текущая незавершённая тренировка будет заменена. Выполненные задания сохранятся.'))return false;state.practice=run;resultTarget=null;save();return true;}
 function resumePractice(){stopSpeech();resultTarget=null;tab=state.practice.mode==='review'?'review':'today';view='session';solved=false;render();}
@@ -39596,7 +50802,12 @@ function startPractice(id,again=false){
 }
 function startDaily(){
  if(state.practice?.mode==='daily'){resumePractice();return;}
- const m=recommend();if(m.adventure){startPractice(m.id);return;}const due=dueTasks(),fresh=m.tasks.filter(q=>!training(m.id).done[q.id]);
+ const m=recommend();
+ if(state.plan.main!=='auto'){
+  if(!replacePractice(makeRun(schoolItems(),'daily',m.id)))return;
+  state.daily={date:localDate(),complete:false};tab='today';view='session';render();return;
+ }
+ if(m.adventure){startPractice(m.id);return;}const due=dueTasks(),fresh=m.tasks.filter(q=>!training(m.id).done[q.id]);
  const items=[...due.slice(0,4),...fresh].filter((q,i,a)=>a.findIndex(x=>x.id===q.id)===i).slice(0,8);
  for(const q of shuffled([...m.tasks,...m.prerequisites.flatMap(id=>MODULES.get(id).tasks)]))if(items.length<8&&!items.some(x=>x.id===q.id))items.push(q);
  if(!replacePractice(makeRun(items,'daily',m.id)))return;state.daily={date:localDate(),complete:false};tab='today';view='session';render();
@@ -39607,6 +50818,7 @@ function startReview(all=false){
  if(!replacePractice(makeRun(items,'review','review')))return;tab='review';view='session';render();
 }
 function startTest(target){
+ if(target==='weekly'){weeklyStart();return;}
  if(!validTarget(target))return;stopSpeech();const t=testing(target);
  if(!t.active){
   let items;
@@ -39618,7 +50830,7 @@ function startTest(target){
 }
 function currentRun(){if(view!=='session')return null;return resultTarget&&view==='session'&&state.tests[resultTarget]?.active?.mode==='test'?state.tests[resultTarget].active:state.practice;}
 function currentTask(){const r=currentRun();return r.items[r.position];}
-function figure(q){if(!q.figure)return '';if(q.figure.type==='clock')return clockFace(q.figure.hour,q.figure.minute);if(q.figure.type==='scene')return scene(q.figure.scene);if(q.figure.type==='schedule')return `<table class="schedule"><caption>Расписание · время по 12-часовым часам</caption><tbody>${q.figure.rows.map(r=>`<tr><th scope="row" lang="en">${esc(r.label)}</th><td>${esc(r.time)}</td></tr>`).join('')}</tbody></table>`;return '';}
+function figure(q){if(q.treePick)return lilyTree(q.focus);if(!q.figure)return '';if(q.figure.type==='family')return lilyTree(q.figure.focus);if(q.figure.type==='clock')return clockFace(q.figure.hour,q.figure.minute);if(q.figure.type==='scene')return scene(q.figure.scene);if(q.figure.type==='schedule')return `<table class="schedule"><caption>Расписание · время по 12-часовым часам</caption><tbody>${q.figure.rows.map(r=>`<tr><th scope="row" lang="en">${esc(r.label)}</th><td>${esc(r.time)}</td></tr>`).join('')}</tbody></table>`;return '';}
 function paint(shape,color){const palette={red:'#e5484d',blue:'#3478db',green:'#29955b',yellow:'#f3c742',pink:'#e977ab'};const art=shape==='star'?'<path d="M32 4l8 18 20 3-15 14 4 20-17-10-17 10 4-20L4 25l20-3z"/>':'<circle cx="32" cy="32" r="27"/><path d="M11 16Q42 22 52 49M12 48Q21 22 50 15" fill="none"/>';return `<svg class="painted-object" viewBox="0 0 64 64" aria-hidden="true" fill="${palette[color]||palette.blue}" stroke="#253b59" stroke-width="3">${art}</svg>`;}
 function sceneLabel(c){const w=WORDS.get(c.word),colors={red:'красный',blue:'синий',green:'зелёный',yellow:'жёлтый',pink:'розовый'},sizes={small:'маленький',big:'большой'},positions={on:'на столе',under:'под столом',beside:'рядом со столом'};return `${c.count||1} × ${c.paint==='ball'?'мяч':c.paint==='star'?'звезда':w?.ru||c.word}; ${[colors[c.color],sizes[c.size],positions[c.position]].filter(Boolean).join(', ')}`;}
 function scene(c){
@@ -39637,22 +50849,23 @@ function renderSession(){
  let body='';
  if(q.audioOnly)body=`<div class="listening-call"><div class="button-row"><button class="primary" id="listen-task">${icon('volume-2')}Послушать</button><button class="secondary" id="slow-task">${icon('volume-2')}Медленнее</button></div>${test?'':`<button class="text-button" id="hint-task">Показать фразу-подсказку</button><p class="hint-sentence" id="hint-sentence" lang="en" ${r.hinted?'':'hidden'}>${r.hinted?esc(q.speech):''}</p>`}</div>`;
  else if(q.stimulus)body=`<div class="stimulus ${q.stimulusType==='story'||q.stimulusType==='dialogue'?'story':''}"><p lang="${q.moduleId==='pronouns'||q.moduleId==='weekdays'?'ru':'en'}">${mixed(q.stimulus)}</p>${q.speech&&(!test||!['letters','read-words','understand-sentence','stories','dialogues'].includes(q.moduleId))?`<button class="icon-button" id="listen-task" aria-label="Послушать">${icon('volume-2')}</button>`:''}</div>`;
- body+=figure(q);
+ body+=q.treePick?lilyTree(q.focus,q.choices):figure(q);
  if(m.adventure)body=`<div class="adventure-step"><img src="assets/capybara.svg" alt=""><p>${mixed(q.storyLead||m.description)}</p></div>`+body;
  if(comprehension)body+=`<p class="comprehension-question" id="comprehension-question">${mixed(q.prompt)}</p>`;
- if(q.kind==='choice')body+=`<div class="choices ${q.choices.some(c=>c.scene)?'picture-choices':''}">${q.choices.map((c,i)=>`<button class="choice" data-choice="${i}" ${c.scene?`aria-label="${esc(sceneLabel(c.scene))}"`:''}>${c.scene?`<span class="choice-letter" aria-hidden="true">${i+1}</span>`+scene(c.scene):`<span lang="${c.lang||'en'}">${mixed(c.text)}</span>`}</button>`).join('')}</div>${q.ru&&!q.audioOnly&&(q.complete||q.moduleId==='short-answers')?`<p class="translation">${mixed(q.ru)}</p>`:''}`;
- else if(q.kind==='build')body+=`<p class="translation builder-translation">${mixed(q.ru)}</p><div class="dropzone" id="dropzone"></div><p class="bank-label">Слова для фразы</p><div class="word-bank" id="word-bank"></div><div class="button-row"><button class="primary" id="submit-answer" disabled>${test?'Ответить':'Проверить'}</button><button class="text-button" id="clear-tokens">Убрать слова</button></div>`;
+ if(q.kind==='choice'&&!q.treePick)body+=`<div class="choices ${q.choices.some(c=>c.scene)?'picture-choices':''}">${q.choices.map((c,i)=>`<button class="choice" data-choice="${i}" ${c.scene?`aria-label="${esc(sceneLabel(c.scene))}"`:''}>${c.scene?`<span class="choice-letter" aria-hidden="true">${i+1}</span>`+scene(c.scene)+wordChoice(q,c):`<span lang="${c.lang||'en'}">${mixed(c.text)}</span>`}</button>`).join('')}</div>${q.ru&&!q.audioOnly&&(q.complete||q.moduleId==='short-answers')?`<p class="translation">${mixed(q.ru)}</p>`:''}`;
+ else if(q.kind==='build')body+=`<p class="translation builder-translation">${mixed(q.ru)}</p><div class="dropzone" id="dropzone"></div><p class="bank-label">${q.wordMode?'Буквы':'Слова для фразы'}</p><div class="word-bank" id="word-bank"></div><div class="button-row"><button class="primary" id="submit-answer" disabled>${test?'Ответить':'Проверить'}</button><button class="text-button" id="clear-tokens">${q.wordMode?'Очистить':'Убрать слова'}</button></div>`;
  else if(q.kind==='input')body+=inputBody(q,r,a,test);
  else if(q.kind==='matching')body+=matchingBody(q,r,a,test);
  else if(q.manual)body+=penBody(q);
- else body+=`<div id="clock-picture">${clockFace(clockHour,clockMinute)}</div><div class="clock-controls"><label>Час<select id="clock-hour" aria-label="Установить час">${Array.from({length:12},(_,i)=>`<option value="${i+1}" ${i+1===clockHour?'selected':''}>${i+1}</option>`).join('')}</select></label><label>Минуты<select id="clock-minute" aria-label="Установить минуты">${[0,15,30,45].map(n=>`<option value="${n}" ${n===clockMinute?'selected':''}>${String(n).padStart(2,'0')}</option>`).join('')}</select></label><button class="primary" id="submit-answer">${test?'Ответить':'Проверить'}</button></div>`;
+ else if(!q.treePick)body+=`<div id="clock-picture">${clockFace(clockHour,clockMinute)}</div><div class="clock-controls"><label>Час<select id="clock-hour" aria-label="Установить час">${Array.from({length:12},(_,i)=>`<option value="${i+1}" ${i+1===clockHour?'selected':''}>${i+1}</option>`).join('')}</select></label><label>Минуты<select id="clock-minute" aria-label="Установить минуты">${[0,15,30,45].map(n=>`<option value="${n}" ${n===clockMinute?'selected':''}>${String(n).padStart(2,'0')}</option>`).join('')}</select></label><button class="primary" id="submit-answer">${test?'Ответить':'Проверить'}</button></div>`;
  $('activity').innerHTML=`<div class="session-top"><button class="text-button" id="session-back">${test?'К разделу':'Вернуться'}</button><div class="session-title-group"><h1 class="session-title" id="activity-title">${mixed(m.title)}</h1><span class="task-counter">${r.position+1} / ${r.items.length}</span></div>${test?'':`<button class="text-button" id="lesson-help">Объяснение</button>`}</div>`+(comprehension?'':`<p class="session-prompt">${mixed(q.prompt)}</p>`)+body+`<div id="feedback" class="feedback" aria-live="polite"></div><div class="activity-footer"><span>${test?'Одна попытка · итог в конце':'Можно попробовать ещё раз'}</span><button class="primary" id="next-question" ${a?'':'disabled'}>${r.position===r.items.length-1?(test?'Завершить проверку':'Закончить'):'Дальше'}${icon('arrow-right')}</button></div>`;
+ if(q.wordMode==='letters'){$('word-bank').parentElement.querySelectorAll('.dropzone,.word-bank').forEach(el=>el.classList.add('spelling'));}
  if($('listen-task'))$('listen-task').onclick=()=>{if(!test&&!q.audioOnly&&['letters','read-words','understand-sentence','stories','dialogues'].includes(q.moduleId)){r.hinted=true;save();}speak(q.speech);};if($('slow-task'))$('slow-task').onclick=()=>speak(q.speech,true);
  if($('hint-task'))$('hint-task').onclick=()=>{r.hinted=true;$('hint-sentence').hidden=false;$('hint-sentence').textContent=q.speech;save();};
  if($('lesson-help'))$('lesson-help').onclick=()=>{r.hinted=true;save();$('help-title').innerHTML=mixed(m.title);$('help-content').innerHTML=m.rules.map(s=>`<p>${mixed(s)}</p>`).join('')+m.examples.map(e=>`<p lang="en">${esc(e.en)}</p><p class="muted">${mixed(e.ru)}</p>`).join('');$('help-dialog').showModal();};
- $('session-back').onclick=()=>{stopSpeech();if(test){if(r.owner.startsWith('module:'))openModule(r.owner.slice(7));else openSection(r.owner.slice(8));}else if(r.mode==='module')openModule(r.owner);else navigate(r.mode==='review'?'review':'today');};
+ $('session-back').onclick=()=>{stopSpeech();if(test){if(r.owner==='weekly')navigate('today');else if(r.owner.startsWith('module:'))openModule(r.owner.slice(7));else openSection(r.owner.slice(8));}else if(r.mode==='module')openModule(r.owner);else navigate(r.mode==='review'?'review':'today');};
  if(q.kind==='choice')$('activity').querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>submitAnswer(Number(b.dataset.choice)===q.correct,optionLabel(q.choices[Number(b.dataset.choice)]),{chosen:Number(b.dataset.choice)}));
- else if(q.kind==='build'){renderTokens();$('clear-tokens').onclick=()=>{if(solved)return;selected=[];renderTokens();};$('submit-answer').onclick=()=>{const words=selected.map(i=>q.tokens[i]);submitAnswer((q.acceptedAnswers||[q.answer]).some(a=>a.join(' ').toLowerCase()===words.join(' ').toLowerCase()),words.join(' '),{tokenIndexes:selected.slice()});};}
+ else if(q.kind==='build'){renderTokens();$('clear-tokens').onclick=()=>{if(solved)return;selected=[];renderTokens();};$('submit-answer').onclick=()=>{const words=selected.map(i=>q.tokens[i]);submitAnswer((q.acceptedAnswers||[q.answer]).some(a=>a.join(' ').toLowerCase()===words.join(' ').toLowerCase()),words.join(q.wordMode?'':' '),{tokenIndexes:selected.slice()});};}
  else if(q.kind==='input')bindInputAnswer(q,r);
  else if(q.kind==='matching')bindMatching(q,r,a);
  else if(q.manual)bindPen(q,r,a);
@@ -39662,7 +50875,7 @@ function renderSession(){
 function optionLabel(c){return c.scene?sceneLabel(c.scene):c.text;}
 function expected(q){if(q.kind==='input')return q.acceptedText[0];if(q.kind==='matching')return q.pairs.map(p=>p.left+' — '+p.right).join('; ');if(q.manual)return q.expectedText;return q.kind==='choice'?optionLabel(q.choices[q.correct]):q.kind==='build'?q.complete:`${q.hour}:${String(q.minute).padStart(2,'0')}`;}
 function renderTokens(){
- const q=currentTask();if(!solved){currentRun().draft={tokens:selected.slice()};save();}const make=(i,inBank)=>`<button class="token" data-token="${i}" ${solved?'disabled':''} aria-label="${inBank?'Добавить':'Убрать'} слово ${esc(q.tokens[i])}" lang="en">${esc(q.tokens[i])}</button>`;
+ const q=currentTask();if(!solved){currentRun().draft={tokens:selected.slice()};save();}const make=(i,inBank)=>`<button class="token" data-token="${i}" ${solved?'disabled':''} aria-label="${inBank?'Добавить':'Убрать'} слово ${esc(letterText(q,q.tokens[i]))}" lang="en">${esc(letterText(q,q.tokens[i]))}</button>`;
  $('word-bank').innerHTML=q.tokens.map((w,i)=>selected.includes(i)?'':make(i,true)).join('');$('dropzone').innerHTML=selected.length?selected.map(i=>make(i,false)).join(''):'<span class="placeholder">Нажимай на слова или перетаскивай их сюда</span>';
  $('submit-answer').disabled=solved||selected.length!==q.tokens.length;
  $('activity').querySelectorAll('[data-token]').forEach(b=>{b.onclick=()=>{if(solved||b.dataset.dragged==='yes')return;const i=Number(b.dataset.token);selected=selected.includes(i)?selected.filter(x=>x!==i):[...selected,i];renderTokens();};bindDrag(b);});
@@ -39691,15 +50904,19 @@ function nextQuestion(){
  else{state.lastPractice={mode:r.mode,owner:r.owner,total:r.items.length,firstTry:r.answers.filter(a=>a.firstTry).length,manualCount:r.answers.filter(a=>a.manual).length};if(r.mode==='daily')state.daily={date:localDate(),complete:true};state.practice=null;resultTarget=null;view='practice-finish';save();render();}
 }
 function renderPracticeFinish(){
- const r=state.lastPractice||{total:0,firstTry:0},m=MODULES.get(r.owner);$('activity').innerHTML=heading(m?.adventure?'Приключение завершено!':'Хорошо позанимались!',m?.adventure?({'adventure-school':'Рюкзак собран: капибара готова к школе!','adventure-shop':'Покупки сделаны: капибара благодарит за помощь!','adventure-day':'План готов: у капибары хватит времени на отдых и занятия.'}[m.id]):'Теперь можно отдохнуть или выбрать следующий блок.')+`<div class="finish-illustration"><img src="assets/capybara.svg" alt="Капибара"></div><p class="finish-copy">Выполнено ${r.total} заданий.${r.manualCount===r.total?' Проверили работу вместе со взрослым.':` Без подсказки с первой попытки получилось ${r.firstTry}.`}</p><p class="muted">${m?.practiceOnly?'Можно пройти занятие ещё раз или выбрать следующий блок.':'Это результат тренировки. Для самостоятельной оценки есть отдельная проверка.'}</p><div class="button-row"><button class="primary" data-home="today">На главную</button><button class="secondary" data-home="learn">Выбрать блок</button>${MODULES.has(r.owner)&&!MODULES.get(r.owner).practiceOnly?`<button class="secondary" data-test="module:${r.owner}">Проверить себя</button>`:''}</div>`;progressSide();
+ const r=state.lastPractice||{total:0,firstTry:0},m=MODULES.get(r.owner);$('activity').innerHTML=heading(m?.adventure?'Приключение завершено!':'Хорошо позанимались!',m?.adventure?({'adventure-school':'Рюкзак собран: капибара готова к школе!','adventure-shop':'Покупки сделаны: капибара благодарит за помощь!','adventure-day':'План готов: у капибары хватит времени на отдых и занятия.'}[m.id]):'Теперь можно отдохнуть или выбрать следующий блок.')+`<div class="finish-illustration"><img src="assets/capybara.svg" alt="Капибара"></div><p class="finish-copy">Выполнено ${r.total} заданий.${r.manualCount===r.total?' Проверили работу вместе со взрослым.':` Без подсказки с первой попытки получилось ${r.firstTry}.`}</p><p class="muted">${m?.practiceOnly?'Можно пройти занятие ещё раз или выбрать следующий блок.':'Это результат тренировки. Для самостоятельной оценки есть отдельная проверка.'}</p><div class="button-row"><button class="primary" data-home="today">На главную</button><button class="secondary" data-home="learn">Выбрать блок</button>${m?.wordTopic?`<button class="secondary" data-module="${m.id}">К словам темы</button>`:''}${MODULES.has(r.owner)&&!MODULES.get(r.owner).practiceOnly?`<button class="secondary" data-test="module:${r.owner}">Проверить себя</button>`:''}</div>`;progressSide();
 }
-function openResult(target,index=0){stopSpeech();resultTarget=target;resultIndex=index;view='result';tab='learn';activeModule=target.startsWith('module:')?target.slice(7):null;activeSection=activeModule?MODULES.get(activeModule).section:target.slice(8);render();}
+function openResult(target,index=0){stopSpeech();resultTarget=target;resultIndex=index;view='result';tab='learn';activeModule=target.startsWith('module:')?target.slice(7):null;activeSection=activeModule?MODULES.get(activeModule).section:target==='weekly'?null:target.slice(8);render();}
 function renderResult(){
- const history=testing(resultTarget).history,r=history[resultIndex];if(!r){navigate('learn');return;}const wrong=r.answers.map((a,i)=>({...a,index:i})).filter(a=>!a.correct),label=resultTarget.startsWith('module:')?MODULES.get(resultTarget.slice(7)).title:CURRICULUM.sections.find(s=>s.id===resultTarget.slice(8)).title;
+ const history=testing(resultTarget).history,r=history[resultIndex];if(!r){navigate('learn');return;}const wrong=r.answers.map((a,i)=>({...a,index:i})).filter(a=>!a.correct),label=resultTarget==='weekly'?'Проверка недели':resultTarget.startsWith('module:')?MODULES.get(resultTarget.slice(7)).title:CURRICULUM.sections.find(s=>s.id===resultTarget.slice(8)).title;
  const groups=Object.fromEntries([...new Set(r.answers.map(a=>a.moduleId))].map(id=>{const rows=r.answers.filter(a=>a.moduleId===id);return [id,{correct:rows.filter(a=>a.correct).length,total:rows.length}];}));
- $('activity').innerHTML=backbar()+heading('Проверка завершена',label)+`<div class="test-score">${r.score}<span> / ${r.total}</span></div><p class="score-note">${wrong.length?'Посмотрим, что стоит потренировать.':'Все ответы получились с первой попытки!'}</p>${resultTarget.startsWith('section:')?`<div class="skill-results">${Object.entries(groups).map(([id,s])=>`<div><span>${mixed(MODULES.get(id).title)}</span><strong>${s.correct}/${s.total}</strong></div>`).join('')}</div>`:''}${wrong.length?`<div class="test-review"><h2>Разберём ошибки</h2>${wrong.map(a=>{const q=r.items?.[a.index]||TASKS.get(a.taskId);return `<article class="test-error"><span class="eyebrow">${mixed(MODULES.get(a.moduleId).title)}</span><p class="test-question" lang="en">${mixed(q.stimulus||q.speech||q.ru||q.prompt)}</p>${figure(q)}${q.ru?`<p>${mixed(q.ru)}</p>`:''}<p>Твой ответ: <strong>${mixed(a.response)}</strong></p><p>Правильный ответ: <strong>${mixed(a.expected)}</strong></p>${q.complete?`<p lang="en">${esc(q.complete)}</p>`:''}${q.kind==='choice'&&q.choices[q.correct].scene?scene(q.choices[q.correct].scene):q.kind==='clock-set'?clockFace(q.hour,q.minute):''}<p class="muted">${mixed(q.explanation)}</p><button class="secondary" data-practice-task="${a.taskId}">Потренировать</button></article>`;}).join('')}</div>`:''}<div class="button-row result-actions"><button class="primary" data-test="${resultTarget}">${testing(resultTarget).active?'Продолжить проверку':'Новая проверка'}</button><button class="secondary" ${activeModule?`data-module="${activeModule}"`:`data-section="${activeSection}"`}>${activeModule?'К учебному блоку':'К разделу'}</button></div>${history.length>1?`<div class="test-history"><h3>Последние проверки</h3>${history.map((h,i)=>`<button class="text-button" data-history="${i}">${new Date(h.finishedAt).toLocaleDateString('ru-RU')} · ${h.score}/${h.total}</button>`).join('')}</div>`:''}`;
+ $('activity').innerHTML=backbar()+heading('Проверка завершена',label)+`<div class="test-score">${r.score}<span> / ${r.total}</span></div><p class="score-note">${wrong.length?'Посмотрим, что стоит потренировать.':'Все ответы получились с первой попытки!'}</p>${resultTarget==='weekly'?weeklyGroups(r):resultTarget.startsWith('section:')?`<div class="skill-results">${Object.entries(groups).map(([id,s])=>`<div><span>${mixed(MODULES.get(id).title)}</span><strong>${s.correct}/${s.total}</strong></div>`).join('')}</div>`:''}${wrong.length?`<div class="test-review"><h2>Разберём ошибки</h2>${wrong.map(a=>{const q=r.items?.[a.index]||TASKS.get(a.taskId);return `<article class="test-error"><span class="eyebrow">${mixed(MODULES.get(a.moduleId).title)}</span><p class="test-question" lang="en">${mixed(q.stimulus||q.speech||q.ru||q.prompt)}</p>${figure(q)}${q.ru?`<p>${mixed(q.ru)}</p>`:''}<p>Твой ответ: <strong>${mixed(a.response)}</strong></p><p>Правильный ответ: <strong>${mixed(a.expected)}</strong></p>${q.complete?`<p lang="en">${esc(q.complete)}</p>`:''}${q.kind==='choice'&&q.choices[q.correct].scene?scene(q.choices[q.correct].scene):q.kind==='clock-set'?clockFace(q.hour,q.minute):''}<p class="muted">${mixed(q.explanation)}</p><button class="secondary" data-practice-task="${a.taskId}">Потренировать</button></article>`;}).join('')}</div>`:''}<div class="button-row result-actions"><button class="primary" data-test="${resultTarget}">${testing(resultTarget).active?'Продолжить проверку':'Новая проверка'}</button><button class="secondary" ${resultTarget==='weekly'?'data-home="today"':activeModule?`data-module="${activeModule}"`:`data-section="${activeSection}"`}>${resultTarget==='weekly'?'На главную':activeModule?'К учебному блоку':'К разделу'}</button></div>${history.length>1?`<div class="test-history"><h3>Последние проверки</h3>${history.map((h,i)=>`<button class="text-button" data-history="${i}">${new Date(h.finishedAt).toLocaleDateString('ru-RU')} · ${h.score}/${h.total}</button>`).join('')}</div>`:''}`;
  $('activity').querySelectorAll('[data-history]').forEach(b=>b.onclick=()=>openResult(resultTarget,Number(b.dataset.history)));
- $('activity').querySelectorAll('[data-practice-task]').forEach(b=>b.onclick=()=>{const q=TASKS.get(b.dataset.practiceTask);if(!replacePractice(makeRun([q],'module',q.moduleId)))return;resultTarget=null;view='session';activeModule=q.moduleId;tab='learn';render();});
+ $('activity').querySelectorAll('[data-practice-task]').forEach(b=>b.onclick=()=>{
+  const q=r.items?.find(item=>item.id===b.dataset.practiceTask)||TASKS.get(b.dataset.practiceTask);
+  if(!replacePractice(makeRun([q],'module',q.moduleId)))return;
+  resultTarget=null;view='session';activeModule=q.moduleId;tab=q.word?'dictionary':'learn';render();
+ });
  $('side-panel').innerHTML=`<div class="side-card blue-card"><h3>Первая попытка</h3><p>${r.score} из ${r.total} самостоятельно</p><p>${new Date(r.finishedAt).toLocaleString('ru-RU')}</p></div><div class="side-card"><h3>Дальше</h3><p>Повтори трудные задания. Новая проверка выбирает задания заново и перемешивает ответы.</p></div>`;
 }
 function renderReview(){
@@ -39713,7 +50930,8 @@ function dictionaryWordList(words,topic){
 }
 function renderDictionary(){
  if(!wordTopic){$('activity').innerHTML=heading('Наш словарь',`${VOCAB.length} слов: картинки, транскрипция и примеры.`)+`<div class="section-grid dictionary-topics">${TOPICS.map(t=>{const words=VOCAB.filter(w=>w.topic===t.id);return `<button class="section-card" data-word-topic="${t.id}"><span aria-hidden="true">${TOPIC_ICONS[t.id]}</span><strong>${t.title}</strong><small>${words.filter(w=>state.words.includes(w.en)).length}/${words.length} повторено</small></button>`;}).join('')}</div>`;$('activity').querySelectorAll('[data-word-topic]').forEach(b=>b.onclick=()=>{wordTopic=b.dataset.wordTopic;activeWord=null;render();});}
- else{const topic=TOPICS.find(t=>t.id===wordTopic),words=VOCAB.filter(w=>w.topic===wordTopic),w=WORDS.get(activeWord);$('activity').innerHTML=`<button class="text-button" id="dictionary-back">Все словарные темы</button>`+heading(topic.title,topic.description||'Выбери слово, послушай и повтори.')+(w?`<div class="word-stage">${scene({word:w.en})}<div><div class="word-en" lang="en">${esc(w.en)}</div><div class="word-ipa" lang="en">[${esc(w.ipa)}]</div><div class="word-ru">${esc(w.ru)}</div><p class="word-example" lang="en">${esc(w.example)}</p><div class="button-row"><button class="secondary" data-speech="${esc(w.en)}">${icon('volume-2')}Слово</button><button class="secondary" data-speech="${esc(w.example)}">${icon('volume-2')}Фраза</button></div></div></div><button class="primary" id="mark-word">${state.words.includes(w.en)?'Слово уже повторено':'Я повторила слово'}</button>`:'<div class="word-empty">📖<h2>Выбери слово ниже</h2><p>Открытие темы и карточки не засчитывается как повторение.</p></div>')+dictionaryWordList(words,topic);
+ else{const topic=TOPICS.find(t=>t.id===wordTopic),words=VOCAB.filter(w=>w.topic===wordTopic),w=WORDS.get(activeWord);$('activity').innerHTML=`<button class="text-button" id="dictionary-back">Все словарные темы</button>`+heading(topic.title,topic.description||'Выбери тренировку или открой карточку.')+wordTools(topic,words,w)+(w?`<div class="word-stage">${scene({word:w.en})}<div><div class="word-en" lang="en">${esc(w.en)}</div><div class="word-ipa" lang="en">[${esc(w.ipa)}]</div><div class="word-ru">${esc(w.ru)}</div><p class="word-example" lang="en">${esc(w.example)}</p><div class="button-row"><button class="secondary" data-speech="${esc(w.en)}">${icon('volume-2')}Слово</button><button class="secondary" data-speech="${esc(w.example)}">${icon('volume-2')}Фраза</button></div></div></div><button class="primary" id="mark-word">${state.words.includes(w.en)?'Слово уже повторено':'Я повторила слово'}</button>`:'<div class="word-empty">📖<h2>Выбери слово ниже</h2><p>Открытие темы и карточки не засчитывается как повторение.</p></div>')+dictionaryWordList(words,topic);
+ document.querySelectorAll('[data-drill]').forEach(b=>b.onclick=()=>startWordMode(b.dataset.drill));
  $('dictionary-back').onclick=()=>{wordTopic=null;activeWord=null;render();};$('activity').querySelectorAll('[data-word]').forEach(b=>b.onclick=()=>{stopSpeech();activeWord=b.dataset.word;render();});if($('mark-word'))$('mark-word').onclick=()=>{if(!state.words.includes(w.en))state.words.push(w.en);save();render();};}
  progressSide();
 }
@@ -39783,7 +51001,8 @@ function renderSongs(){
 function renderParent(){
  const rows=CURRICULUM.modules.map(m=>{const h=state.tests['module:'+m.id]?.history||[],last=h[0],active=state.tests['module:'+m.id]?.active;return `<tr><th scope="row">${mixed(m.title)}</th><td>${moduleCount(m.id)}/${m.tasks.length}</td><td>${last?`<button class="text-button" data-parent-result="module:${m.id}">${last.score}/${last.total}</button>`:active?'В процессе':m.practiceOnly?'Совместная работа':'—'}</td></tr>`;}).join('');
  const sections=CURRICULUM.sections.filter(s=>state.tests['section:'+s.id]?.history.length);
- $('parent-content').innerHTML=`<p>Тренировки допускают подсказки и повторные попытки. Проверки учитывают первый ответ и показывают самостоятельный результат. Произношение ребёнка оценивайте вместе: голос не записывается.</p><div class="table-scroll"><table class="parent-table"><caption>Учебные блоки</caption><thead><tr><th>Блок</th><th>Тренировка</th><th>Проверка</th></tr></thead><tbody>${rows}</tbody></table></div>${sections.length?`<h3>Проверки разделов</h3>${sections.map(s=>{const h=state.tests['section:'+s.id].history[0];return `<button class="parent-result" data-parent-result="section:${s.id}">${s.title}: ${h.score}/${h.total}</button>`;}).join('')}`:''}<p>Хранятся последние 10 проверок каждого блока и раздела. Результаты остаются в этом браузере; очистка его данных удалит прогресс.</p><button class="text-button" id="reset-all">Начать всё заново</button>`;
+ $('parent-content').innerHTML=schoolSettings()+`<p>Тренировки допускают подсказки и повторные попытки. Проверки учитывают первый ответ и показывают самостоятельный результат. Произношение ребёнка оценивайте вместе: голос не записывается.</p><div class="table-scroll"><table class="parent-table"><caption>Учебные блоки</caption><thead><tr><th>Блок</th><th>Тренировка</th><th>Проверка</th></tr></thead><tbody>${rows}</tbody></table></div>${sections.length?`<h3>Проверки разделов</h3>${sections.map(s=>{const h=state.tests['section:'+s.id].history[0];return `<button class="parent-result" data-parent-result="section:${s.id}">${s.title}: ${h.score}/${h.total}</button>`;}).join('')}`:''}<p>Хранятся последние 10 проверок каждого блока и раздела. Результаты остаются в этом браузере; очистка его данных удалит прогресс.</p><button class="text-button" id="reset-all">Начать всё заново</button>`;
+ bindPlan();
  $('parent-content').querySelectorAll('[data-parent-result]').forEach(b=>b.onclick=()=>{$('settings-dialog').close();openResult(b.dataset.parentResult,0);});
  $('reset-all').onclick=()=>{if(!confirm('Удалить прогресс слов, тренировок и проверок?'))return;const prefs={voice:state.voice,rate:state.rate};state={...freshState(),...prefs};resultTarget=null;$('settings-dialog').close();wordTopic=null;activeWord=null;navigate('today');};
 }

@@ -32,7 +32,11 @@ for m in catalog['modules']:
         if q['kind']=='choice':
             assert 0<=q['correct']<len(q['choices'])
             assert len(set(json.dumps(c,sort_keys=True) for c in q['choices']))==len(q['choices']),q['id']
+        if q['kind']=='input':
+            assert isinstance(q['acceptedText'],list) and q['acceptedText'] and all(isinstance(a,str) and a.strip(' .?!,') for a in q['acceptedText']),q['id']
         if q['kind']=='build':
+            assert not any(w.endswith(('.','?','!',',')) for w in q['tokens']),q['id']
+            assert q['ru'] or q['stimulus'],q['id']
             assert sorted(q['tokens'])==sorted(q['answer'])
             for answer in q['acceptedAnswers']:assert sorted(w.lower() for w in answer)==sorted(w.lower() for w in q['tokens'])
         if q['kind']=='matching':

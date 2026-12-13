@@ -1,0 +1,50 @@
+.school-form,.drill-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0}
+.school-form label{display:grid;gap:6px;align-content:start;font-size:15px;font-weight:650;min-width:0}
+.school-form select,.school-form input{font-size:16px;font-weight:500;min-width:0;width:100%;border:1px solid #b7ccec;border-radius:12px;padding:10px;background:white;min-height:48px;color:inherit}
+.school-settings,.week-card{margin:18px 0;padding:20px;border-radius:18px;background:#f3f7ff;border:1px solid #dbe6f7}
+.school-settings{scroll-margin-top:12px}
+@media(max-width:950px){.side-panel:has(#edit-school)>:last-child{grid-column:1/-1}}
+.week-card p,.school-settings p{margin:8px 0 0;color:#526987}
+.week-card .button-row{margin-top:10px}
+.word-tool{display:grid;text-align:left;gap:5px;border:1px solid #d4e2f9;border-radius:15px;background:#f1f6ff;padding:14px;color:#194ba6}
+.word-tool:hover,.relative:is(button):hover{background:#e2eeff}
+.word-tool small,.word-skills{color:#536b8e;font-size:14px}
+.word-skills{display:flex;flex-wrap:wrap;gap:4px 14px;margin-bottom:12px}
+.picture-caption{display:block;font-size:16px;line-height:1.3;overflow-wrap:anywhere}
+.family-panel{margin-bottom:20px}
+.family-intro,.family-line{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.family-line button{display:inline-flex;align-items:center;gap:8px;overflow-wrap:anywhere}
+.tree,.my-tree{margin:16px 0;padding:16px;background:#eff8f4;border-radius:20px}
+.generation{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.grandparents>*:first-child{grid-column:2}
+.children>*:last-child{grid-column:3/5;justify-self:center;width:50%}
+.relative{display:grid;justify-items:center;gap:2px;min-width:0;padding:8px 2px;background:#fff;border:2px solid #cfe7dd;border-radius:14px;line-height:1.2;color:#203554}
+.relative span{font-size:clamp(28px,4vw,40px);line-height:1.2}
+.relative b{font-size:17px;overflow-wrap:anywhere;max-width:100%}
+.relative small{color:#587090;font-size:13px}
+.relative.speaker{border-color:#efa936;background:#fff6d8}
+.relative.correct{border-color:#168350;background:#ddf8e6}
+.relative.incorrect{border-color:#cb5a35;background:#ffede1}
+.relative.selected-answer{border-color:#1653e8;background:#d9ebff}
+.branches{width:100%;display:block;height:26px;stroke:#77ad9d;stroke-width:2.5;stroke-linecap:round;fill:none}
+.kin-speech{font-size:18px;background:#edf4ff;padding:16px;border-radius:15px}
+.my-tree:empty{display:none}
+.my-tree>div{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;position:relative}
+.my-tree .relative{padding:10px 18px;max-width:100%}
+.my-tree>div+div{margin-top:24px}
+.my-tree>div+div:before{content:'';position:absolute;top:-24px;left:50%;height:24px;border-left:3px solid #77ad9d}
+.spelling .token{min-width:42px;padding:8px 10px;font-size:22px}
+.spelling.dropzone{gap:3px;flex-wrap:wrap}
+.spelling.dropzone .token{min-width:30px;padding:6px}
+@media(max-width:560px){
+ .school-form{grid-template-columns:1fr}
+ .word-tool{padding:12px 9px;font-size:15px}
+ .word-tool small{font-size:12px}
+ .tree{padding:10px 4px}
+ .generation{gap:3px}
+ .relative b{font-size:14px}
+ .relative small{font-size:11px}
+ .week-card,.school-settings{padding:14px}
+ .picture-caption{font-size:14px}
+ .skill-results>div{flex-wrap:wrap}
+}

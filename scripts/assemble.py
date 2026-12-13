@@ -1,6 +1,6 @@
 from pathlib import Path
 import json,re
-VERSION=23
+VERSION=24
 base=Path(__file__).resolve().parent.parent/'src'
 root=base.parent/'docs'
 v=json.loads((base/'curriculum-vocab.json').read_text(encoding='utf-8'))
@@ -8,8 +8,9 @@ catalog=json.loads((base/'curriculum.json').read_text(encoding='utf-8'))
 songs=json.loads((base/'songs.json').read_text(encoding='utf-8'))
 prefix="'use strict';\nconst ICONS={bag:'backpack',book:'book-open',pen:'pen',pencil:'pencil'};\n"
 for name,data in [('VOCAB',v['words']),('TOPICS',v['topics']),('CURRICULUM',catalog),('SONGS',songs['songs'])]:prefix+='const '+name+' = '+json.dumps(data,ensure_ascii=False,indent=2)+';\n'
-(root/'app.js').write_text(prefix+(base/'learning-expansion-runtime.js').read_text(encoding='utf-8')+'\n'+(base/'curriculum-runtime.js').read_text(encoding='utf-8'),encoding='utf-8')
-(root/'style.css').write_text((base/'curriculum.css').read_text(encoding='utf-8'),encoding='utf-8')
+scripts=['learning-expansion-runtime.js','school-words.js','school-family.js','school-plan.js','curriculum-runtime.js']
+(root/'app.js').write_text(prefix+'\n'.join((base/name).read_text(encoding='utf-8') for name in scripts),encoding='utf-8')
+(root/'style.css').write_text('\n'.join((base/name).read_text(encoding='utf-8') for name in ['curriculum.css','school.css']),encoding='utf-8')
 (root/'index.html').write_text('''<!doctype html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1653e8"><meta name="description" content="Английский с капибарой: __MODULE_COUNT__ учебных блоков, __WORD_COUNT__ слов, грамматика, чтение, слушание, числа и часы."><title>Английский с капибарой</title><link rel="icon" type="image/svg+xml" href="icon.svg"><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css?v=__VERSION__"><script src="app.js?v=__VERSION__" defer></script></head>
 <body><header class="topbar"><a href="./" class="brand" aria-label="Английский с капибарой — на главную"><span class="brand-mark"><img src="assets/capybara.svg" alt=""></span><span>Капибара<span class="brand-sub">учим английский</span></span></a><div class="header-actions"><span class="saved" id="saved">Сохраняем на устройстве</span><button class="icon-button" id="settings" aria-label="Настройки и результаты для родителя"><img src="assets/settings-2.svg" alt=""></button></div></header>

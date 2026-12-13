@@ -66,7 +66,8 @@ def extend(catalog, vocab, choice, gap, build, number, time_words):
     endings = ['at school','at home','happy','kind','ready','tired']
     bank('be',[gap(f'{s} ___ {endings[(i+2)%6]} today.','Выбери форму по подлежащему.',be,[v for v in ['am','is','are'] if v!=be],
         'I am; he/she/it is; you/we/they are.') for i,(s,be,hv) in enumerate(subjects)])
-    bank('have',[gap(f'{s} ___ {noun_article(nouns[i][0])} {nouns[i][0]}.','Кто-то имеет этот предмет.',hv,
+    objects=['a pencil','a ruler','a rabbit','a bird','a big garden','two cats','long ears','wings','an umbrella','a tent','a red bike','a little sister']
+    bank('have',[gap(f'{s} ___ {objects[i]}.','Выбери форму глагола have.',hv,
         ['has' if hv=='have' else 'have','is'],'I/you/we/they have; he/she/it has.') for i,(s,be,hv) in enumerate(subjects)])
     verbs = [('draw','рисовать'),('sing','петь'),('dance','танцевать'),('read','читать'),('write','писать'),('jump','прыгать')]
     bank('can',[gap(f'{s} can ___ well.','Выбери неизменённый глагол.',verbs[i%6][0],
