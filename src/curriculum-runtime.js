@@ -15,7 +15,7 @@ const icon=name=>`<img src="assets/${name}.svg" alt="" aria-hidden="true">`;
 const MODULES=new Map(CURRICULUM.modules.map(m=>[m.id,m]));
 const TASKS=new Map(CURRICULUM.modules.flatMap(m=>[...m.tasks,...(m.assessmentTasks||[])].map(q=>[q.id,q])));
 const WORDS=new Map(VOCAB.map(w=>[w.en,w]));
-const TOPIC_ICONS={backpack:'🎒',school:'🏫',animals:'🐱',family:'👨‍👩‍👧‍👦',home:'🏠',food:'🍎',body:'✋',nature:'🌳',qualities:'🎨',actions:'🏃',professions:'🧑‍⚕️',sport:'🏅',calendar:'📅'};
+const TOPIC_ICONS={backpack:'🎒',school:'🏫',animals:'🐱',family:'👨‍👩‍👧‍👦',home:'🏠',food:'🍎',body:'✋',nature:'🌳',qualities:'🎨',actions:'🏃',professions:'💼',sport:'🏅',calendar:'📅'};
 const now=()=>Date.now();
 registerWords();registerExtraPractice();
 function freshState(){return {version:1,journey:readJourney(),plan:{...defaultPlan},relatives:[],voice:'',rate:.85,focusModule:null,words:[],training:{},tests:{},review:{},practice:null,daily:null};}
@@ -88,7 +88,7 @@ function latest(id){return state.tests['module:'+id]?.history[0];}
 function percent(id){return Math.round(moduleCount(id)/MODULES.get(id).tasks.length*100);}
 function dueTasks(){return Object.entries(state.review).filter(([id,r])=>r.due<=now()).sort((a,b)=>a[1].due-b[1].due).map(([id])=>TASKS.get(id));}
 function localDate(){const d=new Date();return `${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`;}
-function recommend(){const school=schoolFocus();if(school)return school;const focus=MODULES.get(state.focusModule);return focus&&moduleCount(focus.id)<focus.tasks.length?focus:CURRICULUM.modules.find(m=>moduleCount(m.id)<m.tasks.length&&m.prerequisites.every(id=>moduleCount(id)>0))||CURRICULUM.modules.find(m=>moduleCount(m.id)<m.tasks.length)||CURRICULUM.modules[0];}
+function recommend(){const school=schoolFocus();if(school)return school;const focus=MODULES.get(state.focusModule);return focus&&!focus.practiceOnly&&moduleCount(focus.id)<focus.tasks.length?focus:CURRICULUM.modules.find(m=>!m.practiceOnly&&moduleCount(m.id)<m.tasks.length&&m.prerequisites.every(id=>moduleCount(id)>0))||CURRICULUM.modules.find(m=>!m.practiceOnly&&moduleCount(m.id)<m.tasks.length)||CURRICULUM.modules[0];}
 function navigate(next){stopSpeech();leaveLine();game=null;conversation=null;resultTarget=null;tab=next;view='home';activeModule=null;activeSection=null;solved=false;render();}
 function heading(title,sub='',counter=''){return `<div class="activity-header"><div><h1 id="activity-title">${mixed(title)}</h1><p>${mixed(sub)}</p></div>${counter?`<span class="task-counter">${esc(counter)}</span>`:''}</div>`;}
 function backbar(){return `<div class="breadcrumbs"><button class="text-button" data-home="learn">Все разделы</button>${activeSection?`<button class="text-button" data-section="${activeSection}">${esc(CURRICULUM.sections.find(s=>s.id===activeSection)?.title)}</button>`:''}</div>`;}
@@ -119,13 +119,9 @@ function progressSide(){
 function moduleCard(m){const last=latest(m.id);return `<button class="module-card" data-module="${m.id}"><span class="module-title">${mixed(m.title)}</span><span>${mixed(m.description)}</span><span class="mini-progress"><span style="width:${percent(m.id)}%"></span></span><span class="module-status">Тренировка: ${moduleCount(m.id)}/${m.tasks.length}${last?` · Проверка: ${last.score}/${last.total}`:''}</span></button>`;}
 function renderToday(){
  const m=recommend(),due=dueTasks().length,active=state.practice,dayDone=state.daily?.date===localDate()&&state.daily.complete;
- $('activity').innerHTML=heading('Пора учиться с капибарой','Сегодня тренируем слова и строим фразы.')+`<div class="welcome"><img src="assets/capybara.svg" alt="Капибара"><div><span class="eyebrow">СЕГОДНЯ</span><h2>${dayDone?'Сегодня уже позанимались!':mixed(m.title)}</h2><p>${dayDone?'Можно выбрать ещё один блок или повторить трудное.':mixed(m.description)}</p><p>Словарь · ${esc(TOPICS.find(t=>t.id===state.plan.topic).title)}</p><div class="button-row"><button class="primary" id="daily-start">${active&&active.mode==='daily'?`Продолжить · ${active.answers.length}/${active.items.length}`:'Короткое занятие'}</button><button class="secondary" data-module="${m.id}">Сначала объяснение</button></div></div></div>${active&&active.mode!=='daily'?`<div class="resume-card"><p>Осталась незавершённая тренировка.</p><button class="secondary" id="resume-practice">Продолжить</button></div>`:''}${focusCards(1)}${weekCard()}<div class="summary-grid"><div><strong>${due}</strong><span>заданий пора повторить</span></div><div><strong>${CURRICULUM.modules.length}</strong><span>учебных блоков</span></div><div><strong>${VOCAB.length}</strong><span>слов в словаре</span></div></div><h2 class="subheading">Выбрать направление</h2><div class="section-grid">${CURRICULUM.sections.map(s=>`<button class="section-card" data-section="${s.id}"><span aria-hidden="true">${s.icon}</span><strong>${s.title}</strong></button>`).join('')}</div>`;
+ $('activity').innerHTML=heading('Пора учиться с капибарой')+childPlan()+`<div class="welcome"><img src="assets/capybara.svg" alt="Капибара"><div><span class="eyebrow">СЕГОДНЯ</span><h2>${dayDone?'Сегодня уже позанимались!':mixed(m.title)}</h2><p>${dayDone?'Можно выбрать ещё один блок или повторить трудное.':mixed(m.description)}</p><div class="button-row"><button class="primary" id="daily-start">${active&&active.mode==='daily'?`Продолжить · ${active.answers.length}/${active.items.length}`:'Короткое занятие'}</button><button class="secondary" data-module="${m.id}">Сначала объяснение</button></div></div></div>${active&&active.mode!=='daily'?`<div class="resume-card"><p>Осталась незавершённая тренировка.</p><button class="secondary" id="resume-practice">Продолжить</button></div>`:''}${focusCards(1)}${weekCard()}<div class="summary-grid"><div><strong>${due}</strong><span>заданий пора повторить</span></div><div><strong>${CURRICULUM.modules.length}</strong><span>учебных блоков</span></div><div><strong>${VOCAB.length}</strong><span>слов в словаре</span></div></div><h2 class="subheading">Выбрать направление</h2><div class="section-grid">${CURRICULUM.sections.map(s=>`<button class="section-card" data-section="${s.id}"><span aria-hidden="true">${s.icon}</span><strong>${s.title}</strong></button>`).join('')}</div>`;
  $('week-start').onclick=weeklyStart;$('daily-start').onclick=startDaily;if($('resume-practice'))$('resume-practice').onclick=resumePractice;progressSide();
- $('side-panel').insertAdjacentHTML('afterbegin',schoolSummary());
- $('edit-school').onclick=()=>{
-  $('settings').click();document.querySelector('.parent-details').open=true;
-  document.querySelector('.school-settings').scrollIntoView({block:'start'});
- };
+ bindChildPlan();
 }
 function renderLearn(){
  $('activity').innerHTML=heading('Чему будем учиться?','Словарные темы можно использовать в разных учебных блоках.')+`<div class="section-grid">${CURRICULUM.sections.map(s=>{const mods=CURRICULUM.modules.filter(m=>m.section===s.id);return `<button class="section-card" data-section="${s.id}"><span aria-hidden="true">${s.icon}</span><strong>${s.title}</strong><p>${s.description}</p><small>${mods.length} блоков · ${mods.filter(m=>latest(m.id)).length} проверено</small></button>`;}).join('')}</div>`;progressSide();
@@ -154,14 +150,8 @@ function startPractice(id,again=false){
 function startDaily(){
  if(state.practice?.mode==='daily'){resumePractice();return;}
  const m=recommend();
- if(state.plan.main!=='auto'){
-  if(!replacePractice(makeRun(schoolItems(),'daily',m.id)))return;
-  state.daily={date:localDate(),complete:false};tab='today';view='session';render();return;
- }
- if(m.adventure){startPractice(m.id);return;}const due=dueTasks(),fresh=m.tasks.filter(q=>!training(m.id).done[q.id]);
- const items=[...due.slice(0,4),...fresh].filter((q,i,a)=>a.findIndex(x=>x.id===q.id)===i).slice(0,8);
- for(const q of shuffled([...m.tasks,...m.prerequisites.flatMap(id=>MODULES.get(id).tasks)]))if(items.length<8&&!items.some(x=>x.id===q.id))items.push(q);
- if(!replacePractice(makeRun(items,'daily',m.id)))return;state.daily={date:localDate(),complete:false};tab='today';view='session';render();
+ if(!replacePractice(makeRun(schoolItems(),'daily',m.id)))return;
+ state.daily={date:localDate(),complete:false};tab='today';view='session';render();
 }
 function startReview(all=false){
  if(state.practice?.mode==='review'){resumePractice();return;}
@@ -354,8 +344,8 @@ function renderSongs(){
 function renderParent(){
  const rows=CURRICULUM.modules.map(m=>{const h=state.tests['module:'+m.id]?.history||[],last=h[0],active=state.tests['module:'+m.id]?.active;return `<tr><th scope="row">${mixed(m.title)}</th><td>${moduleCount(m.id)}/${m.tasks.length}</td><td>${last?`<button class="text-button" data-parent-result="module:${m.id}">${last.score}/${last.total}</button>`:active?'В процессе':m.practiceOnly?'Совместная работа':'—'}</td></tr>`;}).join('');
  const sections=CURRICULUM.sections.filter(s=>state.tests['section:'+s.id]?.history.length);
- $('parent-content').innerHTML=dashboard()+schoolSettings()+`<p>Тренировки допускают подсказки и повторные попытки. Проверки учитывают первый ответ и показывают самостоятельный результат. В разделе «Говорим» запись доступна по кнопке. Она удаляется при переходе к другой реплике.</p><div class="table-scroll"><table class="parent-table"><caption>Учебные блоки</caption><thead><tr><th>Блок</th><th>Тренировка</th><th>Проверка</th></tr></thead><tbody>${rows}</tbody></table></div>${sections.length?`<h3>Проверки разделов</h3>${sections.map(s=>{const h=state.tests['section:'+s.id].history[0];return `<button class="parent-result" data-parent-result="section:${s.id}">${s.title}: ${h.score}/${h.total}</button>`;}).join('')}`:''}<p>Хранятся последние 10 проверок каждого блока и раздела. Результаты остаются в этом браузере; очистка его данных удалит прогресс.</p><button class="text-button" id="reset-all">Начать всё заново</button>`;
- bindDashboard();bindPlan();
+ $('parent-content').innerHTML=overallProgress()+dashboard()+weeklyReport()+`<p>Тренировки допускают подсказки и повторные попытки. Проверки учитывают первый ответ и показывают самостоятельный результат. В разделе «Говорим» запись доступна по кнопке. Она удаляется при переходе к другой реплике.</p><div class="table-scroll"><table class="parent-table"><caption>Учебные блоки</caption><thead><tr><th>Блок</th><th>Тренировка</th><th>Проверка</th></tr></thead><tbody>${rows}</tbody></table></div>${sections.length?`<h3>Проверки разделов</h3>${sections.map(s=>{const h=state.tests['section:'+s.id].history[0];return `<button class="parent-result" data-parent-result="section:${s.id}">${s.title}: ${h.score}/${h.total}</button>`;}).join('')}`:''}<p>Хранятся последние 10 проверок каждого блока и раздела. Результаты остаются в этом браузере; очистка его данных удалит прогресс.</p><button class="text-button" id="reset-all">Начать всё заново</button>`;
+ bindDashboard();
  $('parent-content').querySelectorAll('[data-parent-result]').forEach(b=>b.onclick=()=>{$('settings-dialog').close();openResult(b.dataset.parentResult,0);});
  $('reset-all').onclick=()=>{if(!confirm('Удалить прогресс, семейное дерево, статистику, монеты и покупки?'))return;const prefs={voice:state.voice,rate:state.rate};state={...freshState(),...prefs};resultTarget=null;$('settings-dialog').close();wordTopic=null;activeWord=null;navigate('today');};
 }

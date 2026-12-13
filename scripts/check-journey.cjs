@@ -46,7 +46,7 @@ const path=require('node:path');
    const button=(txt)=>[...document.querySelectorAll('.game-options button:not(:disabled)')].find(e=>e.textContent===txt).click();
    let limit=8;
    while(game&&limit-->0){
-    const row=(id==='family'?familyRiddles:PLAY_DATA[id])?.[game.steps[game.n]];
+    const row=game.rows[game.steps[game.n]];
     if(id==='family')document.querySelector('[data-relative="'+row[0]+'"]').click();
     if(id==='fix'){document.querySelector('[data-fix="'+row[2]+'"]').click();button(row[1]);}
     if(id==='snow'){for(const line of row){$('snow-ready').click();line.split(' ').forEach(button);}}
@@ -116,8 +116,8 @@ const path=require('node:path');
     if(prompts.has(q))throw Error('Repeated dialogue prompt: '+q);prompts.add(q);
    }
    for(const t of TOPICS){
-    state.plan.topic=t.id;navigate('games');beginGame('memory');
-    if(game.cards.length!==10||new Set(game.cards.map(c=>c.w.ru)).size!==5)throw Error('Memory '+t.id);
+    state.journey.gameTopic=t.id;navigate('games');beginGame('memory');
+    if(game.cards.length!==10||new Set(game.cards.map(c=>c.w.ru)).size!==5||game.cards.some(c=>c.w.topic!==t.id))throw Error('Memory '+t.id);
    }
    for(const m of CURRICULUM.modules.filter(m=>m.section==='grammar-by-steps')){
     state.plan.main=m.id;state.plan.extra='none';

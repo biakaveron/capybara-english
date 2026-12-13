@@ -2,7 +2,7 @@
 const wordModes={listen:'Найди картинку',read:'Вспомни перевод',letters:'Собери слово',write:'Диктант',pen:'Напиши стилусом'};
 const wordKey=(mode,en)=>'vocab:'+mode+':'+en;
 function registerWords(){
- Object.assign(TOPIC_ICONS,{emotions:'😊',appearance:'🪞',greetings:'👋','question-words':'❓'});
+ Object.assign(TOPIC_ICONS,{emotions:'😊',appearance:'👧',greetings:'👋','question-words':'❓'});
  const near=['mother mum','father dad','grandmother grandma','grandfather grandpa','hello hi','goodbye bye','well fine','bag backpack','sleepy tired','beautiful pretty handsome','scared nervous worried','kind friendly','what which'];
  for(const topic of TOPICS){
   const words=VOCAB.filter(w=>w.topic===topic.id);

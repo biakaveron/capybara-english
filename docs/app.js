@@ -57977,7 +57977,7 @@ function bindPen(q,r,a){
 const wordModes={listen:'Найди картинку',read:'Вспомни перевод',letters:'Собери слово',write:'Диктант',pen:'Напиши стилусом'};
 const wordKey=(mode,en)=>'vocab:'+mode+':'+en;
 function registerWords(){
- Object.assign(TOPIC_ICONS,{emotions:'😊',appearance:'🪞',greetings:'👋','question-words':'❓'});
+ Object.assign(TOPIC_ICONS,{emotions:'😊',appearance:'👧',greetings:'👋','question-words':'❓'});
  const near=['mother mum','father dad','grandmother grandma','grandfather grandpa','hello hi','goodbye bye','well fine','bag backpack','sleepy tired','beautiful pretty handsome','scared nervous worried','kind friendly','what which'];
  for(const topic of TOPICS){
   const words=VOCAB.filter(w=>w.topic===topic.id);
@@ -58097,14 +58097,8 @@ function personalTree(){
 }
 
 const defaultPlan={topic:'family',main:'to-be',extra:'pronouns',level:'basic'};
-function schoolSummary(){
- const p=state.plan;
- const main=p.main==='auto'?'По порядку курса':planOptions().find(m=>m.id===p.main).title;
- const extra=MODULES.get(p.extra)?.title;
- return `<div class="side-card"><h3>Сейчас в школе</h3><p>${mixed(main)}</p>${extra?'<p>'+mixed(extra)+'</p>':''}<p>${esc(TOPICS.find(t=>t.id===p.topic).title)}</p><button class="text-button" id="edit-school">Выбрать темы</button></div>`;
-}
 function planOptions(){
- return [{id:'to-be',title:'Глагол to be'},...CURRICULUM.modules.filter(m=>!m.practiceOnly&&m.section!=='to-be')];
+ return [{id:'to-be',title:'Глагол to be'},...CURRICULUM.modules.filter(m=>!m.practiceOnly)];
 }
 function readPlan(p){
  return {
@@ -58183,7 +58177,7 @@ function weeklyStart(){
 function weekCard(){
  const t=testing('weekly'),last=t.history[0];
  const due=!last||now()-last.finishedAt>=7*86400000;
- const line=t.active?`Сохранено ответов — ${t.active.answers.length} из ${t.active.items.length}.`:last?`Последний результат — ${last.score} из ${last.total}. ${due?'Пора проверить себя снова.':'Следующая проверка с '+new Date(last.finishedAt+7*86400000).toLocaleDateString('ru-RU')+'.'}`:'12 заданий по школьным темам без подсказок. Можно пройти в конце недели.';
+ const line=t.active?`Сохранено ответов — ${t.active.answers.length} из ${t.active.items.length}.`:last?`Последний результат — ${last.score} из ${last.total}. ${due?'Пора проверить себя снова.':'Следующая проверка с '+new Date(last.finishedAt+7*86400000).toLocaleDateString('ru-RU')+'.'}`:'12 заданий по выбранным темам без подсказок. Можно пройти в конце недели.';
  return `<section class="week-card"><h3>Проверка недели</h3><p>${line}</p><div class="button-row"><button id="week-start" class="secondary">${t.active?'Продолжить проверку':due?'Проверить себя':'Пройти ещё раз'}</button>${last?'<button class="text-button" data-result="weekly">Посмотреть разбор</button>':''}</div></section>`;
 }
 function weeklyGroups(r){
@@ -58195,26 +58189,9 @@ function weeklyGroups(r){
  }
  return `<div class="skill-results">${[...groups].map(([name,g])=>`<div><span>${mixed(name)}</span><strong>${g.right} / ${g.n} · ${g.right===g.n?'Верно':'Повторить'}</strong></div>`).join('')}</div>`;
 }
-function schoolSettings(){
- const p=state.plan;
- const select=(key,label,list)=>`<label>${label}<select id="plan-${key}">${list.map(o=>`<option value="${esc(o.id)}" ${p[key]===o.id?'selected':''}>${esc(o.title)}</option>`).join('')}</select></label>`;
+function weeklyReport(){
  const last=state.tests.weekly?.history[0];
- return `<section class="school-settings"><h3>Сейчас в школе</h3><p>Настройки действуют со следующего занятия. Начатые задания сохраняются.</p><div class="school-form">
- ${select('topic','Словарь',TOPICS)}
- ${select('main','Основная тема',[...planOptions(),{id:'auto',title:'По порядку курса'}])}
- ${select('extra','Дополнительно',[{id:'none',title:'Без дополнительной темы'},...CURRICULUM.modules.filter(m=>!m.practiceOnly)])}
- ${select('level','Уровень to be',[{id:'basic',title:'Утверждения и описание'},{id:'questions',title:'До вопросов и ответов'},{id:'all',title:'Все 10 уроков'}])}
- </div><button class="primary" type="button" id="save-plan">Сохранить темы</button><span id="plan-saved" role="status"></span></section>
- <h3>Проверка недели</h3>${last?weeklyGroups(last)+`<button class="parent-result" data-parent-result="weekly">Разбор и история · ${last.score} из ${last.total}</button>`:'<p>Здесь появятся результаты после первой проверки.</p>'}`;
-}
-function bindPlan(){
- const main=$('plan-main');
- main.onchange=()=>{$('plan-level').disabled=main.value!=='to-be';};main.onchange();
- $('save-plan').onclick=()=>{
-  state.plan=readPlan(Object.fromEntries(Object.keys(defaultPlan).map(k=>[k,$('plan-'+k).value])));
-  save();$('plan-saved').textContent=storageAvailable?' Темы сохранены':' Только до закрытия страницы';
-  if(tab==='today'&&view==='home')render();
- };
+ return `<h3>Проверка недели</h3>${last?weeklyGroups(last)+`<button class="parent-result" data-parent-result="weekly">Разбор и история · ${last.score} из ${last.total}</button>`:'<p>Здесь появятся результаты после первой проверки.</p>'}`;
 }
 
 'use strict';
@@ -58481,6 +58458,8 @@ function readJourney(raw={}){
  const integers=o=>Object.fromEntries(Object.entries(o||{}).filter(([,n])=>Number.isSafeInteger(n)&&n>=0));
  const goodMap=o=>o&&typeof o==='object'&&!Array.isArray(o)?o:{};
  return {
+  gameTopic:TOPICS.some(t=>t.id===raw?.gameTopic)?raw.gameTopic:'mix',
+  recentCards:Object.fromEntries(Object.entries(raw?.recentCards||{}).filter(([id,a])=>(id==='mix'||TOPICS.some(t=>t.id===id))&&Array.isArray(a)).map(([id,a])=>[id,a.filter(w=>WORDS.has(w)).slice(-30)])),
   coins:Number.isSafeInteger(raw?.coins)&&raw.coins>=0?raw.coins:0,
   bought:Array.isArray(raw?.bought)?raw.bought.filter(k=>shop.some(s=>s[1]===k)):[],
   worn:goodMap(raw?.worn),place:places.some(p=>p[0]===raw?.place)?raw.place:'home',
@@ -58606,7 +58585,7 @@ function dashboard(){
  <h3>По неделям</h3>${weeks.map(({items,sum})=>`<div class="week-stat"><small>${format(items[0])}–${format(items[6])}</small><span>${duration(sum('ms'))}</span><b>${sum('tries')?sum('right')+' / '+sum('tries')+' · '+Math.round(100*sum('right')/sum('tries'))+'%':'—'}</b></div>`).join('')}
  <p class="muted">Справа — верные первые ответы без подсказок в заданиях и проверках. Время примерное, между действиями с перерывами до 90 секунд. Статистика собирается с обновления.</p>
  <details><summary>Закреплено слов · ${learned.length} из ${VOCAB.length}</summary><p>Слово засчитывается после успешного слушания, перевода и сборки по буквам или диктанта.</p>${TOPICS.map(t=>{const rows=learned.filter(w=>w.topic===t.id);return rows.length?`<p><b>${esc(t.title)}</b> · ${rows.map(w=>esc(w.en)).join(', ')}</p>`:'';}).join('')}</details>
- <h3>Что повторить</h3>${difficult.slice(0,5).map(d=>`<button class="parent-result" data-coach="${esc(d.key)}">${mixed(d.title)} · затруднений — ${d.s.wrong}</button>`).join('')||'<p>Пока нет отмеченных трудностей.</p>'}
+ <h3>Что повторить</h3>${difficult.slice(0,5).map(d=>`<details><summary>${mixed(d.title)} · затруднений — ${d.s.wrong}</summary><p>${mixed(d.rule)}</p></details>`).join('')||'<p>Пока нет отмеченных трудностей.</p>'}
  <h3>На следующую неделю</h3><p>${plan}</p></section>`;
 }
 function bindDashboard(){
@@ -58614,7 +58593,485 @@ function bindDashboard(){
   const d=state.journey.days[b.dataset.day]||{};
   $('day-summary').textContent=b.dataset.day.split('-').reverse().join('.')+' · '+Math.round((d.ms||0)/1000)+' сек. · заданий — '+(d.done||0)+' · игр — '+(d.games||0)+' · реплик — '+(d.talk||0);
  });
- document.querySelectorAll('[data-coach]').forEach(b=>b.onclick=()=>{$('settings-dialog').close();startFocus(b.dataset.coach);});
+}
+
+// В каждой теме есть группа для «Лишнего слова», загадки и растущие фразы.
+const gameTopics={
+ "backpack":{
+  rule:"Это школьные принадлежности.",other:"animals",
+  group:["book","pen","pencil","eraser","sharpener","glue","scissors","marker","crayon","folder"],
+  riddles:[
+   ["book","Open me.","I have pages.","Read a story."],
+   ["pencil","Hold me.","I can draw.","You can sharpen me."],
+   ["eraser","I am small.","You make a mistake.","I rub it out."],
+   ["scissors","I have two handles.","I open and close.","I cut paper."],
+   ["glue","I am sticky.","Put me on paper.","I hold things together."],
+   ["lunchbox","I go to school.","I hold your sandwich.","Open me at lunch."]
+  ],
+  snow:[
+   ["I have","I have a pencil","I have a pencil in my bag"],
+   ["My bag is","My bag is blue","My bag is blue and red"],
+   ["We like","We like our books","We like our books very much"],
+   ["She has","She has a lunchbox","She has a lunchbox and a pen"],
+   ["My scissors are","My scissors are in my bag","My scissors are in my bag today"]
+  ]
+ },
+ "school":{
+  rule:"Это можно увидеть в классе.",other:"animals",
+  group:["desk","chair","ruler","notebook","board","window","door","paper","computer"],
+  riddles:[
+   ["teacher","I work at school.","I help you learn.","I give you homework."],
+   ["desk","I have legs.","I cannot walk.","You sit at me in class."],
+   ["ruler","I am long.","I have numbers.","I help you draw straight lines."],
+   ["window","I am in a wall.","I am made of glass.","Look through me at the sky."],
+   ["notebook","I have pages.","You take me to class.","Write your lessons in me."],
+   ["board","I am big.","I am on the wall.","The teacher writes on me."]
+  ],
+  snow:[
+   ["My teacher is","My teacher is kind","My teacher is kind and funny"],
+   ["The pupils are","The pupils are ready","The pupils are ready for school"],
+   ["I like","I like English","I like English at school"],
+   ["He has","He has a notebook","He has a notebook on his desk"],
+   ["We read","We read a story","We read a story in class"]
+  ]
+ },
+ "animals":{
+  rule:"Это животные.",other:"professions",
+  group:["cat","dog","rabbit","horse","cow","pig","duck","mouse","lion","tiger","bear","elephant","monkey","frog","sheep","goat","snake","bee"],
+  riddles:[
+   ["elephant","I am big.","I have two big ears.","I have a long trunk."],
+   ["bee","I am small.","I fly from flower to flower.","I make honey."],
+   ["snake","I have no legs.","I am long.","I can hiss."],
+   ["frog","I live near water.","I jump.","I say ribbit."],
+   ["cow","I eat grass.","I give milk.","I say moo."],
+   ["tiger","I am a big cat.","I am orange.","I have black stripes."]
+  ],
+  snow:[
+   ["I see","I see a monkey","I see a monkey in a tree"],
+   ["The ducks are","The ducks are swimming","The ducks are swimming in the lake"],
+   ["A rabbit has","A rabbit has long ears","A rabbit has long ears and a tail"],
+   ["My cat likes","My cat likes to sleep","My cat likes to sleep on my bed"],
+   ["The tiger is","The tiger is big","The tiger is big and strong"]
+  ]
+ },
+ "family":{
+  rule:"Это родственники.",other:"food",
+  group:["mother","father","sister","brother","grandmother","grandfather","aunt","uncle","cousin","parents","son","daughter"],
+  riddles:[
+   ["brother","I am a boy.","My mum is your mum.","We are her children."],
+   ["aunt","I am a woman.","I am your dad’s sister.","I am not your mum."],
+   ["uncle","I am a man.","Your mum is my sister.","I am not your dad."],
+   ["grandfather","I am a man.","I am your dad’s dad.","You are my grandchild."],
+   ["grandmother","I am a woman.","I am your mum’s mum.","You are my grandchild."],
+   ["cousin","We are family.","My mum is your aunt.","We have the same grandma."]
+  ],
+  snow:[
+   ["She is","She is my sister","She is my sister and my friend"],
+   ["My cousins are","My cousins are here","My cousins are here with us"],
+   ["I have","I have a brother","I have a brother and a sister"],
+   ["Grandpa likes","Grandpa likes to read","Grandpa likes to read to me"],
+   ["We play","We play a game","We play a game with Dad"]
+  ]
+ },
+ "home":{
+  rule:"Эти вещи можно найти дома.",other:"professions",
+  group:["bed","table","sofa","lamp","cup","plate","clock","mirror","shelf","carpet","blanket"],
+  riddles:[
+   ["clock","I have a face.","I have two hands.","I tell you the time."],
+   ["mirror","Look at me.","I can show your face.","Smile and I smile too."],
+   ["bed","I am in the bedroom.","I have a pillow.","You sleep in me."],
+   ["lamp","It is dark.","Turn me on.","Now you can see."],
+   ["key","I am small.","I fit in your hand.","I open a door."],
+   ["kitchen","I am a room.","You can find a fridge here.","We cook here."]
+  ],
+  snow:[
+   ["The lamp is","The lamp is on my desk","The lamp is on my desk too"],
+   ["We have","We have a sofa","We have a sofa in our room"],
+   ["The cups are","The cups are on the shelf","The cups are on the shelf now"],
+   ["I like","I like my room","I like my room very much"],
+   ["Dad has","Dad has a key","Dad has a key in his hand"]
+  ]
+ },
+ "food":{
+  rule:"Это можно съесть или выпить.",other:"professions",
+  group:["apple","banana","orange","bread","milk","water","egg","cheese","cake","juice","pear","grape","lemon","carrot","potato","tomato","rice","soup","meat","butter"],
+  riddles:[
+   ["carrot","I grow in the ground.","I am orange.","Rabbits like me."],
+   ["milk","I am a drink.","I am white.","I can come from a cow."],
+   ["lemon","I am yellow.","I am a fruit.","I taste sour."],
+   ["egg","I come from a hen.","I have a shell.","I am yellow inside."],
+   ["banana","I am a fruit.","I am long and yellow.","Peel me before you eat me."],
+   ["soup","I am often hot.","I come in a bowl.","Eat me with a spoon."]
+  ],
+  snow:[
+   ["I like","I like apples","I like apples and bananas"],
+   ["The soup is","The soup is hot","The soup is hot and tasty"],
+   ["We have","We have milk","We have milk for breakfast"],
+   ["She likes","She likes bread","She likes bread with butter"],
+   ["My carrots are","My carrots are orange","My carrots are orange and sweet"]
+  ]
+ },
+ "body":{
+  rule:"Это части тела.",other:"food",
+  group:["head","eye","ear","nose","mouth","hand","leg","foot","arm","finger","toe","face","tooth"],
+  riddles:[
+   ["nose","I am on your face.","I am above your mouth.","I help you smell."],
+   ["ear","You have two.","I am on your head.","I help you hear."],
+   ["eye","You have two.","I can blink.","I help you see."],
+   ["hat","I am not a shoe.","You wear me outside.","I go on your head."],
+   ["sock","I am soft.","I go on your foot.","Put me on before your shoe."],
+   ["hand","I can wave.","I can hold a pencil.","I have four fingers and a thumb."]
+  ],
+  snow:[
+   ["My shoes are","My shoes are black","My shoes are black and white"],
+   ["I have","I have two hands","I have two hands and two feet"],
+   ["He has","He has a hat","He has a hat on his head"],
+   ["This coat is","This coat is big","This coat is big for me"],
+   ["We like","We like our socks","We like our socks with stars"]
+  ]
+ },
+ "nature":{
+  rule:"Это можно встретить в природе.",other:"professions",
+  group:["sun","moon","star","sky","tree","flower","grass","rain","snow","lake","river","sea","mountain","rock","sand","cloud","wind","leaf"],
+  riddles:[
+   ["sun","I am hot.","I am in the sky.","You see me in the day."],
+   ["moon","I am in the sky.","You often see me at night.","Sometimes I look like a banana."],
+   ["snow","I fall from the sky.","I am white and cold.","Make a snowman with me."],
+   ["tree","I have a trunk.","Birds sit in me.","I have many leaves."],
+   ["rain","I come from clouds.","I am wet.","Take an umbrella."],
+   ["river","I am water.","I move past trees and towns.","I can flow into the sea."]
+  ],
+  snow:[
+   ["The sun is","The sun is high","The sun is high in the sky"],
+   ["I see","I see a star","I see a star at night"],
+   ["We like","We like to play","We like to play in the snow"],
+   ["The trees are","The trees are green","The trees are green in summer"],
+   ["My garden has","My garden has flowers","My garden has flowers and trees"]
+  ]
+ },
+ "qualities":{
+  rule:"Это названия цветов.",other:"professions",
+  group:["green","yellow","black","white","pink","brown","purple","grey"],
+  riddles:[
+   ["green","Think of a frog.","Look at fresh grass.","Mix blue and yellow."],
+   ["yellow","Think of the sun.","Look at a lemon.","A banana can be this colour."],
+   ["white","Think of milk.","Think of snow.","It is the opposite of black."],
+   ["cold","Think of ice.","Put on a coat.","It is the opposite of hot."],
+   ["fast","Think of a rocket.","It moves very quickly.","It is the opposite of slow."],
+   ["small","Think of a mouse.","It can fit in a cup.","It is the opposite of big."]
+  ],
+  snow:[
+   ["My kite is","My kite is green","My kite is green and yellow"],
+   ["The rabbits are","The rabbits are small","The rabbits are small and white"],
+   ["I have","I have a new bike","I have a new bike at home"],
+   ["He likes","He likes funny stories","He likes funny stories about cats"],
+   ["We see","We see a fast car","We see a fast car on the road"]
+  ]
+ },
+ "actions":{
+  rule:"Это действия.",other:"professions",
+  group:["run","walk","jump","swim","play","read","write","eat","drink","sleep","open","close","sit","stand","listen","speak","sing","dance","draw","watch"],
+  riddles:[
+   ["swim","Go to the pool.","Move your arms and legs.","Move through the water."],
+   ["read","Open a book.","Look at the words.","Find out what happens next."],
+   ["sleep","Go to bed.","Close your eyes.","Have a dream."],
+   ["sing","Choose a song.","Use your voice.","Make music with words."],
+   ["draw","Take a pencil.","Get some paper.","Make a picture."],
+   ["jump","Bend your knees.","Push up with your feet.","Both feet leave the ground."]
+  ],
+  snow:[
+   ["I swim","I swim in the pool","I swim in the pool with my friends"],
+   ["We read","We read a book","We read a book after school"],
+   ["She likes","She likes to dance","She likes to dance with me"],
+   ["My friends are","My friends are ready","My friends are ready to run"],
+   ["He is","He is drawing","He is drawing a lion"]
+  ]
+ },
+ "professions":{
+  rule:"Это профессии.",other:"food",
+  group:["doctor","nurse","cook","farmer","driver","pilot","dentist","vet","firefighter","builder","artist","singer","dancer","actor","writer","painter","scientist","astronaut","mechanic","baker"],
+  riddles:[
+   ["pilot","I travel a lot.","I work in the sky.","I fly a plane."],
+   ["dentist","I help people.","Open your mouth.","I check your teeth."],
+   ["vet","I am a doctor.","I help sick animals.","Bring me your cat."],
+   ["baker","I get up early.","I use flour.","I make bread."],
+   ["astronaut","I wear a special suit.","I fly in a rocket.","I work in space."],
+   ["firefighter","I wear a helmet.","I work with water.","I put out fires."]
+  ],
+  snow:[
+   ["My aunt is","My aunt is a vet","My aunt is a vet at the zoo"],
+   ["The pilots are","The pilots are ready","The pilots are ready to fly"],
+   ["We see","We see a firefighter","We see a firefighter in a helmet"],
+   ["The baker has","The baker has fresh bread","The baker has fresh bread for us"],
+   ["I like","I like stories","I like stories about astronauts"]
+  ]
+ },
+ "sport":{
+  rule:"Это виды спорта.",other:"food",
+  group:["football","basketball","tennis","swimming","running","cycling","skating","skiing","boxing","chess","volleyball","baseball","hockey","badminton","golf","rugby","surfing","gymnastics"],
+  riddles:[
+   ["football","We play in teams.","We kick a ball.","We try to score a goal."],
+   ["basketball","We play in teams.","We bounce a ball.","We throw it into a basket."],
+   ["tennis","You need a racket.","You hit a small ball.","It goes over a net."],
+   ["cycling","You wear a helmet.","You use pedals.","You ride a bike."],
+   ["skiing","It is cold.","You have two long skis.","You go down a snowy hill."],
+   ["chess","Two people play.","The board has black and white squares.","Protect your king."]
+  ],
+  snow:[
+   ["We play","We play football","We play football in the park"],
+   ["She likes","She likes to swim","She likes to swim after school"],
+   ["I have","I have a tennis ball","I have a tennis ball in my bag"],
+   ["My sister is","My sister is ready","My sister is ready to play"],
+   ["My friends are","My friends are good","My friends are good at chess"]
+  ]
+ },
+ "calendar":{
+  rule:"Это месяцы.",other:"animals",
+  group:["January","February","March","April","May","June","July","August","September","October","November","December"],
+  riddles:[
+   ["winter","I am a season.","I come after autumn.","It often snows."],
+   ["summer","I am a season.","I come after spring.","The days are long."],
+   ["Monday","I am a day.","I come after Sunday.","I come before Tuesday."],
+   ["Sunday","I am a day.","I come after Saturday.","Tomorrow is Monday."],
+   ["January","I am a month.","I come after December.","I start the year."],
+   ["December","I am a month.","I come after November.","I end the year."]
+  ],
+  snow:[
+   ["It is","It is cold","It is cold in winter"],
+   ["We play","We play tennis","We play tennis on Monday"],
+   ["I like","I like summer","I like summer very much"],
+   ["My friends are","My friends are here","My friends are here on Sunday"],
+   ["She has","She has a birthday","She has a birthday in May"]
+  ]
+ },
+ "emotions":{
+  rule:"Это чувства и состояния.",other:"animals",
+  group:["hungry","thirsty","angry","tired","scared","excited","worried","surprised","bored","calm","nervous","proud","ill","sleepy"],
+  riddles:[
+   ["hungry","My tummy makes a noise.","I want a sandwich.","I need to eat."],
+   ["thirsty","My mouth is dry.","I want some water.","I need a drink."],
+   ["sleepy","I keep yawning.","My eyes are closing.","I want to go to bed."],
+   ["angry","My face is red.","I want to shout.","I feel mad."],
+   ["surprised","I open a box.","A rabbit jumps out.","I did not expect that!"],
+   ["bored","There is nothing to do.","Time goes very slowly.","I want a new game."]
+  ],
+  snow:[
+   ["I am","I am hungry","I am hungry after school"],
+   ["The baby is","The baby is sleepy","The baby is sleepy now"],
+   ["We are","We are excited","We are excited about the trip"],
+   ["She feels","She feels tired","She feels tired after tennis"],
+   ["My friends look","My friends look surprised","My friends look surprised today"]
+  ]
+ },
+ "appearance":{
+  rule:"Так можно описать человека.",other:"animals",
+  group:["strong","tall","short","young","handsome","pretty","kind","friendly","shy","clever","brave"],
+  riddles:[
+   ["tall","I can reach a high shelf.","I am like a giraffe.","I am not short."],
+   ["strong","I can lift a heavy box.","I have big muscles.","I am not weak."],
+   ["curly hair","Look at my head.","My hair is short.","It makes little circles."],
+   ["long hair","Look at my head.","My hair is straight.","It goes down to my waist."],
+   ["brave","I see a big spider.","I am scared.","I still help my friend."],
+   ["clever","I love puzzles.","I learn fast.","I find the answers."]
+  ],
+  snow:[
+   ["My brother is","My brother is tall","My brother is tall and strong"],
+   ["She has","She has long hair","She has long hair and green eyes"],
+   ["We are","We are kind","We are kind to animals"],
+   ["I have","I have curly hair","I have curly hair like Mum"],
+   ["My friends look","My friends look strong","My friends look strong and brave"]
+  ]
+ },
+ "greetings":{
+  rule:"Это приветствия и вежливые фразы.",other:"animals",
+  group:["hello","hi","goodbye","bye","see you","good morning","good afternoon","good evening","good night","welcome","thank you","please","sorry","nice to meet you"],
+  riddles:[
+   ["good morning","It is eight.","You wake up.","Say hello at breakfast."],
+   ["good night","It is late.","You are going to bed.","Say this before you sleep."],
+   ["thank you","A friend gives you a gift.","You like it.","Tell your friend you are grateful."],
+   ["sorry","You step on my foot.","It was an accident.","What do you say?"],
+   ["please","You want some juice.","Ask nicely.","Add this word to your request."],
+   ["good evening","It is dinner time.","The sun is going down.","Say hello to your guest."]
+  ],
+  snow:[
+   ["We say","We say hello","We say hello to our teacher"],
+   ["She says","She says good morning","She says good morning to Dad"],
+   ["I say","I say thank you","I say thank you for my gift"],
+   ["My friends are","My friends are here","My friends are here to say goodbye"],
+   ["He is","He is happy","He is happy to meet you"]
+  ]
+ },
+ "question-words":{
+  rule:"С этих слов можно начать вопрос.",other:"animals",
+  group:["what","where","when","who","why","how","which","whose","how many","how much","how old","what time","what colour","what day"],
+  riddles:[
+   ["who","Ask about a person.","Think of a name.","The answer is Lily."],
+   ["where","Ask about a place.","Look for your cat.","The answer is under the bed."],
+   ["how old","Ask about age.","Think of a birthday.","The answer is eight years old."],
+   ["what colour","Look at a rainbow.","Ask about the sky.","The answer is blue."],
+   ["how many","Count the apples.","Ask for a number.","The answer is five apples."],
+   ["why","Ask for a reason.","Your friend is smiling.","The answer starts with because."]
+  ],
+  snow:[
+   ["Where is","Where is my book","Where is my book now?"],
+   ["What colour is","What colour is your bag","What colour is your bag today?"],
+   ["How old are","How old are the twins","How old are the twins now?"],
+   ["Who is","Who is that girl","Who is that girl in red?"],
+   ["Where are","Where are my shoes","Where are my shoes and socks?"]
+  ]
+ }
+};
+
+const closeMeanings=[
+ ['mother','mum'],['father','dad'],['grandmother','grandma'],['grandfather','grandpa'],['child','baby'],
+ ['hello','hi'],['bye','goodbye','see you'],['bag','backpack'],['well','fine'],['happy','excited'],
+ ['scared','nervous','worried','excited'],['beautiful','handsome','pretty'],['tired','sleepy'],
+ ['hand','arm'],['foot','leg'],['kind','friendly'],['how much','how many'],['what','which'],['artist','painter']
+];
+function memoryPairs(topic){
+ const mix=topic==='mix',recent=state.journey.recentCards[topic]||[];
+ const order=w=>recent.indexOf(w.en);
+ const pool=shuffled(VOCAB.filter(w=>mix||w.topic===topic)).sort((a,b)=>order(a)-order(b));
+ const picks=[];
+ for(const distinctPictures of [true,false]){
+  for(const w of pool){
+   if(picks.length===5)break;
+   if(picks.some(v=>v.ru===w.ru||(mix&&v.topic===w.topic)||(distinctPictures&&v.emoji===w.emoji)
+     ||closeMeanings.some(group=>group.includes(w.en)&&group.includes(v.en))))continue;
+   picks.push(w);
+  }
+ }
+ const names=picks.map(w=>w.en);
+ state.journey.recentCards[topic]=[...recent.filter(n=>!names.includes(n)),...names].slice(-30);
+ return shuffled(picks.flatMap(w=>[{w,en:true},{w,en:false}]));
+}
+const changes={
+ am:['is','are'],is:['are','am'],are:['is','am'],have:['has','having'],has:['have','having']
+};
+function fixPhrase(chain){
+ const tokens=chain[chain.length-1].split(' ');
+ const pos=tokens.findIndex(w=>changes[w]||/^(like|likes|see|play|read|swim|look|say|says|feels)$/.test(w));
+ const right=tokens[pos],base=right.endsWith('s')?right.slice(0,-1):right;
+ const other=changes[right]||[right===base?base+'s':base,(base==='swim'?'swimm':base==='like'?'lik':base)+'ing'];
+ const be=['am','is','are'].includes(right),have=['has','have'].includes(right);
+ const why=be?'С I говорим am, с he, she, it — is, с you, we, they — are.':have?
+  'У одного героя — has, с I, you, we, they — have.':
+  'В настоящем времени к глаголу с he, she, it добавляем s. С I, you, we, they окончание не нужно.';
+ tokens[pos]=other[0];
+ return [tokens.join(' ')+(tokens.at(-1).endsWith('?')?'':'.'),right,pos,other,why,be?'be':have?'have':'present-simple'];
+}
+function themedRows(id,topic){
+ const bank=gameTopics[topic];
+ if(id==='snow')return bank.snow;
+ if(id==='fix')return bank.snow.map(fixPhrase);
+ if(id==='detective')return bank.riddles.map(([answer,...clues])=>{
+  const others=shuffled(bank.riddles.map(r=>r[0]).filter(w=>w!==answer)).slice(0,2);
+  return [answer,...others,...clues,answer+' — '+WORDS.get(answer).ru+'.'];
+ });
+ const outside=shuffled(gameTopics[bank.other].group);
+ const words=shuffled(bank.group);
+ return outside.slice(0,5).map((out,i)=>{
+  const group=[0,1,2].map(n=>words[(i*3+n)%words.length]);
+  return [...group,out,group.join(', ')+' — '+bank.rule.toLowerCase()];
+ });
+}
+function gameRows(id,topic){
+ if(id==='memory')return [];
+ if(id==='family')return familyRiddles;
+ if(topic!=='mix')return themedRows(id,topic);
+ const topics=shuffled(TOPICS).slice(0,5);
+ const rows=topics.map(t=>shuffled(themedRows(id,t.id))[0]);
+ if(PLAY_DATA[id]?.length)rows[0]=shuffled(PLAY_DATA[id])[0];
+ return rows;
+}
+function gameThemeButton(){
+ const theme=TOPICS.find(t=>t.id===state.journey.gameTopic);
+ const label=theme?TOPIC_ICONS[theme.id]+' '+theme.title:'🎲 Вперемешку';
+ return `<button class="game-theme" id="game-theme"><span><small>Тема игры</small><strong>${esc(label)}</strong></span><b>Сменить тему</b></button>`;
+}
+
+// Окно выбора используется и на главной, и в играх.
+function pickTile(id,label,emoji,current,sub=''){
+ return `<button type="button" class="pick-tile" data-pick="${esc(id)}" aria-pressed="${id===current}">${emoji?`<span aria-hidden="true">${emoji}</span>`:''}<b>${mixed(label)}</b>${sub?`<small>${esc(sub)}</small>`:''}</button>`;
+}
+function showPicker(title,body,choose,note=''){
+ const dlg=$('topic-picker');
+ dlg.innerHTML=`<div class="picker-head"><h2 id="pick-title">${mixed(title)}</h2><button class="icon-button" id="close-picker" aria-label="Закрыть">${icon('x')}</button></div>${note?`<p class="muted">${esc(note)}</p>`:''}<div class="picker-grid">${body}</div>`;
+ $('close-picker').onclick=()=>dlg.close();
+ dlg.querySelectorAll('[data-pick]').forEach(b=>b.onclick=()=>choose(b.dataset.pick,dlg));
+ if(!dlg.open)dlg.showModal();
+ dlg.scrollTop=0;
+}
+function pickWords(forGame,replay=''){
+ const current=forGame?state.journey.gameTopic:state.plan.topic;
+ const tiles=TOPICS.map(t=>pickTile(t.id,t.title,TOPIC_ICONS[t.id],current)).join('');
+ showPicker(forGame?'Выбери тему игры':'Какие слова повторим?',
+  (forGame?pickTile('mix','Вперемешку','🎲',current):'')+tiles,
+  (id,dlg)=>{
+   dlg.close();
+   if(forGame){
+    if(game&&id===current)return;
+    state.journey.gameTopic=id;
+    stopSpeech();
+    if(game||replay){beginGame(replay||game.id);return;}
+   }else state.plan.topic=id;
+   render();
+  },forGame?(game?'Если сменить тему, игра начнётся заново.':'Эта тема будет во всех пяти играх со словами.'):'Тема для короткого занятия и проверки недели. Начатые задания сохранятся.');
+}
+const levelNames={basic:'Первые 5 уроков',questions:'До вопросов и ответов',all:'Все 10 уроков'};
+function pickLesson(key){
+ const main=key==='main',current=state.plan[key];
+ const first=main?pickTile('auto','Выбери за меня','✨',current):pickTile('none','Без второго урока','➖',current);
+ const sections=CURRICULUM.sections.map(s=>{
+  const lessons=CURRICULUM.modules.filter(m=>m.section===s.id&&!m.practiceOnly);
+  if(!lessons.length)return '';
+  return pickTile('section:'+s.id,s.title,s.icon,'',lessons.some(m=>m.id===current)||current===s.id?'Сейчас выбрано':'');
+ }).join('');
+ const title=main?'Выбери урок':'Что ещё повторим?';
+ showPicker(title,first+sections,(id,dlg)=>{
+  if(id.startsWith('section:')){
+   const section=CURRICULUM.sections.find(s=>s.id===id.slice(8));
+   const lessons=CURRICULUM.modules.filter(m=>m.section===section.id&&!m.practiceOnly);
+   const levels=main&&section.id==='to-be'?Object.entries(levelNames).map(([v,label])=>pickTile('level:'+v,label,'📚',current==='to-be'?'level:'+state.plan.level:'')).join(''):'';
+   const cards=lessons.map(m=>pickTile(m.id,m.title,'',current,moduleCount(m.id)+' / '+m.tasks.length)).join('');
+   showPicker(section.title,pickTile('back','Все разделы','←','')+levels+cards,(choice,d)=>{
+    if(choice==='back'){pickLesson(key);return;}
+    if(choice.startsWith('level:')){state.plan.main='to-be';state.plan.level=choice.slice(6);}
+    else state.plan[key]=choice;
+    if(state.plan.extra===state.plan.main)state.plan.extra='none';
+    d.close();render();
+   },levels?'Выбери несколько уроков по порядку или один урок.':'');
+   return;
+  }
+  state.plan[key]=id;dlg.close();render();
+ });
+}
+function childPlan(){
+ const p=state.plan,t=TOPICS.find(t=>t.id===p.topic);
+ const lesson=p.main==='auto'?'Выбери за меня':p.main==='to-be'?'Глагол to be · '+levelNames[p.level]:MODULES.get(p.main).title;
+ const choice=(key,label,value)=>`<button class="plan-choice" data-plan="${key}"><small>${label} <span aria-hidden="true">⌄</span></small><b>${mixed(value)}</b></button>`;
+ return `<section class="child-plan"><h2>Мои темы</h2><div class="plan-row">${choice('topic','Слова',TOPIC_ICONS[p.topic]+' '+t.title)}${choice('main','Урок',lesson)}${choice('extra','Ещё один урок',MODULES.get(p.extra)?.title||'Добавить по желанию')}</div>
+ <p class="muted">${state.practice?.mode==='daily'||state.tests.weekly?.active?'Начатые задания сохранятся. Выбранные темы попадут в следующее занятие и новую проверку.':'Выбери темы для короткого занятия и проверки недели.'}</p></section>`;
+}
+function bindChildPlan(){
+ document.querySelectorAll('[data-plan]').forEach(b=>b.onclick=()=>b.dataset.plan==='topic'?pickWords(false):pickLesson(b.dataset.plan));
+}
+function overallProgress(){
+ const all=CURRICULUM.modules;
+ const finished=all.filter(m=>moduleCount(m.id)>=m.tasks.length).length;
+ const practiced=all.reduce((total,m)=>total+moduleCount(m.id),0);
+ const total=all.reduce((n,m)=>n+m.tasks.length,0);
+ const wins=Object.values(state.journey.wins).reduce((a,b)=>a+b,0);
+ const learned=learnedWords();
+ const lines=TOPICS.map(t=>{
+  const words=VOCAB.filter(w=>w.topic===t.id);
+  const known=learned.filter(w=>w.topic===t.id).length;
+  return `<div class="week-stat"><span>${esc(t.title)}</span><b>${known} / ${words.length}</b></div>`;
+ }).join('');
+ return `<section class="overall"><h3>Общий прогресс</h3><div class="overview-grid">
+  <div>Завершено блоков<b>${finished} / ${all.length}</b></div><div>Заданий в блоках<b>${practiced} / ${total}</b></div>
+  <div>Закреплено слов<b>${learned.length} / ${VOCAB.length}</b></div><div>Сыграно игр<b>${wins}</b></div></div>
+  <details><summary>Слова по темам</summary>${lines}</details></section>`;
 }
 
 const games={
@@ -58635,27 +59092,29 @@ const familyRiddles=[
 ];
 let game=null;
 function beginGame(id){
- const list=id==='family'?familyRiddles:PLAY_DATA[id];
- game={id,n:0,correct:0,steps:id==='memory'?[0]:shuffled(list.map((_,i)=>i)).slice(0,id==='snow'?3:5)};
+ const rows=gameRows(id,state.journey.gameTopic);
+ game={id,n:0,correct:0,rows,steps:id==='memory'?[0]:shuffled(rows.map((_,i)=>i)).slice(0,id==='snow'?3:5)};
  if(id==='memory'){
-  const pool=shuffled(VOCAB.filter(w=>w.topic===state.plan.topic));
-  const picks=[];
-  for(const w of pool)if(!picks.some(v=>v.ru===w.ru||v.emoji===w.emoji))picks.push(w);
-  for(const w of pool)if(picks.length<5&&!picks.some(v=>v.ru===w.ru))picks.push(w);
-  game.cards=shuffled(picks.slice(0,5).flatMap(w=>[{w,en:true},{w,en:false}]));
+  game.cards=memoryPairs(state.journey.gameTopic);
   game.shown=[];game.found=new Set();game.turns=0;
  }
  render();
 }
 function renderGames(){
  const g=game;
- $('side-panel').innerHTML=`<div class="side-card blue-card"><h3>Играем вместе</h3><p>За каждую законченную игру ты получишь 3 монетки. Ошибаться можно!</p></div><div class="side-card"><h3>Мемори</h3><p>Сегодня играем со словами темы «${esc(TOPICS.find(t=>t.id===state.plan.topic).title)}». Её можно сменить в настройках для родителя.</p></div>`;
+ $('side-panel').innerHTML=`<div class="side-card blue-card"><h3>Играем вместе</h3><p>За каждую законченную игру ты получишь 3 монетки. Ошибаться можно!</p></div><div class="side-card"><h3>Выбирай сама</h3><p>В играх можно выбрать любую тему. Темы занятия на сегодня останутся прежними.</p></div>`;
  if(!g){
-  $('activity').innerHTML=heading('Играем','Выбери игру с капибарой.')+`<div class="play-grid">${Object.entries(games).map(([id,[icon,title,line]])=>`<button class="play-card" data-play="${id}"><span>${icon}</span><strong>${title}</strong><p>${line}</p>${state.journey.wins[id]?`<small>✓ Сыграно · ${state.journey.wins[id]}</small>`:''}</button>`).join('')}</div>`;
+  const card=id=>{
+   const [emoji,title,line]=games[id];
+   return `<button class="play-card" data-play="${id}"><span>${emoji}</span><strong>${title}</strong><p>${line}</p>${state.journey.wins[id]?`<small>✓ Сыграно · ${state.journey.wins[id]}</small>`:''}</button>`;
+  };
+  $('activity').innerHTML=heading('Играем')+gameThemeButton()+`<div class="play-grid">${['memory','detective','odd','snow','fix'].map(card).join('')}</div><h2 class="subheading">Семья Лили</h2><div class="play-grid">${card('family')}</div>`;
+  $('game-theme').onclick=()=>pickWords(true);
   document.querySelectorAll('[data-play]').forEach(b=>b.onclick=()=>beginGame(b.dataset.play));return;
  }
  const [symbol,title,tip]=games[g.id];
- $('activity').innerHTML=`<div class="session-top"><button class="text-button" data-home="games">Все игры</button><h1 class="session-title" id="activity-title">${title}</h1><span class="task-counter">${g.id==='memory'?g.found.size+' / 5':(g.n+1)+' / '+g.steps.length}</span></div><p class="session-prompt">${tip}</p><div id="game-stage"></div><p aria-live="polite" id="game-note" class="feedback"></p><div class="button-row"><button class="primary" id="game-next" hidden>${g.n+1===g.steps.length?'Завершить':'Дальше'}</button></div>`;
+ $('activity').innerHTML=`<div class="session-top"><button class="text-button" data-home="games">Все игры</button><h1 class="session-title" id="activity-title">${title}</h1><span class="task-counter">${g.id==='memory'?g.found.size+' / 5':(g.n+1)+' / '+g.steps.length}</span></div>${g.id==='family'?'':gameThemeButton()}<p class="session-prompt">${tip}</p><div id="game-stage"></div><p aria-live="polite" id="game-note" class="feedback"></p><div class="button-row"><button class="primary" id="game-next" hidden>${g.n+1===g.steps.length?'Завершить':'Дальше'}</button></div>`;
+ if($('game-theme'))$('game-theme').onclick=()=>pickWords(true);
  const stage=$('game-stage'),note=$('game-note'),next=$('game-next');
  function miss(text){
   g.missed=true;note.className='feedback try';note.textContent=text;
@@ -58673,10 +59132,11 @@ function renderGames(){
   if(g.n+1<g.steps.length){g.n++;g.missed=g.won=false;render();return;}
   const j=state.journey;j.wins[g.id]=(j.wins[g.id]||0)+1;
   earn('game',3);game=null;
-  $('activity').innerHTML=heading('Игра пройдена!',(g.id==='memory'?'Найдено пять пар. Ходов — '+g.turns:'С первой попытки — '+g.correct+' из '+g.steps.length)+'. Ты получила 3 монетки!')+`<div class="finish-illustration"><img src="assets/capybara.svg" alt=""></div><div class="button-row"><button class="primary" id="again">Сыграть ещё</button><button class="secondary" data-home="games">Все игры</button><button class="secondary" data-home="pet">К капибаре</button></div>`;
+  $('activity').innerHTML=heading('Игра пройдена!',(g.id==='memory'?'Найдено пять пар. Ходов — '+g.turns:'С первой попытки — '+g.correct+' из '+g.steps.length)+'. Ты получила 3 монетки!')+`${g.id==='family'?'':gameThemeButton()}<div class="finish-illustration"><img src="assets/capybara.svg" alt=""></div><div class="button-row"><button class="primary" id="again">Сыграть ещё</button><button class="secondary" data-home="games">Все игры</button><button class="secondary" data-home="pet">К капибаре</button></div>`;
+  if($('game-theme'))$('game-theme').onclick=()=>pickWords(true,g.id);
   $('again').onclick=()=>beginGame(g.id);bindNavigation();save();
  };
- const row=(g.id==='family'?familyRiddles:PLAY_DATA[g.id])?.[g.steps[g.n]];
+ const row=g.rows[g.steps[g.n]];
  const read=text=>`<button class="text-button clue" data-speech="${esc(text)}">${icon('volume-2')}<span lang="en">${esc(text)}</span></button>`;
  function choose(options,answer,onCorrect){
   const grid=document.createElement('div');grid.className='game-options';stage.append(grid);
@@ -59039,7 +59499,7 @@ const icon=name=>`<img src="assets/${name}.svg" alt="" aria-hidden="true">`;
 const MODULES=new Map(CURRICULUM.modules.map(m=>[m.id,m]));
 const TASKS=new Map(CURRICULUM.modules.flatMap(m=>[...m.tasks,...(m.assessmentTasks||[])].map(q=>[q.id,q])));
 const WORDS=new Map(VOCAB.map(w=>[w.en,w]));
-const TOPIC_ICONS={backpack:'🎒',school:'🏫',animals:'🐱',family:'👨‍👩‍👧‍👦',home:'🏠',food:'🍎',body:'✋',nature:'🌳',qualities:'🎨',actions:'🏃',professions:'🧑‍⚕️',sport:'🏅',calendar:'📅'};
+const TOPIC_ICONS={backpack:'🎒',school:'🏫',animals:'🐱',family:'👨‍👩‍👧‍👦',home:'🏠',food:'🍎',body:'✋',nature:'🌳',qualities:'🎨',actions:'🏃',professions:'💼',sport:'🏅',calendar:'📅'};
 const now=()=>Date.now();
 registerWords();registerExtraPractice();
 function freshState(){return {version:1,journey:readJourney(),plan:{...defaultPlan},relatives:[],voice:'',rate:.85,focusModule:null,words:[],training:{},tests:{},review:{},practice:null,daily:null};}
@@ -59112,7 +59572,7 @@ function latest(id){return state.tests['module:'+id]?.history[0];}
 function percent(id){return Math.round(moduleCount(id)/MODULES.get(id).tasks.length*100);}
 function dueTasks(){return Object.entries(state.review).filter(([id,r])=>r.due<=now()).sort((a,b)=>a[1].due-b[1].due).map(([id])=>TASKS.get(id));}
 function localDate(){const d=new Date();return `${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`;}
-function recommend(){const school=schoolFocus();if(school)return school;const focus=MODULES.get(state.focusModule);return focus&&moduleCount(focus.id)<focus.tasks.length?focus:CURRICULUM.modules.find(m=>moduleCount(m.id)<m.tasks.length&&m.prerequisites.every(id=>moduleCount(id)>0))||CURRICULUM.modules.find(m=>moduleCount(m.id)<m.tasks.length)||CURRICULUM.modules[0];}
+function recommend(){const school=schoolFocus();if(school)return school;const focus=MODULES.get(state.focusModule);return focus&&!focus.practiceOnly&&moduleCount(focus.id)<focus.tasks.length?focus:CURRICULUM.modules.find(m=>!m.practiceOnly&&moduleCount(m.id)<m.tasks.length&&m.prerequisites.every(id=>moduleCount(id)>0))||CURRICULUM.modules.find(m=>!m.practiceOnly&&moduleCount(m.id)<m.tasks.length)||CURRICULUM.modules[0];}
 function navigate(next){stopSpeech();leaveLine();game=null;conversation=null;resultTarget=null;tab=next;view='home';activeModule=null;activeSection=null;solved=false;render();}
 function heading(title,sub='',counter=''){return `<div class="activity-header"><div><h1 id="activity-title">${mixed(title)}</h1><p>${mixed(sub)}</p></div>${counter?`<span class="task-counter">${esc(counter)}</span>`:''}</div>`;}
 function backbar(){return `<div class="breadcrumbs"><button class="text-button" data-home="learn">Все разделы</button>${activeSection?`<button class="text-button" data-section="${activeSection}">${esc(CURRICULUM.sections.find(s=>s.id===activeSection)?.title)}</button>`:''}</div>`;}
@@ -59143,13 +59603,9 @@ function progressSide(){
 function moduleCard(m){const last=latest(m.id);return `<button class="module-card" data-module="${m.id}"><span class="module-title">${mixed(m.title)}</span><span>${mixed(m.description)}</span><span class="mini-progress"><span style="width:${percent(m.id)}%"></span></span><span class="module-status">Тренировка: ${moduleCount(m.id)}/${m.tasks.length}${last?` · Проверка: ${last.score}/${last.total}`:''}</span></button>`;}
 function renderToday(){
  const m=recommend(),due=dueTasks().length,active=state.practice,dayDone=state.daily?.date===localDate()&&state.daily.complete;
- $('activity').innerHTML=heading('Пора учиться с капибарой','Сегодня тренируем слова и строим фразы.')+`<div class="welcome"><img src="assets/capybara.svg" alt="Капибара"><div><span class="eyebrow">СЕГОДНЯ</span><h2>${dayDone?'Сегодня уже позанимались!':mixed(m.title)}</h2><p>${dayDone?'Можно выбрать ещё один блок или повторить трудное.':mixed(m.description)}</p><p>Словарь · ${esc(TOPICS.find(t=>t.id===state.plan.topic).title)}</p><div class="button-row"><button class="primary" id="daily-start">${active&&active.mode==='daily'?`Продолжить · ${active.answers.length}/${active.items.length}`:'Короткое занятие'}</button><button class="secondary" data-module="${m.id}">Сначала объяснение</button></div></div></div>${active&&active.mode!=='daily'?`<div class="resume-card"><p>Осталась незавершённая тренировка.</p><button class="secondary" id="resume-practice">Продолжить</button></div>`:''}${focusCards(1)}${weekCard()}<div class="summary-grid"><div><strong>${due}</strong><span>заданий пора повторить</span></div><div><strong>${CURRICULUM.modules.length}</strong><span>учебных блоков</span></div><div><strong>${VOCAB.length}</strong><span>слов в словаре</span></div></div><h2 class="subheading">Выбрать направление</h2><div class="section-grid">${CURRICULUM.sections.map(s=>`<button class="section-card" data-section="${s.id}"><span aria-hidden="true">${s.icon}</span><strong>${s.title}</strong></button>`).join('')}</div>`;
+ $('activity').innerHTML=heading('Пора учиться с капибарой')+childPlan()+`<div class="welcome"><img src="assets/capybara.svg" alt="Капибара"><div><span class="eyebrow">СЕГОДНЯ</span><h2>${dayDone?'Сегодня уже позанимались!':mixed(m.title)}</h2><p>${dayDone?'Можно выбрать ещё один блок или повторить трудное.':mixed(m.description)}</p><div class="button-row"><button class="primary" id="daily-start">${active&&active.mode==='daily'?`Продолжить · ${active.answers.length}/${active.items.length}`:'Короткое занятие'}</button><button class="secondary" data-module="${m.id}">Сначала объяснение</button></div></div></div>${active&&active.mode!=='daily'?`<div class="resume-card"><p>Осталась незавершённая тренировка.</p><button class="secondary" id="resume-practice">Продолжить</button></div>`:''}${focusCards(1)}${weekCard()}<div class="summary-grid"><div><strong>${due}</strong><span>заданий пора повторить</span></div><div><strong>${CURRICULUM.modules.length}</strong><span>учебных блоков</span></div><div><strong>${VOCAB.length}</strong><span>слов в словаре</span></div></div><h2 class="subheading">Выбрать направление</h2><div class="section-grid">${CURRICULUM.sections.map(s=>`<button class="section-card" data-section="${s.id}"><span aria-hidden="true">${s.icon}</span><strong>${s.title}</strong></button>`).join('')}</div>`;
  $('week-start').onclick=weeklyStart;$('daily-start').onclick=startDaily;if($('resume-practice'))$('resume-practice').onclick=resumePractice;progressSide();
- $('side-panel').insertAdjacentHTML('afterbegin',schoolSummary());
- $('edit-school').onclick=()=>{
-  $('settings').click();document.querySelector('.parent-details').open=true;
-  document.querySelector('.school-settings').scrollIntoView({block:'start'});
- };
+ bindChildPlan();
 }
 function renderLearn(){
  $('activity').innerHTML=heading('Чему будем учиться?','Словарные темы можно использовать в разных учебных блоках.')+`<div class="section-grid">${CURRICULUM.sections.map(s=>{const mods=CURRICULUM.modules.filter(m=>m.section===s.id);return `<button class="section-card" data-section="${s.id}"><span aria-hidden="true">${s.icon}</span><strong>${s.title}</strong><p>${s.description}</p><small>${mods.length} блоков · ${mods.filter(m=>latest(m.id)).length} проверено</small></button>`;}).join('')}</div>`;progressSide();
@@ -59178,14 +59634,8 @@ function startPractice(id,again=false){
 function startDaily(){
  if(state.practice?.mode==='daily'){resumePractice();return;}
  const m=recommend();
- if(state.plan.main!=='auto'){
-  if(!replacePractice(makeRun(schoolItems(),'daily',m.id)))return;
-  state.daily={date:localDate(),complete:false};tab='today';view='session';render();return;
- }
- if(m.adventure){startPractice(m.id);return;}const due=dueTasks(),fresh=m.tasks.filter(q=>!training(m.id).done[q.id]);
- const items=[...due.slice(0,4),...fresh].filter((q,i,a)=>a.findIndex(x=>x.id===q.id)===i).slice(0,8);
- for(const q of shuffled([...m.tasks,...m.prerequisites.flatMap(id=>MODULES.get(id).tasks)]))if(items.length<8&&!items.some(x=>x.id===q.id))items.push(q);
- if(!replacePractice(makeRun(items,'daily',m.id)))return;state.daily={date:localDate(),complete:false};tab='today';view='session';render();
+ if(!replacePractice(makeRun(schoolItems(),'daily',m.id)))return;
+ state.daily={date:localDate(),complete:false};tab='today';view='session';render();
 }
 function startReview(all=false){
  if(state.practice?.mode==='review'){resumePractice();return;}
@@ -59378,8 +59828,8 @@ function renderSongs(){
 function renderParent(){
  const rows=CURRICULUM.modules.map(m=>{const h=state.tests['module:'+m.id]?.history||[],last=h[0],active=state.tests['module:'+m.id]?.active;return `<tr><th scope="row">${mixed(m.title)}</th><td>${moduleCount(m.id)}/${m.tasks.length}</td><td>${last?`<button class="text-button" data-parent-result="module:${m.id}">${last.score}/${last.total}</button>`:active?'В процессе':m.practiceOnly?'Совместная работа':'—'}</td></tr>`;}).join('');
  const sections=CURRICULUM.sections.filter(s=>state.tests['section:'+s.id]?.history.length);
- $('parent-content').innerHTML=dashboard()+schoolSettings()+`<p>Тренировки допускают подсказки и повторные попытки. Проверки учитывают первый ответ и показывают самостоятельный результат. В разделе «Говорим» запись доступна по кнопке. Она удаляется при переходе к другой реплике.</p><div class="table-scroll"><table class="parent-table"><caption>Учебные блоки</caption><thead><tr><th>Блок</th><th>Тренировка</th><th>Проверка</th></tr></thead><tbody>${rows}</tbody></table></div>${sections.length?`<h3>Проверки разделов</h3>${sections.map(s=>{const h=state.tests['section:'+s.id].history[0];return `<button class="parent-result" data-parent-result="section:${s.id}">${s.title}: ${h.score}/${h.total}</button>`;}).join('')}`:''}<p>Хранятся последние 10 проверок каждого блока и раздела. Результаты остаются в этом браузере; очистка его данных удалит прогресс.</p><button class="text-button" id="reset-all">Начать всё заново</button>`;
- bindDashboard();bindPlan();
+ $('parent-content').innerHTML=overallProgress()+dashboard()+weeklyReport()+`<p>Тренировки допускают подсказки и повторные попытки. Проверки учитывают первый ответ и показывают самостоятельный результат. В разделе «Говорим» запись доступна по кнопке. Она удаляется при переходе к другой реплике.</p><div class="table-scroll"><table class="parent-table"><caption>Учебные блоки</caption><thead><tr><th>Блок</th><th>Тренировка</th><th>Проверка</th></tr></thead><tbody>${rows}</tbody></table></div>${sections.length?`<h3>Проверки разделов</h3>${sections.map(s=>{const h=state.tests['section:'+s.id].history[0];return `<button class="parent-result" data-parent-result="section:${s.id}">${s.title}: ${h.score}/${h.total}</button>`;}).join('')}`:''}<p>Хранятся последние 10 проверок каждого блока и раздела. Результаты остаются в этом браузере; очистка его данных удалит прогресс.</p><button class="text-button" id="reset-all">Начать всё заново</button>`;
+ bindDashboard();
  $('parent-content').querySelectorAll('[data-parent-result]').forEach(b=>b.onclick=()=>{$('settings-dialog').close();openResult(b.dataset.parentResult,0);});
  $('reset-all').onclick=()=>{if(!confirm('Удалить прогресс, семейное дерево, статистику, монеты и покупки?'))return;const prefs={voice:state.voice,rate:state.rate};state={...freshState(),...prefs};resultTarget=null;$('settings-dialog').close();wordTopic=null;activeWord=null;navigate('today');};
 }

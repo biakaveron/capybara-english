@@ -16,27 +16,29 @@ const familyRiddles=[
 ];
 let game=null;
 function beginGame(id){
- const list=id==='family'?familyRiddles:PLAY_DATA[id];
- game={id,n:0,correct:0,steps:id==='memory'?[0]:shuffled(list.map((_,i)=>i)).slice(0,id==='snow'?3:5)};
+ const rows=gameRows(id,state.journey.gameTopic);
+ game={id,n:0,correct:0,rows,steps:id==='memory'?[0]:shuffled(rows.map((_,i)=>i)).slice(0,id==='snow'?3:5)};
  if(id==='memory'){
-  const pool=shuffled(VOCAB.filter(w=>w.topic===state.plan.topic));
-  const picks=[];
-  for(const w of pool)if(!picks.some(v=>v.ru===w.ru||v.emoji===w.emoji))picks.push(w);
-  for(const w of pool)if(picks.length<5&&!picks.some(v=>v.ru===w.ru))picks.push(w);
-  game.cards=shuffled(picks.slice(0,5).flatMap(w=>[{w,en:true},{w,en:false}]));
+  game.cards=memoryPairs(state.journey.gameTopic);
   game.shown=[];game.found=new Set();game.turns=0;
  }
  render();
 }
 function renderGames(){
  const g=game;
- $('side-panel').innerHTML=`<div class="side-card blue-card"><h3>Играем вместе</h3><p>За каждую законченную игру ты получишь 3 монетки. Ошибаться можно!</p></div><div class="side-card"><h3>Мемори</h3><p>Сегодня играем со словами темы «${esc(TOPICS.find(t=>t.id===state.plan.topic).title)}». Её можно сменить в настройках для родителя.</p></div>`;
+ $('side-panel').innerHTML=`<div class="side-card blue-card"><h3>Играем вместе</h3><p>За каждую законченную игру ты получишь 3 монетки. Ошибаться можно!</p></div><div class="side-card"><h3>Выбирай сама</h3><p>В играх можно выбрать любую тему. Темы занятия на сегодня останутся прежними.</p></div>`;
  if(!g){
-  $('activity').innerHTML=heading('Играем','Выбери игру с капибарой.')+`<div class="play-grid">${Object.entries(games).map(([id,[icon,title,line]])=>`<button class="play-card" data-play="${id}"><span>${icon}</span><strong>${title}</strong><p>${line}</p>${state.journey.wins[id]?`<small>✓ Сыграно · ${state.journey.wins[id]}</small>`:''}</button>`).join('')}</div>`;
+  const card=id=>{
+   const [emoji,title,line]=games[id];
+   return `<button class="play-card" data-play="${id}"><span>${emoji}</span><strong>${title}</strong><p>${line}</p>${state.journey.wins[id]?`<small>✓ Сыграно · ${state.journey.wins[id]}</small>`:''}</button>`;
+  };
+  $('activity').innerHTML=heading('Играем')+gameThemeButton()+`<div class="play-grid">${['memory','detective','odd','snow','fix'].map(card).join('')}</div><h2 class="subheading">Семья Лили</h2><div class="play-grid">${card('family')}</div>`;
+  $('game-theme').onclick=()=>pickWords(true);
   document.querySelectorAll('[data-play]').forEach(b=>b.onclick=()=>beginGame(b.dataset.play));return;
  }
  const [symbol,title,tip]=games[g.id];
- $('activity').innerHTML=`<div class="session-top"><button class="text-button" data-home="games">Все игры</button><h1 class="session-title" id="activity-title">${title}</h1><span class="task-counter">${g.id==='memory'?g.found.size+' / 5':(g.n+1)+' / '+g.steps.length}</span></div><p class="session-prompt">${tip}</p><div id="game-stage"></div><p aria-live="polite" id="game-note" class="feedback"></p><div class="button-row"><button class="primary" id="game-next" hidden>${g.n+1===g.steps.length?'Завершить':'Дальше'}</button></div>`;
+ $('activity').innerHTML=`<div class="session-top"><button class="text-button" data-home="games">Все игры</button><h1 class="session-title" id="activity-title">${title}</h1><span class="task-counter">${g.id==='memory'?g.found.size+' / 5':(g.n+1)+' / '+g.steps.length}</span></div>${g.id==='family'?'':gameThemeButton()}<p class="session-prompt">${tip}</p><div id="game-stage"></div><p aria-live="polite" id="game-note" class="feedback"></p><div class="button-row"><button class="primary" id="game-next" hidden>${g.n+1===g.steps.length?'Завершить':'Дальше'}</button></div>`;
+ if($('game-theme'))$('game-theme').onclick=()=>pickWords(true);
  const stage=$('game-stage'),note=$('game-note'),next=$('game-next');
  function miss(text){
   g.missed=true;note.className='feedback try';note.textContent=text;
@@ -54,10 +56,11 @@ function renderGames(){
   if(g.n+1<g.steps.length){g.n++;g.missed=g.won=false;render();return;}
   const j=state.journey;j.wins[g.id]=(j.wins[g.id]||0)+1;
   earn('game',3);game=null;
-  $('activity').innerHTML=heading('Игра пройдена!',(g.id==='memory'?'Найдено пять пар. Ходов — '+g.turns:'С первой попытки — '+g.correct+' из '+g.steps.length)+'. Ты получила 3 монетки!')+`<div class="finish-illustration"><img src="assets/capybara.svg" alt=""></div><div class="button-row"><button class="primary" id="again">Сыграть ещё</button><button class="secondary" data-home="games">Все игры</button><button class="secondary" data-home="pet">К капибаре</button></div>`;
+  $('activity').innerHTML=heading('Игра пройдена!',(g.id==='memory'?'Найдено пять пар. Ходов — '+g.turns:'С первой попытки — '+g.correct+' из '+g.steps.length)+'. Ты получила 3 монетки!')+`${g.id==='family'?'':gameThemeButton()}<div class="finish-illustration"><img src="assets/capybara.svg" alt=""></div><div class="button-row"><button class="primary" id="again">Сыграть ещё</button><button class="secondary" data-home="games">Все игры</button><button class="secondary" data-home="pet">К капибаре</button></div>`;
+  if($('game-theme'))$('game-theme').onclick=()=>pickWords(true,g.id);
   $('again').onclick=()=>beginGame(g.id);bindNavigation();save();
  };
- const row=(g.id==='family'?familyRiddles:PLAY_DATA[g.id])?.[g.steps[g.n]];
+ const row=g.rows[g.steps[g.n]];
  const read=text=>`<button class="text-button clue" data-speech="${esc(text)}">${icon('volume-2')}<span lang="en">${esc(text)}</span></button>`;
  function choose(options,answer,onCorrect){
   const grid=document.createElement('div');grid.className='game-options';stage.append(grid);

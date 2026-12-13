@@ -3,6 +3,8 @@ function readJourney(raw={}){
  const integers=o=>Object.fromEntries(Object.entries(o||{}).filter(([,n])=>Number.isSafeInteger(n)&&n>=0));
  const goodMap=o=>o&&typeof o==='object'&&!Array.isArray(o)?o:{};
  return {
+  gameTopic:TOPICS.some(t=>t.id===raw?.gameTopic)?raw.gameTopic:'mix',
+  recentCards:Object.fromEntries(Object.entries(raw?.recentCards||{}).filter(([id,a])=>(id==='mix'||TOPICS.some(t=>t.id===id))&&Array.isArray(a)).map(([id,a])=>[id,a.filter(w=>WORDS.has(w)).slice(-30)])),
   coins:Number.isSafeInteger(raw?.coins)&&raw.coins>=0?raw.coins:0,
   bought:Array.isArray(raw?.bought)?raw.bought.filter(k=>shop.some(s=>s[1]===k)):[],
   worn:goodMap(raw?.worn),place:places.some(p=>p[0]===raw?.place)?raw.place:'home',
@@ -128,7 +130,7 @@ function dashboard(){
  <h3>По неделям</h3>${weeks.map(({items,sum})=>`<div class="week-stat"><small>${format(items[0])}–${format(items[6])}</small><span>${duration(sum('ms'))}</span><b>${sum('tries')?sum('right')+' / '+sum('tries')+' · '+Math.round(100*sum('right')/sum('tries'))+'%':'—'}</b></div>`).join('')}
  <p class="muted">Справа — верные первые ответы без подсказок в заданиях и проверках. Время примерное, между действиями с перерывами до 90 секунд. Статистика собирается с обновления.</p>
  <details><summary>Закреплено слов · ${learned.length} из ${VOCAB.length}</summary><p>Слово засчитывается после успешного слушания, перевода и сборки по буквам или диктанта.</p>${TOPICS.map(t=>{const rows=learned.filter(w=>w.topic===t.id);return rows.length?`<p><b>${esc(t.title)}</b> · ${rows.map(w=>esc(w.en)).join(', ')}</p>`:'';}).join('')}</details>
- <h3>Что повторить</h3>${difficult.slice(0,5).map(d=>`<button class="parent-result" data-coach="${esc(d.key)}">${mixed(d.title)} · затруднений — ${d.s.wrong}</button>`).join('')||'<p>Пока нет отмеченных трудностей.</p>'}
+ <h3>Что повторить</h3>${difficult.slice(0,5).map(d=>`<details><summary>${mixed(d.title)} · затруднений — ${d.s.wrong}</summary><p>${mixed(d.rule)}</p></details>`).join('')||'<p>Пока нет отмеченных трудностей.</p>'}
  <h3>На следующую неделю</h3><p>${plan}</p></section>`;
 }
 function bindDashboard(){
@@ -136,5 +138,4 @@ function bindDashboard(){
   const d=state.journey.days[b.dataset.day]||{};
   $('day-summary').textContent=b.dataset.day.split('-').reverse().join('.')+' · '+Math.round((d.ms||0)/1000)+' сек. · заданий — '+(d.done||0)+' · игр — '+(d.games||0)+' · реплик — '+(d.talk||0);
  });
- document.querySelectorAll('[data-coach]').forEach(b=>b.onclick=()=>{$('settings-dialog').close();startFocus(b.dataset.coach);});
 }

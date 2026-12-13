@@ -1,10 +1,8 @@
 .school-form,.drill-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0}
 .school-form label{display:grid;gap:6px;align-content:start;font-size:15px;font-weight:650;min-width:0}
 .school-form select,.school-form input{font-size:16px;font-weight:500;min-width:0;width:100%;border:1px solid #b7ccec;border-radius:12px;padding:10px;background:white;min-height:48px;color:inherit}
-.school-settings,.week-card{margin:18px 0;padding:20px;border-radius:18px;background:#f3f7ff;border:1px solid #dbe6f7}
-.school-settings{scroll-margin-top:12px}
-@media(max-width:950px){.side-panel:has(#edit-school)>:last-child{grid-column:1/-1}}
-.week-card p,.school-settings p{margin:8px 0 0;color:#526987}
+.week-card{margin:18px 0;padding:20px;border-radius:18px;background:#f3f7ff;border:1px solid #dbe6f7}
+.week-card p{margin:8px 0 0;color:#526987}
 .week-card .button-row{margin-top:10px}
 .word-tool{display:grid;text-align:left;gap:5px;border:1px solid #d4e2f9;border-radius:15px;background:#f1f6ff;padding:14px;color:#194ba6}
 .word-tool:hover,.relative:is(button):hover{background:#e2eeff}
@@ -44,7 +42,7 @@
  .generation{gap:3px}
  .relative b{font-size:14px}
  .relative small{font-size:11px}
- .week-card,.school-settings{padding:14px}
+ .week-card{padding:14px}
  .picture-caption{font-size:14px}
  .skill-results>div{flex-wrap:wrap}
 }
