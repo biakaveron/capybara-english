@@ -1,0 +1,72 @@
+[hidden]{display:none!important}
+.main-nav{grid-template-columns:repeat(7,minmax(0,1fr))}
+.nav-button{font-size:15px;gap:6px;padding:4px}
+#pet-go{display:flex;align-items:center;gap:6px;background:#fff3ce;border:1px solid #f5d378;border-radius:18px;padding:5px 12px 5px 7px;font-size:16px;font-weight:800;min-height:48px;white-space:nowrap}
+#pet-go img{width:34px;height:34px}
+.pet-scene{display:block;width:100%;height:auto;border-radius:22px}
+.pet-window{max-width:640px;margin:auto}
+.place-row,.game-options,.fix-words{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:18px 0}
+.place-row button[aria-pressed=true],.shop-item[aria-pressed=true]{background:#e2f5ef;border-color:#228971;color:#12654f}
+.pet-category{margin:18px 0 8px;font-size:17px}
+.pet-shop,.badges{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.shop-item,.badges>div,.memory-card,.fix-words button,.play-card{border:2px solid #dfe9f8;background:#fff;border-radius:16px;padding:14px 8px;overflow-wrap:anywhere}
+.shop-item span,.badges span{display:block;margin-top:8px;font-size:14px}
+.badges>div{text-align:center;background:#f6f8fc;font-size:14px}
+.badges .won{background:#fff5d8;border-color:#f8da88}
+.badges span{font-size:30px;margin:0 0 6px}
+.play-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.play-card{text-align:left;padding:19px;display:grid;align-content:start;gap:7px;background:#eff5ff}
+.play-card:nth-child(3n+2){background:#fff6e2;border-color:#f9e9c2}
+.play-card:nth-child(3n){background:#e7f8f2;border-color:#d6eee7}
+.play-card>span{font-size:34px}
+.play-card strong{font-size:21px}
+.play-card p,.play-card small{color:#495f7e}
+.memory-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.memory-card{min-height:124px;background:#3563df;border-color:#2656d3;font-size:18px;font-weight:700;color:white}
+.memory-card>span{font-size:32px;display:block}
+.memory-card.flipped,.memory-card.matched{color:#203554;opacity:1;background:#fff}
+.memory-card.matched{background:#e0f6ee;border-color:#98d9bb}
+.clue,.fix-words button,.snow-line{font-size:clamp(19px,3vw,26px);font-weight:700}
+.clue{display:flex;align-items:center;gap:12px;text-align:left;text-decoration:none}
+.fix-words button{padding:15px 18px}
+.game-options .choice{flex:1 1 95px;max-width:270px;overflow-wrap:anywhere}
+.game-options .correct{opacity:1}
+.snow-line,.talk-question,.focus-box,.clue-list{background:#eef5ff;padding:22px;border-radius:20px;margin:18px 0}
+.talk-question{display:flex;gap:20px;align-items:center}
+.talk-question>img{width:86px}
+.talk-question .button-row,.talk-response>button,.talk-sample h2,.focus-box article,.focus-box button{margin:14px 0}
+.talk-question .text-button{display:inline-flex;align-items:center;gap:8px}
+.talk-response,.talk-sample{padding:16px 0;border-bottom:1px solid #dfe8f5}
+#my-voice{width:100%;max-width:380px;display:block}
+#record-line.recording{background:#ffedef;border-color:#b82b43;color:#ab253c}
+.talk-question summary,.dashboard summary{cursor:pointer;font-weight:650;color:#2654b8;padding:10px 0}
+.dashboard{margin:18px 0;padding-bottom:20px;border-bottom:1px solid #dce5f5}
+.dashboard h3{margin:16px 0 9px}
+.calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center;margin:15px 0;font-size:14px}
+.calendar button{border:0;background:#eff4fb;border-radius:8px;padding:9px 0}
+.calendar button.active-day{background:#19659c;color:white;font-weight:700}
+.week-stat{display:flex;justify-content:space-between;align-items:center;gap:6px;padding:10px 0;border-bottom:1px solid #dfe8f5;flex-wrap:wrap}
+.focus-box article{padding-top:12px;border-top:1px solid #d3e2f8}
+.focus-box article:last-child,.focus-box article:last-child button{margin-bottom:0}
+@media(max-width:980px){
+ .nav-button{flex-direction:column;min-height:68px;font-size:14px}
+ .main-nav{gap:6px}
+}
+@media(max-width:710px){
+ .main-nav{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .nav-button{font-size:12px;gap:3px}
+ .nav-button:last-child{grid-column:span 2;flex-direction:row;gap:8px}
+ .header-actions{gap:7px}.header-actions .saved{display:none}
+ .pet-shop,.badges{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .memory-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+ .memory-card{font-size:16px;min-height:90px;padding:6px}
+ .talk-question{flex-direction:column;align-items:start;gap:8px}.talk-question>img{width:52px}
+ .talk-question,.focus-box,.clue-list{padding:15px}
+ .play-card{padding:12px}.play-grid{gap:8px}.play-card strong{font-size:17px}.play-card p{font-size:14px}
+}
+@media(max-width:420px){
+ .brand-sub,#pet-go img{display:none}
+ .topbar{gap:6px}.brand{gap:6px;font-size:19px}.brand-mark{width:40px;height:40px}
+ #pet-go{padding:6px 9px}
+ .activity-header:has(+.pet-window){flex-wrap:wrap}
+}

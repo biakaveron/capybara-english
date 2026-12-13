@@ -17,8 +17,8 @@ const TASKS=new Map(CURRICULUM.modules.flatMap(m=>[...m.tasks,...(m.assessmentTa
 const WORDS=new Map(VOCAB.map(w=>[w.en,w]));
 const TOPIC_ICONS={backpack:'🎒',school:'🏫',animals:'🐱',family:'👨‍👩‍👧‍👦',home:'🏠',food:'🍎',body:'✋',nature:'🌳',qualities:'🎨',actions:'🏃',professions:'🧑‍⚕️',sport:'🏅',calendar:'📅'};
 const now=()=>Date.now();
-registerWords();
-function freshState(){return {version:1,plan:{...defaultPlan},relatives:[],voice:'',rate:.85,focusModule:null,words:[],training:{},tests:{},review:{},practice:null,daily:null};}
+registerWords();registerExtraPractice();
+function freshState(){return {version:1,journey:readJourney(),plan:{...defaultPlan},relatives:[],voice:'',rate:.85,focusModule:null,words:[],training:{},tests:{},review:{},practice:null,daily:null};}
 let state=freshState(),storageAvailable=true,tab='today',view='home',activeModule=null,activeSection=null,wordTopic=null,activeWord=null,resultTarget=null,resultIndex=0;
 let activeSongId=SONGS[0]?.id||null,selectedSongWord=null;
 let solved=false,selected=[],clockHour=12,clockMinute=0,voices=[],toastTimer=null,speechTimer=null,speechGeneration=0;
@@ -50,6 +50,7 @@ function cleanRun(raw){
 try{
  const raw=JSON.parse(localStorage.getItem(STORE));
  if(raw?.version===1){
+  state.journey=readJourney(raw.journey);
   state.plan=readPlan(raw.plan);
   state.relatives=Array.isArray(raw.relatives)?raw.relatives.filter(p=>personalRoles.includes(p?.role)&&typeof p.name==='string'&&p.name.length<=24).slice(0,20):[];
   state.voice=typeof raw.voice==='string'?raw.voice:'';state.rate=Number.isFinite(raw.rate)?Math.max(.65,Math.min(1,raw.rate)):.85;
@@ -88,17 +89,21 @@ function percent(id){return Math.round(moduleCount(id)/MODULES.get(id).tasks.len
 function dueTasks(){return Object.entries(state.review).filter(([id,r])=>r.due<=now()).sort((a,b)=>a[1].due-b[1].due).map(([id])=>TASKS.get(id));}
 function localDate(){const d=new Date();return `${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`;}
 function recommend(){const school=schoolFocus();if(school)return school;const focus=MODULES.get(state.focusModule);return focus&&moduleCount(focus.id)<focus.tasks.length?focus:CURRICULUM.modules.find(m=>moduleCount(m.id)<m.tasks.length&&m.prerequisites.every(id=>moduleCount(id)>0))||CURRICULUM.modules.find(m=>moduleCount(m.id)<m.tasks.length)||CURRICULUM.modules[0];}
-function navigate(next){stopSpeech();resultTarget=null;tab=next;view='home';activeModule=null;activeSection=null;solved=false;render();}
+function navigate(next){stopSpeech();leaveLine();game=null;conversation=null;resultTarget=null;tab=next;view='home';activeModule=null;activeSection=null;solved=false;render();}
 function heading(title,sub='',counter=''){return `<div class="activity-header"><div><h1 id="activity-title">${mixed(title)}</h1><p>${mixed(sub)}</p></div>${counter?`<span class="task-counter">${esc(counter)}</span>`:''}</div>`;}
 function backbar(){return `<div class="breadcrumbs"><button class="text-button" data-home="learn">Все разделы</button>${activeSection?`<button class="text-button" data-section="${activeSection}">${esc(CURRICULUM.sections.find(s=>s.id===activeSection)?.title)}</button>`:''}</div>`;}
 function render(){
- $('main-nav').innerHTML=[['today','☀️','Сегодня'],['learn','📚','Учимся'],['dictionary','🎒','Словарь'],['songs','🎵','Песни'],['review','🔁','Повторяем']].map(([id,e,t])=>`<button data-nav="${id}" class="nav-button ${tab===id?'active':''}" ${tab===id?'aria-current="page"':''}><span aria-hidden="true">${e}</span>${t}</button>`).join('');
+ if(tab!=='speak'&&conversation){leaveLine();conversation=null;}
+ if(tab!=='games')game=null;
+ petButton();
+ $('main-nav').innerHTML=[['today','☀️','Сегодня'],['learn','📚','Учимся'],['dictionary','🎒','Словарь'],['games','🎲','Играем'],['speak','💬','Говорим'],['songs','🎵','Песни'],['review','🔁','Повторяем']].map(([id,e,t])=>`<button data-nav="${id}" class="nav-button ${tab===id?'active':''}" ${tab===id?'aria-current="page"':''}><span aria-hidden="true">${e}</span>${t}</button>`).join('');
  $('main-nav').querySelectorAll('button').forEach(b=>b.onclick=()=>navigate(b.dataset.nav));
  $('side-panel').hidden=false;
- if(view==='own-family')personalTree();else if(view==='session')renderSession();else if(view==='result')renderResult();else if(view==='practice-finish')renderPracticeFinish();else if(view==='module')renderModule();else if(view==='section')renderSection();else if(tab==='today')renderToday();else if(tab==='learn')renderLearn();else if(tab==='dictionary')renderDictionary();else if(tab==='songs')renderSongs();else renderReview();
- bindNavigation();save();
+ if(view==='own-family')personalTree();else if(view==='session')renderSession();else if(view==='result')renderResult();else if(view==='practice-finish')renderPracticeFinish();else if(view==='module')renderModule();else if(view==='section')renderSection();else if(tab==='games')renderGames();else if(tab==='speak')renderSpeak();else if(tab==='pet')renderPet();else if(tab==='today')renderToday();else if(tab==='learn')renderLearn();else if(tab==='dictionary')renderDictionary();else if(tab==='songs')renderSongs();else renderReview();
+ bindNavigation();trackTime();save();
 }
 function bindNavigation(){
+ $('activity').querySelectorAll('[data-focus]').forEach(b=>b.onclick=()=>startFocus(b.dataset.focus));
  if($('own-family'))bindFamily();
  $('activity').querySelectorAll('[data-module]').forEach(b=>b.onclick=()=>openModule(b.dataset.module));
  $('activity').querySelectorAll('[data-section]').forEach(b=>b.onclick=()=>openSection(b.dataset.section));
@@ -114,7 +119,7 @@ function progressSide(){
 function moduleCard(m){const last=latest(m.id);return `<button class="module-card" data-module="${m.id}"><span class="module-title">${mixed(m.title)}</span><span>${mixed(m.description)}</span><span class="mini-progress"><span style="width:${percent(m.id)}%"></span></span><span class="module-status">Тренировка: ${moduleCount(m.id)}/${m.tasks.length}${last?` · Проверка: ${last.score}/${last.total}`:''}</span></button>`;}
 function renderToday(){
  const m=recommend(),due=dueTasks().length,active=state.practice,dayDone=state.daily?.date===localDate()&&state.daily.complete;
- $('activity').innerHTML=heading('Пора учиться с капибарой','Сегодня тренируем слова и строим фразы.')+`<div class="welcome"><img src="assets/capybara.svg" alt="Капибара"><div><span class="eyebrow">СЕГОДНЯ</span><h2>${dayDone?'Сегодня уже позанимались!':mixed(m.title)}</h2><p>${dayDone?'Можно выбрать ещё один блок или повторить трудное.':mixed(m.description)}</p><p>Словарь · ${esc(TOPICS.find(t=>t.id===state.plan.topic).title)}</p><div class="button-row"><button class="primary" id="daily-start">${active&&active.mode==='daily'?`Продолжить · ${active.answers.length}/${active.items.length}`:'Короткое занятие'}</button><button class="secondary" data-module="${m.id}">Сначала объяснение</button></div></div></div>${active&&active.mode!=='daily'?`<div class="resume-card"><p>Осталась незавершённая тренировка.</p><button class="secondary" id="resume-practice">Продолжить</button></div>`:''}${weekCard()}<div class="summary-grid"><div><strong>${due}</strong><span>заданий пора повторить</span></div><div><strong>${CURRICULUM.modules.length}</strong><span>учебных блоков</span></div><div><strong>${VOCAB.length}</strong><span>слов в словаре</span></div></div><h2 class="subheading">Выбрать направление</h2><div class="section-grid">${CURRICULUM.sections.map(s=>`<button class="section-card" data-section="${s.id}"><span aria-hidden="true">${s.icon}</span><strong>${s.title}</strong></button>`).join('')}</div>`;
+ $('activity').innerHTML=heading('Пора учиться с капибарой','Сегодня тренируем слова и строим фразы.')+`<div class="welcome"><img src="assets/capybara.svg" alt="Капибара"><div><span class="eyebrow">СЕГОДНЯ</span><h2>${dayDone?'Сегодня уже позанимались!':mixed(m.title)}</h2><p>${dayDone?'Можно выбрать ещё один блок или повторить трудное.':mixed(m.description)}</p><p>Словарь · ${esc(TOPICS.find(t=>t.id===state.plan.topic).title)}</p><div class="button-row"><button class="primary" id="daily-start">${active&&active.mode==='daily'?`Продолжить · ${active.answers.length}/${active.items.length}`:'Короткое занятие'}</button><button class="secondary" data-module="${m.id}">Сначала объяснение</button></div></div></div>${active&&active.mode!=='daily'?`<div class="resume-card"><p>Осталась незавершённая тренировка.</p><button class="secondary" id="resume-practice">Продолжить</button></div>`:''}${focusCards(1)}${weekCard()}<div class="summary-grid"><div><strong>${due}</strong><span>заданий пора повторить</span></div><div><strong>${CURRICULUM.modules.length}</strong><span>учебных блоков</span></div><div><strong>${VOCAB.length}</strong><span>слов в словаре</span></div></div><h2 class="subheading">Выбрать направление</h2><div class="section-grid">${CURRICULUM.sections.map(s=>`<button class="section-card" data-section="${s.id}"><span aria-hidden="true">${s.icon}</span><strong>${s.title}</strong></button>`).join('')}</div>`;
  $('week-start').onclick=weeklyStart;$('daily-start').onclick=startDaily;if($('resume-practice'))$('resume-practice').onclick=resumePractice;progressSide();
  $('side-panel').insertAdjacentHTML('afterbegin',schoolSummary());
  $('edit-school').onclick=()=>{
@@ -231,8 +236,9 @@ function feedback(message,kind='neutral'){$('feedback').className='feedback '+ki
 function scheduleReview(id,correct){const old=state.review[id]||{streak:0},streak=correct?old.streak+1:0;state.review[id]={streak,due:now()+(correct?[1,3,7,14][Math.min(streak-1,3)]*86400000:0),lastCorrect:correct};}
 function submitAnswer(correct,response,extra={}){
  const r=currentRun();if(!r||r.answers[r.position]||solved)return;const q=currentTask(),test=r.mode==='test';r.attempts=(r.attempts||0)+1;
+ if(r.attempts===1&&!q.manual&&!test){rememberSkill(q,correct&&!r.hinted);logActivity('tries');if(correct&&!r.hinted)logActivity('right');}
  if(!correct&&!test){scheduleReview(q.id,false);feedback('Попробуй ещё раз. '+q.explanation,'try');if(Number.isInteger(extra.chosen))$('activity').querySelector(`[data-choice="${extra.chosen}"]`)?.classList.add('incorrect');save();return;}
- const a={taskId:q.id,moduleId:q.moduleId,correct:!!correct,firstTry:r.attempts===1&&!r.hinted&&!q.manual,response:String(response),expected:expected(q),at:now(),...extra};r.answers.push(a);solved=true;
+ const a={taskId:q.id,moduleId:q.moduleId,correct:!!correct,firstTry:r.attempts===1&&!r.hinted&&!q.manual,response:String(response),expected:expected(q),at:now(),...extra};r.answers.push(a);solved=true;if(!test)logActivity('done');
  if(!test)scheduleReview(q.id,q.manual?correct:a.firstTry);
  if(!test&&!q.checkOnly){const p=training(q.moduleId);p.done[q.id]={at:now(),firstTry:a.firstTry};p.cursor=q.id;}
  save();restoreAnswer(a,test,q);renderSessionSide(r,test);
@@ -246,7 +252,8 @@ function renderSessionSide(r,test){const manual=r.items.every(q=>q.manual);$('si
 function nextQuestion(){
  const r=currentRun();if(!r||!r.answers[r.position])return;stopSpeech();solved=false;selected=[];
  if(r.position<r.items.length-1){r.position++;r.attempts=0;r.hinted=false;r.draft=null;save();render();return;}
- if(r.mode==='test'){const t=testing(r.owner),result={id:r.id,finishedAt:now(),total:r.items.length,score:r.answers.filter(a=>a.correct).length,answers:r.answers,items:r.items};if(!t.history.some(h=>h.id===r.id)){t.history.unshift(result);r.answers.forEach(a=>scheduleReview(a.taskId,a.correct));}t.history=t.history.slice(0,10);t.active=null;save();openResult(r.owner,0);}
+ earn('lesson',5);
+ if(r.mode==='test'){const t=testing(r.owner),result={id:r.id,finishedAt:now(),total:r.items.length,score:r.answers.filter(a=>a.correct).length,answers:r.answers,items:r.items};if(!t.history.some(h=>h.id===r.id)){t.history.unshift(result);r.answers.forEach((a,i)=>{scheduleReview(a.taskId,a.correct);rememberSkill(r.items[i],a.correct);logActivity('done');logActivity('tries');if(a.correct)logActivity('right');});milestones();}t.history=t.history.slice(0,10);t.active=null;save();openResult(r.owner,0);}
  else{state.lastPractice={mode:r.mode,owner:r.owner,total:r.items.length,firstTry:r.answers.filter(a=>a.firstTry).length,manualCount:r.answers.filter(a=>a.manual).length};if(r.mode==='daily')state.daily={date:localDate(),complete:true};state.practice=null;resultTarget=null;view='practice-finish';save();render();}
 }
 function renderPracticeFinish(){
@@ -267,7 +274,7 @@ function renderResult(){
 }
 function renderReview(){
  const due=dueTasks(),later=Object.keys(state.review).length-due.length,active=state.practice?.mode==='review';
- $('activity').innerHTML=heading('Повторяем','Трудные задания возвращаются сразу; успешные — через 1, 3, 7 и 14 дней.')+`<div class="training-card"><h2>${due.length?'Есть что повторить':'На сейчас всё повторено'}</h2><p>${due.length} заданий сейчас · ${later} назначено на следующие дни.</p><div class="button-row">${due.length||active?`<button class="primary" id="review-start">${active?'Продолжить повторение':'Повторить сейчас'}</button>`:''}${Object.keys(state.review).length?'<button class="secondary" id="review-all">Повторить заранее</button>':''}<button class="text-button" data-home="learn">Выбрать новый блок</button></div></div><div class="review-list">${due.slice(0,12).map(q=>`<div><strong>${mixed(MODULES.get(q.moduleId).title)}</strong><span>${mixed(q.audioOnly?'Задание на слух':q.stimulus||q.ru||q.prompt)}</span></div>`).join('')}</div>`;
+ $('activity').innerHTML=heading('Повторяем','Трудные задания возвращаются сразу; успешные — через 1, 3, 7 и 14 дней.')+focusCards(4)+`<div class="training-card"><h2>${due.length?'Есть что повторить':'На сейчас всё повторено'}</h2><p>${due.length} заданий сейчас · ${later} назначено на следующие дни.</p><div class="button-row">${due.length||active?`<button class="primary" id="review-start">${active?'Продолжить повторение':'Повторить сейчас'}</button>`:''}${Object.keys(state.review).length?'<button class="secondary" id="review-all">Повторить заранее</button>':''}<button class="text-button" data-home="learn">Выбрать новый блок</button></div></div><div class="review-list">${due.slice(0,12).map(q=>`<div><strong>${mixed(MODULES.get(q.moduleId).title)}</strong><span>${mixed(q.audioOnly?'Задание на слух':q.stimulus||q.ru||q.prompt)}</span></div>`).join('')}</div>`;
  if($('review-start'))$('review-start').onclick=()=>startReview();if($('review-all'))$('review-all').onclick=()=>startReview(true);progressSide();
 }
 function dictionaryWordList(words,topic){
@@ -347,15 +354,15 @@ function renderSongs(){
 function renderParent(){
  const rows=CURRICULUM.modules.map(m=>{const h=state.tests['module:'+m.id]?.history||[],last=h[0],active=state.tests['module:'+m.id]?.active;return `<tr><th scope="row">${mixed(m.title)}</th><td>${moduleCount(m.id)}/${m.tasks.length}</td><td>${last?`<button class="text-button" data-parent-result="module:${m.id}">${last.score}/${last.total}</button>`:active?'В процессе':m.practiceOnly?'Совместная работа':'—'}</td></tr>`;}).join('');
  const sections=CURRICULUM.sections.filter(s=>state.tests['section:'+s.id]?.history.length);
- $('parent-content').innerHTML=schoolSettings()+`<p>Тренировки допускают подсказки и повторные попытки. Проверки учитывают первый ответ и показывают самостоятельный результат. Произношение ребёнка оценивайте вместе: голос не записывается.</p><div class="table-scroll"><table class="parent-table"><caption>Учебные блоки</caption><thead><tr><th>Блок</th><th>Тренировка</th><th>Проверка</th></tr></thead><tbody>${rows}</tbody></table></div>${sections.length?`<h3>Проверки разделов</h3>${sections.map(s=>{const h=state.tests['section:'+s.id].history[0];return `<button class="parent-result" data-parent-result="section:${s.id}">${s.title}: ${h.score}/${h.total}</button>`;}).join('')}`:''}<p>Хранятся последние 10 проверок каждого блока и раздела. Результаты остаются в этом браузере; очистка его данных удалит прогресс.</p><button class="text-button" id="reset-all">Начать всё заново</button>`;
- bindPlan();
+ $('parent-content').innerHTML=dashboard()+schoolSettings()+`<p>Тренировки допускают подсказки и повторные попытки. Проверки учитывают первый ответ и показывают самостоятельный результат. В разделе «Говорим» запись доступна по кнопке. Она удаляется при переходе к другой реплике.</p><div class="table-scroll"><table class="parent-table"><caption>Учебные блоки</caption><thead><tr><th>Блок</th><th>Тренировка</th><th>Проверка</th></tr></thead><tbody>${rows}</tbody></table></div>${sections.length?`<h3>Проверки разделов</h3>${sections.map(s=>{const h=state.tests['section:'+s.id].history[0];return `<button class="parent-result" data-parent-result="section:${s.id}">${s.title}: ${h.score}/${h.total}</button>`;}).join('')}`:''}<p>Хранятся последние 10 проверок каждого блока и раздела. Результаты остаются в этом браузере; очистка его данных удалит прогресс.</p><button class="text-button" id="reset-all">Начать всё заново</button>`;
+ bindDashboard();bindPlan();
  $('parent-content').querySelectorAll('[data-parent-result]').forEach(b=>b.onclick=()=>{$('settings-dialog').close();openResult(b.dataset.parentResult,0);});
- $('reset-all').onclick=()=>{if(!confirm('Удалить прогресс слов, тренировок и проверок?'))return;const prefs={voice:state.voice,rate:state.rate};state={...freshState(),...prefs};resultTarget=null;$('settings-dialog').close();wordTopic=null;activeWord=null;navigate('today');};
+ $('reset-all').onclick=()=>{if(!confirm('Удалить прогресс, семейное дерево, статистику, монеты и покупки?'))return;const prefs={voice:state.voice,rate:state.rate};state={...freshState(),...prefs};resultTarget=null;$('settings-dialog').close();wordTopic=null;activeWord=null;navigate('today');};
 }
-$('settings').onclick=()=>{voiceList();$('speed').value=state.rate;$('speed-value').textContent=state.rate.toFixed(2);renderParent();$('settings-dialog').showModal();};
+$('settings').onclick=()=>{endMic();stopSpeech();$('my-voice')?.pause();voiceList();$('speed').value=state.rate;$('speed-value').textContent=state.rate.toFixed(2);renderParent();$('settings-dialog').showModal();};
 $('voice').onchange=()=>{state.voice=$('voice').value;save();};$('speed').oninput=()=>{state.rate=Number($('speed').value);$('speed-value').textContent=state.rate.toFixed(2);save();};$('test-voice').onclick=()=>speak('Hello! Let us learn English together.');
 document.querySelector('.brand').onclick=e=>{e.preventDefault();navigate('today');};
-document.addEventListener('visibilitychange',()=>{if(document.hidden)stopSpeech();});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){stopSpeech();endMic();$('my-voice')?.pause();}});
 if(window.speechSynthesis){speechSynthesis.addEventListener('voiceschanged',voiceList);voiceList();}
-save();render();
+watchStudy();save();render();
 if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('./sw.js').catch(()=>{});

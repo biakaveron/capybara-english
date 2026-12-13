@@ -342,5 +342,7 @@ for m in modules:
   break
 sections.insert(0,sections.pop(next(i for i,s in enumerate(sections) if s['id']=='to-be')))
 add_family(catalog,choice,build)
+from season_courses import extend_catalog
+extend_catalog(catalog)
 (base/'curriculum.json').write_text(json.dumps(catalog,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 print(f'{len(modules)} modules, {sum(len(m["tasks"]) for m in modules)} practice tasks, {sum(len(m["assessmentTasks"]) for m in modules)} assessment tasks, {len(sections)} sections.')

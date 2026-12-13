@@ -57,7 +57,10 @@ function schoolItems(test=false){
  }
  if(!test){
   const scope=new Set([focus.id,p.extra,'words-'+p.topic,...family.map(m=>m.id)]);
-  dueTasks().filter(q=>scope.has(q.moduleId)&&!q.manual).slice(0,2).forEach(add);
+  if(p.main==='to-be')scope.add('be');
+  const difficult=difficulties().find(d=>scope.has(d.items[0].moduleId));
+  if(difficult)freshExamples(difficult).slice(0,2).forEach(add);
+  dueTasks().filter(q=>scope.has(q.moduleId)&&!q.manual).slice(0,2-items.length).forEach(add);
  }
  scheduledWords(test?4:3,test).forEach(add);
  if(family.length){

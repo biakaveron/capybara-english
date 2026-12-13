@@ -2791,6 +2791,12 @@ const CURRICULUM = {
       "description": "Учимся говорить, кто мы, какие мы и где находимся."
     },
     {
+      "id": "grammar-by-steps",
+      "title": "Грамматика по шагам",
+      "icon": "🗓️",
+      "description": "С января по май. От семейных вещей и привычек до рассказа о комнате."
+    },
+    {
       "id": "sounds",
       "title": "Звуки и чтение слов",
       "icon": "🔤",
@@ -50089,6 +50095,7534 @@ const CURRICULUM = {
         }
       ],
       "prerequisites": []
+    },
+    {
+      "id": "jan-possessives",
+      "section": "grammar-by-steps",
+      "month": "Январь",
+      "title": "Чьи это вещи?",
+      "description": "Январь · Шаг 1. She has a doll. It is her doll.",
+      "rules": [
+        "Перед предметом укажи хозяина. I → my, you → your, he → his, she → her."
+      ],
+      "examples": [
+        {
+          "en": "She has a doll. It is her doll.",
+          "ru": "У неё есть кукла. Это её кукла."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "jan-possessives-01",
+          "moduleId": "jan-possessives",
+          "skills": [
+            "jan-possessives"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "I have a bag. This is ___ bag.",
+          "complete": "I have a bag. This is my bag.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "I have a bag. This is my bag. Перед предметом укажи хозяина. I → my, you → your, he → his, she → her.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "my",
+              "lang": "en"
+            },
+            {
+              "text": "your",
+              "lang": "en"
+            },
+            {
+              "text": "his",
+              "lang": "en"
+            },
+            {
+              "text": "her",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "jan-possessives-02",
+          "moduleId": "jan-possessives",
+          "skills": [
+            "jan-possessives"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "You have a book. This is ___ book.",
+          "complete": "You have a book. This is your book.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "You have a book. This is your book. Перед предметом укажи хозяина. I → my, you → your, he → his, she → her.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "my",
+              "lang": "en"
+            },
+            {
+              "text": "your",
+              "lang": "en"
+            },
+            {
+              "text": "his",
+              "lang": "en"
+            },
+            {
+              "text": "her",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "jan-possessives-03",
+          "moduleId": "jan-possessives",
+          "skills": [
+            "jan-possessives"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Max has a pencil. This is ___ pencil.",
+          "complete": "Max has a pencil. This is his pencil.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Max has a pencil. This is his pencil. Перед предметом укажи хозяина. I → my, you → your, he → his, she → her.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "my",
+              "lang": "en"
+            },
+            {
+              "text": "your",
+              "lang": "en"
+            },
+            {
+              "text": "his",
+              "lang": "en"
+            },
+            {
+              "text": "her",
+              "lang": "en"
+            }
+          ],
+          "correct": 2
+        },
+        {
+          "id": "jan-possessives-04",
+          "moduleId": "jan-possessives",
+          "skills": [
+            "jan-possessives"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Lily has a cat. This is ___ cat.",
+          "complete": "Lily has a cat. This is her cat.",
+          "prompt": "Впиши подходящий вариант из списка — my, your, his, her. ",
+          "explanation": "Lily has a cat. This is her cat. Перед предметом укажи хозяина. I → my, you → your, he → his, she → her.",
+          "checkOnly": false,
+          "kind": "input",
+          "acceptedText": [
+            "her"
+          ]
+        },
+        {
+          "id": "jan-possessives-05",
+          "moduleId": "jan-possessives",
+          "skills": [
+            "jan-possessives"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "She has a dog. This is ___ dog.",
+          "complete": "She has a dog. This is her dog.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "She has a dog. This is her dog. Перед предметом укажи хозяина. I → my, you → your, he → his, she → her.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "my",
+              "lang": "en"
+            },
+            {
+              "text": "your",
+              "lang": "en"
+            },
+            {
+              "text": "his",
+              "lang": "en"
+            },
+            {
+              "text": "her",
+              "lang": "en"
+            }
+          ],
+          "correct": 3
+        },
+        {
+          "id": "jan-possessives-06",
+          "moduleId": "jan-possessives",
+          "skills": [
+            "jan-possessives"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "He has a bike. This is ___ bike.",
+          "complete": "He has a bike. This is his bike.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "He has a bike. This is his bike. Перед предметом укажи хозяина. I → my, you → your, he → his, she → her.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "my",
+              "lang": "en"
+            },
+            {
+              "text": "your",
+              "lang": "en"
+            },
+            {
+              "text": "his",
+              "lang": "en"
+            },
+            {
+              "text": "her",
+              "lang": "en"
+            }
+          ],
+          "correct": 2
+        },
+        {
+          "id": "jan-possessives-07",
+          "moduleId": "jan-possessives",
+          "skills": [
+            "jan-possessives"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "I have a hat. Where is ___ hat?",
+          "complete": "I have a hat. Where is my hat?",
+          "prompt": "Впиши подходящий вариант из списка — my, your, his, her. ",
+          "explanation": "I have a hat. Where is my hat? Перед предметом укажи хозяина. I → my, you → your, he → his, she → her.",
+          "checkOnly": false,
+          "kind": "input",
+          "acceptedText": [
+            "my"
+          ]
+        },
+        {
+          "id": "jan-possessives-08",
+          "moduleId": "jan-possessives",
+          "skills": [
+            "jan-possessives"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "You have a kite. Where is ___ kite?",
+          "complete": "You have a kite. Where is your kite?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "You have a kite. Where is your kite? Перед предметом укажи хозяина. I → my, you → your, he → his, she → her.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "my",
+              "lang": "en"
+            },
+            {
+              "text": "your",
+              "lang": "en"
+            },
+            {
+              "text": "his",
+              "lang": "en"
+            },
+            {
+              "text": "her",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        }
+      ],
+      "assessmentTasks": [
+        {
+          "id": "jan-possessives-09",
+          "moduleId": "jan-possessives",
+          "skills": [
+            "jan-possessives"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Max has a ball. Where is ___ ball?",
+          "complete": "Max has a ball. Where is his ball?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Max has a ball. Where is his ball? Перед предметом укажи хозяина. I → my, you → your, he → his, she → her.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "my",
+              "lang": "en"
+            },
+            {
+              "text": "your",
+              "lang": "en"
+            },
+            {
+              "text": "his",
+              "lang": "en"
+            },
+            {
+              "text": "her",
+              "lang": "en"
+            }
+          ],
+          "correct": 2
+        },
+        {
+          "id": "jan-possessives-10",
+          "moduleId": "jan-possessives",
+          "skills": [
+            "jan-possessives"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Lily has a toy. Where is ___ toy?",
+          "complete": "Lily has a toy. Where is her toy?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Lily has a toy. Where is her toy? Перед предметом укажи хозяина. I → my, you → your, he → his, she → her.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "my",
+              "lang": "en"
+            },
+            {
+              "text": "your",
+              "lang": "en"
+            },
+            {
+              "text": "his",
+              "lang": "en"
+            },
+            {
+              "text": "her",
+              "lang": "en"
+            }
+          ],
+          "correct": 3
+        },
+        {
+          "id": "jan-possessives-11",
+          "moduleId": "jan-possessives",
+          "skills": [
+            "jan-possessives"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "She has a desk. Where is ___ desk?",
+          "complete": "She has a desk. Where is her desk?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "She has a desk. Where is her desk? Перед предметом укажи хозяина. I → my, you → your, he → his, she → her.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "my",
+              "lang": "en"
+            },
+            {
+              "text": "your",
+              "lang": "en"
+            },
+            {
+              "text": "his",
+              "lang": "en"
+            },
+            {
+              "text": "her",
+              "lang": "en"
+            }
+          ],
+          "correct": 3
+        },
+        {
+          "id": "jan-possessives-12",
+          "moduleId": "jan-possessives",
+          "skills": [
+            "jan-possessives"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "He has a cup. Where is ___ cup?",
+          "complete": "He has a cup. Where is his cup?",
+          "prompt": "Впиши подходящий вариант из списка — my, your, his, her. ",
+          "explanation": "He has a cup. Where is his cup? Перед предметом укажи хозяина. I → my, you → your, he → his, she → her.",
+          "checkOnly": true,
+          "kind": "input",
+          "acceptedText": [
+            "his"
+          ]
+        },
+        {
+          "id": "jan-possessives-13",
+          "moduleId": "jan-possessives",
+          "skills": [
+            "jan-possessives"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "I have a scarf. I can see ___ scarf.",
+          "complete": "I have a scarf. I can see my scarf.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "I have a scarf. I can see my scarf. Перед предметом укажи хозяина. I → my, you → your, he → his, she → her.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "my",
+              "lang": "en"
+            },
+            {
+              "text": "your",
+              "lang": "en"
+            },
+            {
+              "text": "his",
+              "lang": "en"
+            },
+            {
+              "text": "her",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "jan-possessives-14",
+          "moduleId": "jan-possessives",
+          "skills": [
+            "jan-possessives"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "You have a coat. I can see ___ coat.",
+          "complete": "You have a coat. I can see your coat.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "You have a coat. I can see your coat. Перед предметом укажи хозяина. I → my, you → your, he → his, she → her.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "my",
+              "lang": "en"
+            },
+            {
+              "text": "your",
+              "lang": "en"
+            },
+            {
+              "text": "his",
+              "lang": "en"
+            },
+            {
+              "text": "her",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "jan-possessives-15",
+          "moduleId": "jan-possessives",
+          "skills": [
+            "jan-possessives"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Max has a pen. I can see ___ pen.",
+          "complete": "Max has a pen. I can see his pen.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Max has a pen. I can see his pen. Перед предметом укажи хозяина. I → my, you → your, he → his, she → her.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "my",
+              "lang": "en"
+            },
+            {
+              "text": "your",
+              "lang": "en"
+            },
+            {
+              "text": "his",
+              "lang": "en"
+            },
+            {
+              "text": "her",
+              "lang": "en"
+            }
+          ],
+          "correct": 2
+        },
+        {
+          "id": "jan-possessives-16",
+          "moduleId": "jan-possessives",
+          "skills": [
+            "jan-possessives"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Lily has a rabbit. I can see ___ rabbit.",
+          "complete": "Lily has a rabbit. I can see her rabbit.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Lily has a rabbit. I can see her rabbit. Перед предметом укажи хозяина. I → my, you → your, he → his, she → her.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "my",
+              "lang": "en"
+            },
+            {
+              "text": "your",
+              "lang": "en"
+            },
+            {
+              "text": "his",
+              "lang": "en"
+            },
+            {
+              "text": "her",
+              "lang": "en"
+            }
+          ],
+          "correct": 3
+        },
+        {
+          "id": "jan-possessives-17",
+          "moduleId": "jan-possessives",
+          "skills": [
+            "jan-possessives"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "She has a robot. I can see ___ robot.",
+          "complete": "She has a robot. I can see her robot.",
+          "prompt": "Впиши подходящий вариант из списка — my, your, his, her. ",
+          "explanation": "She has a robot. I can see her robot. Перед предметом укажи хозяина. I → my, you → your, he → his, she → her.",
+          "checkOnly": true,
+          "kind": "input",
+          "acceptedText": [
+            "her"
+          ]
+        },
+        {
+          "id": "jan-possessives-18",
+          "moduleId": "jan-possessives",
+          "skills": [
+            "jan-possessives"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "He has a car. I can see ___ car.",
+          "complete": "He has a car. I can see his car.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "He has a car. I can see his car. Перед предметом укажи хозяина. I → my, you → your, he → his, she → her.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "my",
+              "lang": "en"
+            },
+            {
+              "text": "your",
+              "lang": "en"
+            },
+            {
+              "text": "his",
+              "lang": "en"
+            },
+            {
+              "text": "her",
+              "lang": "en"
+            }
+          ],
+          "correct": 2
+        }
+      ],
+      "prerequisites": [
+        "possessives"
+      ]
+    },
+    {
+      "id": "jan-s-genitive",
+      "section": "grammar-by-steps",
+      "month": "Январь",
+      "title": "Чей это рюкзак?",
+      "description": "Январь · Шаг 2. This is Ben's teddy.",
+      "rules": [
+        "Поставь после имени апостроф и s, затем назови вещь. Lily’s bag — рюкзак Лили."
+      ],
+      "examples": [
+        {
+          "en": "This is Ben's teddy.",
+          "ru": "Это мишка Бена."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "jan-s-genitive-01",
+          "moduleId": "jan-s-genitive",
+          "skills": [
+            "jan-s-genitive"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Lily has a bag. This is ___ bag.",
+          "complete": "Lily has a bag. This is Lily's bag.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Lily has a bag. This is Lily's bag. Поставь после имени апостроф и s, затем назови вещь. Lily’s bag — рюкзак Лили.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Lily",
+              "lang": "en"
+            },
+            {
+              "text": "Lily's",
+              "lang": "en"
+            },
+            {
+              "text": "Lilys",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "jan-s-genitive-02",
+          "moduleId": "jan-s-genitive",
+          "skills": [
+            "jan-s-genitive"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Max has a book. Where is ___ book?",
+          "complete": "Max has a book. Where is Max's book?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Max has a book. Where is Max's book? Поставь после имени апостроф и s, затем назови вещь. Lily’s bag — рюкзак Лили.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Max",
+              "lang": "en"
+            },
+            {
+              "text": "Max's",
+              "lang": "en"
+            },
+            {
+              "text": "Maxs",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "jan-s-genitive-03",
+          "moduleId": "jan-s-genitive",
+          "skills": [
+            "jan-s-genitive"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Kate has a pencil. I can see ___ pencil.",
+          "complete": "Kate has a pencil. I can see Kate's pencil.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Kate has a pencil. I can see Kate's pencil. Поставь после имени апостроф и s, затем назови вещь. Lily’s bag — рюкзак Лили.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Kate",
+              "lang": "en"
+            },
+            {
+              "text": "Kate's",
+              "lang": "en"
+            },
+            {
+              "text": "Kates",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "jan-s-genitive-04",
+          "moduleId": "jan-s-genitive",
+          "skills": [
+            "jan-s-genitive"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Ben has a cat. This is ___ cat.",
+          "complete": "Ben has a cat. This is Ben's cat.",
+          "prompt": "Впиши подходящий вариант из списка — Ben, Ben's, Bens. ",
+          "explanation": "Ben has a cat. This is Ben's cat. Поставь после имени апостроф и s, затем назови вещь. Lily’s bag — рюкзак Лили.",
+          "checkOnly": false,
+          "kind": "input",
+          "acceptedText": [
+            "Ben's"
+          ]
+        },
+        {
+          "id": "jan-s-genitive-05",
+          "moduleId": "jan-s-genitive",
+          "skills": [
+            "jan-s-genitive"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Mum has a dog. Where is ___ dog?",
+          "complete": "Mum has a dog. Where is Mum's dog?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Mum has a dog. Where is Mum's dog? Поставь после имени апостроф и s, затем назови вещь. Lily’s bag — рюкзак Лили.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Mum",
+              "lang": "en"
+            },
+            {
+              "text": "Mum's",
+              "lang": "en"
+            },
+            {
+              "text": "Mums",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "jan-s-genitive-06",
+          "moduleId": "jan-s-genitive",
+          "skills": [
+            "jan-s-genitive"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Dad has a bike. I can see ___ bike.",
+          "complete": "Dad has a bike. I can see Dad's bike.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Dad has a bike. I can see Dad's bike. Поставь после имени апостроф и s, затем назови вещь. Lily’s bag — рюкзак Лили.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Dad",
+              "lang": "en"
+            },
+            {
+              "text": "Dad's",
+              "lang": "en"
+            },
+            {
+              "text": "Dads",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "jan-s-genitive-07",
+          "moduleId": "jan-s-genitive",
+          "skills": [
+            "jan-s-genitive"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Lily has a hat. This is ___ hat.",
+          "complete": "Lily has a hat. This is Lily's hat.",
+          "prompt": "Впиши подходящий вариант из списка — Lily, Lily's, Lilys. ",
+          "explanation": "Lily has a hat. This is Lily's hat. Поставь после имени апостроф и s, затем назови вещь. Lily’s bag — рюкзак Лили.",
+          "checkOnly": false,
+          "kind": "input",
+          "acceptedText": [
+            "Lily's"
+          ]
+        },
+        {
+          "id": "jan-s-genitive-08",
+          "moduleId": "jan-s-genitive",
+          "skills": [
+            "jan-s-genitive"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Max has a kite. Where is ___ kite?",
+          "complete": "Max has a kite. Where is Max's kite?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Max has a kite. Where is Max's kite? Поставь после имени апостроф и s, затем назови вещь. Lily’s bag — рюкзак Лили.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Max",
+              "lang": "en"
+            },
+            {
+              "text": "Max's",
+              "lang": "en"
+            },
+            {
+              "text": "Maxs",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        }
+      ],
+      "assessmentTasks": [
+        {
+          "id": "jan-s-genitive-09",
+          "moduleId": "jan-s-genitive",
+          "skills": [
+            "jan-s-genitive"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Kate has a ball. I can see ___ ball.",
+          "complete": "Kate has a ball. I can see Kate's ball.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Kate has a ball. I can see Kate's ball. Поставь после имени апостроф и s, затем назови вещь. Lily’s bag — рюкзак Лили.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Kate",
+              "lang": "en"
+            },
+            {
+              "text": "Kate's",
+              "lang": "en"
+            },
+            {
+              "text": "Kates",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "jan-s-genitive-10",
+          "moduleId": "jan-s-genitive",
+          "skills": [
+            "jan-s-genitive"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Ben has a toy. This is ___ toy.",
+          "complete": "Ben has a toy. This is Ben's toy.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Ben has a toy. This is Ben's toy. Поставь после имени апостроф и s, затем назови вещь. Lily’s bag — рюкзак Лили.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Ben",
+              "lang": "en"
+            },
+            {
+              "text": "Ben's",
+              "lang": "en"
+            },
+            {
+              "text": "Bens",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "jan-s-genitive-11",
+          "moduleId": "jan-s-genitive",
+          "skills": [
+            "jan-s-genitive"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Mum has a desk. Where is ___ desk?",
+          "complete": "Mum has a desk. Where is Mum's desk?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Mum has a desk. Where is Mum's desk? Поставь после имени апостроф и s, затем назови вещь. Lily’s bag — рюкзак Лили.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Mum",
+              "lang": "en"
+            },
+            {
+              "text": "Mum's",
+              "lang": "en"
+            },
+            {
+              "text": "Mums",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "jan-s-genitive-12",
+          "moduleId": "jan-s-genitive",
+          "skills": [
+            "jan-s-genitive"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Dad has a cup. I can see ___ cup.",
+          "complete": "Dad has a cup. I can see Dad's cup.",
+          "prompt": "Впиши подходящий вариант из списка — Dad, Dad's, Dads. ",
+          "explanation": "Dad has a cup. I can see Dad's cup. Поставь после имени апостроф и s, затем назови вещь. Lily’s bag — рюкзак Лили.",
+          "checkOnly": true,
+          "kind": "input",
+          "acceptedText": [
+            "Dad's"
+          ]
+        },
+        {
+          "id": "jan-s-genitive-13",
+          "moduleId": "jan-s-genitive",
+          "skills": [
+            "jan-s-genitive"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Lily has a scarf. This is ___ scarf.",
+          "complete": "Lily has a scarf. This is Lily's scarf.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Lily has a scarf. This is Lily's scarf. Поставь после имени апостроф и s, затем назови вещь. Lily’s bag — рюкзак Лили.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Lily",
+              "lang": "en"
+            },
+            {
+              "text": "Lily's",
+              "lang": "en"
+            },
+            {
+              "text": "Lilys",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "jan-s-genitive-14",
+          "moduleId": "jan-s-genitive",
+          "skills": [
+            "jan-s-genitive"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Max has a coat. Where is ___ coat?",
+          "complete": "Max has a coat. Where is Max's coat?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Max has a coat. Where is Max's coat? Поставь после имени апостроф и s, затем назови вещь. Lily’s bag — рюкзак Лили.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Max",
+              "lang": "en"
+            },
+            {
+              "text": "Max's",
+              "lang": "en"
+            },
+            {
+              "text": "Maxs",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "jan-s-genitive-15",
+          "moduleId": "jan-s-genitive",
+          "skills": [
+            "jan-s-genitive"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Kate has a pen. I can see ___ pen.",
+          "complete": "Kate has a pen. I can see Kate's pen.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Kate has a pen. I can see Kate's pen. Поставь после имени апостроф и s, затем назови вещь. Lily’s bag — рюкзак Лили.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Kate",
+              "lang": "en"
+            },
+            {
+              "text": "Kate's",
+              "lang": "en"
+            },
+            {
+              "text": "Kates",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "jan-s-genitive-16",
+          "moduleId": "jan-s-genitive",
+          "skills": [
+            "jan-s-genitive"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Ben has a rabbit. This is ___ rabbit.",
+          "complete": "Ben has a rabbit. This is Ben's rabbit.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Ben has a rabbit. This is Ben's rabbit. Поставь после имени апостроф и s, затем назови вещь. Lily’s bag — рюкзак Лили.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Ben",
+              "lang": "en"
+            },
+            {
+              "text": "Ben's",
+              "lang": "en"
+            },
+            {
+              "text": "Bens",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "jan-s-genitive-17",
+          "moduleId": "jan-s-genitive",
+          "skills": [
+            "jan-s-genitive"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Mum has a robot. Where is ___ robot?",
+          "complete": "Mum has a robot. Where is Mum's robot?",
+          "prompt": "Впиши подходящий вариант из списка — Mum, Mum's, Mums. ",
+          "explanation": "Mum has a robot. Where is Mum's robot? Поставь после имени апостроф и s, затем назови вещь. Lily’s bag — рюкзак Лили.",
+          "checkOnly": true,
+          "kind": "input",
+          "acceptedText": [
+            "Mum's"
+          ]
+        },
+        {
+          "id": "jan-s-genitive-18",
+          "moduleId": "jan-s-genitive",
+          "skills": [
+            "jan-s-genitive"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Dad has a car. I can see ___ car.",
+          "complete": "Dad has a car. I can see Dad's car.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Dad has a car. I can see Dad's car. Поставь после имени апостроф и s, затем назови вещь. Lily’s bag — рюкзак Лили.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Dad",
+              "lang": "en"
+            },
+            {
+              "text": "Dad's",
+              "lang": "en"
+            },
+            {
+              "text": "Dads",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        }
+      ],
+      "prerequisites": [
+        "jan-possessives"
+      ]
+    },
+    {
+      "id": "jan-have-got",
+      "section": "grammar-by-steps",
+      "month": "Январь",
+      "title": "Что у меня есть?",
+      "description": "Январь · Шаг 3. I have got a sister.",
+      "rules": [
+        "С I, you, we, they говорим have got. С he, she, it или именем одного человека — has got."
+      ],
+      "examples": [
+        {
+          "en": "I have got a sister.",
+          "ru": "У меня есть сестра."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "jan-have-got-01",
+          "moduleId": "jan-have-got",
+          "skills": [
+            "jan-have-got"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "I ___ a big family.",
+          "complete": "I have got a big family.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "I have got a big family. С I, you, we, they говорим have got. С he, she, it или именем одного человека — has got.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "have got",
+              "lang": "en"
+            },
+            {
+              "text": "has got",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "jan-have-got-02",
+          "moduleId": "jan-have-got",
+          "skills": [
+            "jan-have-got"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "We ___ a tent.",
+          "complete": "We have got a tent.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "We have got a tent. С I, you, we, they говорим have got. С he, she, it или именем одного человека — has got.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "have got",
+              "lang": "en"
+            },
+            {
+              "text": "has got",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "jan-have-got-03",
+          "moduleId": "jan-have-got",
+          "skills": [
+            "jan-have-got"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "He ___ two sisters.",
+          "complete": "He has got two sisters.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "He has got two sisters. С I, you, we, they говорим have got. С he, she, it или именем одного человека — has got.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "have got",
+              "lang": "en"
+            },
+            {
+              "text": "has got",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "jan-have-got-04",
+          "moduleId": "jan-have-got",
+          "skills": [
+            "jan-have-got"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "She ___ a new doll.",
+          "complete": "She has got a new doll.",
+          "prompt": "Впиши подходящий вариант из списка — have got, has got. ",
+          "explanation": "She has got a new doll. С I, you, we, they говорим have got. С he, she, it или именем одного человека — has got.",
+          "checkOnly": false,
+          "kind": "input",
+          "acceptedText": [
+            "has got"
+          ]
+        },
+        {
+          "id": "jan-have-got-05",
+          "moduleId": "jan-have-got",
+          "skills": [
+            "jan-have-got"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "You ___ a blue hat.",
+          "complete": "You have got a blue hat.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "You have got a blue hat. С I, you, we, they говорим have got. С he, she, it или именем одного человека — has got.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "have got",
+              "lang": "en"
+            },
+            {
+              "text": "has got",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "jan-have-got-06",
+          "moduleId": "jan-have-got",
+          "skills": [
+            "jan-have-got"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "They ___ a puppy.",
+          "complete": "They have got a puppy.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "They have got a puppy. С I, you, we, they говорим have got. С he, she, it или именем одного человека — has got.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "have got",
+              "lang": "en"
+            },
+            {
+              "text": "has got",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "jan-have-got-07",
+          "moduleId": "jan-have-got",
+          "skills": [
+            "jan-have-got"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "My brother ___ a drum.",
+          "complete": "My brother has got a drum.",
+          "prompt": "Впиши подходящий вариант из списка — have got, has got. ",
+          "explanation": "My brother has got a drum. С I, you, we, they говорим have got. С he, she, it или именем одного человека — has got.",
+          "checkOnly": false,
+          "kind": "input",
+          "acceptedText": [
+            "has got"
+          ]
+        },
+        {
+          "id": "jan-have-got-08",
+          "moduleId": "jan-have-got",
+          "skills": [
+            "jan-have-got"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "The girls ___ red bags.",
+          "complete": "The girls have got red bags.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "The girls have got red bags. С I, you, we, they говорим have got. С he, she, it или именем одного человека — has got.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "have got",
+              "lang": "en"
+            },
+            {
+              "text": "has got",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        }
+      ],
+      "assessmentTasks": [
+        {
+          "id": "jan-have-got-09",
+          "moduleId": "jan-have-got",
+          "skills": [
+            "jan-have-got"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Mum ___ a car.",
+          "complete": "Mum has got a car.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Mum has got a car. С I, you, we, they говорим have got. С he, she, it или именем одного человека — has got.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "have got",
+              "lang": "en"
+            },
+            {
+              "text": "has got",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "jan-have-got-10",
+          "moduleId": "jan-have-got",
+          "skills": [
+            "jan-have-got"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Tom and I ___ two kites.",
+          "complete": "Tom and I have got two kites.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Tom and I have got two kites. С I, you, we, they говорим have got. С he, she, it или именем одного человека — has got.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "have got",
+              "lang": "en"
+            },
+            {
+              "text": "has got",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "jan-have-got-11",
+          "moduleId": "jan-have-got",
+          "skills": [
+            "jan-have-got"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Lily ___ a rabbit.",
+          "complete": "Lily has got a rabbit.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Lily has got a rabbit. С I, you, we, they говорим have got. С he, she, it или именем одного человека — has got.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "have got",
+              "lang": "en"
+            },
+            {
+              "text": "has got",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "jan-have-got-12",
+          "moduleId": "jan-have-got",
+          "skills": [
+            "jan-have-got"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "The boys ___ a ball.",
+          "complete": "The boys have got a ball.",
+          "prompt": "Впиши подходящий вариант из списка — have got, has got. ",
+          "explanation": "The boys have got a ball. С I, you, we, they говорим have got. С he, she, it или именем одного человека — has got.",
+          "checkOnly": true,
+          "kind": "input",
+          "acceptedText": [
+            "have got"
+          ]
+        },
+        {
+          "id": "jan-have-got-13",
+          "moduleId": "jan-have-got",
+          "skills": [
+            "jan-have-got"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Ben ___ a baby sister.",
+          "complete": "Ben has got a baby sister.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Ben has got a baby sister. С I, you, we, they говорим have got. С he, she, it или именем одного человека — has got.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "have got",
+              "lang": "en"
+            },
+            {
+              "text": "has got",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "jan-have-got-14",
+          "moduleId": "jan-have-got",
+          "skills": [
+            "jan-have-got"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "You ___ a map.",
+          "complete": "You have got a map.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "You have got a map. С I, you, we, they говорим have got. С he, she, it или именем одного человека — has got.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "have got",
+              "lang": "en"
+            },
+            {
+              "text": "has got",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "jan-have-got-15",
+          "moduleId": "jan-have-got",
+          "skills": [
+            "jan-have-got"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "My friends ___ two cats.",
+          "complete": "My friends have got two cats.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "My friends have got two cats. С I, you, we, they говорим have got. С he, she, it или именем одного человека — has got.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "have got",
+              "lang": "en"
+            },
+            {
+              "text": "has got",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "jan-have-got-16",
+          "moduleId": "jan-have-got",
+          "skills": [
+            "jan-have-got"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Dad ___ a camera.",
+          "complete": "Dad has got a camera.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Dad has got a camera. С I, you, we, they говорим have got. С he, she, it или именем одного человека — has got.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "have got",
+              "lang": "en"
+            },
+            {
+              "text": "has got",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "jan-have-got-17",
+          "moduleId": "jan-have-got",
+          "skills": [
+            "jan-have-got"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "We ___ a garden.",
+          "complete": "We have got a garden.",
+          "prompt": "Впиши подходящий вариант из списка — have got, has got. ",
+          "explanation": "We have got a garden. С I, you, we, they говорим have got. С he, she, it или именем одного человека — has got.",
+          "checkOnly": true,
+          "kind": "input",
+          "acceptedText": [
+            "have got"
+          ]
+        },
+        {
+          "id": "jan-have-got-18",
+          "moduleId": "jan-have-got",
+          "skills": [
+            "jan-have-got"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "She ___ a yellow dress.",
+          "complete": "She has got a yellow dress.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "She has got a yellow dress. С I, you, we, they говорим have got. С he, she, it или именем одного человека — has got.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "have got",
+              "lang": "en"
+            },
+            {
+              "text": "has got",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        }
+      ],
+      "prerequisites": [
+        "jan-s-genitive"
+      ]
+    },
+    {
+      "id": "jan-have-questions",
+      "section": "grammar-by-steps",
+      "month": "Январь",
+      "title": "Спрашиваем о вещах и родных",
+      "description": "Январь · Шаг 4. Has Lily got a brother?",
+      "rules": [
+        "В вопросе Have или Has переходит в начало. После героя остаётся got."
+      ],
+      "examples": [
+        {
+          "en": "Has Lily got a brother?",
+          "ru": "У Лили есть брат?"
+        }
+      ],
+      "tasks": [
+        {
+          "id": "jan-have-questions-01",
+          "moduleId": "jan-have-questions",
+          "skills": [
+            "jan-have-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ I got two sisters?",
+          "complete": "Have I got two sisters?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Have I got two sisters? В вопросе Have или Has переходит в начало. После героя остаётся got.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Have",
+              "lang": "en"
+            },
+            {
+              "text": "Has",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "jan-have-questions-02",
+          "moduleId": "jan-have-questions",
+          "skills": [
+            "jan-have-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ we got a new doll?",
+          "complete": "Have we got a new doll?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Have we got a new doll? В вопросе Have или Has переходит в начало. После героя остаётся got.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Have",
+              "lang": "en"
+            },
+            {
+              "text": "Has",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "jan-have-questions-03",
+          "moduleId": "jan-have-questions",
+          "skills": [
+            "jan-have-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ he got a blue hat?",
+          "complete": "Has he got a blue hat?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Has he got a blue hat? В вопросе Have или Has переходит в начало. После героя остаётся got.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Have",
+              "lang": "en"
+            },
+            {
+              "text": "Has",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "jan-have-questions-04",
+          "moduleId": "jan-have-questions",
+          "skills": [
+            "jan-have-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ she got a puppy?",
+          "complete": "Has she got a puppy?",
+          "prompt": "Впиши подходящий вариант из списка — Have, Has. ",
+          "explanation": "Has she got a puppy? В вопросе Have или Has переходит в начало. После героя остаётся got.",
+          "checkOnly": false,
+          "kind": "input",
+          "acceptedText": [
+            "Has"
+          ]
+        },
+        {
+          "id": "jan-have-questions-05",
+          "moduleId": "jan-have-questions",
+          "skills": [
+            "jan-have-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ you got a drum?",
+          "complete": "Have you got a drum?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Have you got a drum? В вопросе Have или Has переходит в начало. После героя остаётся got.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Have",
+              "lang": "en"
+            },
+            {
+              "text": "Has",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "jan-have-questions-06",
+          "moduleId": "jan-have-questions",
+          "skills": [
+            "jan-have-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ they got red bags?",
+          "complete": "Have they got red bags?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Have they got red bags? В вопросе Have или Has переходит в начало. После героя остаётся got.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Have",
+              "lang": "en"
+            },
+            {
+              "text": "Has",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "jan-have-questions-07",
+          "moduleId": "jan-have-questions",
+          "skills": [
+            "jan-have-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ my brother got a car?",
+          "complete": "Has my brother got a car?",
+          "prompt": "Впиши подходящий вариант из списка — Have, Has. ",
+          "explanation": "Has my brother got a car? В вопросе Have или Has переходит в начало. После героя остаётся got.",
+          "checkOnly": false,
+          "kind": "input",
+          "acceptedText": [
+            "Has"
+          ]
+        },
+        {
+          "id": "jan-have-questions-08",
+          "moduleId": "jan-have-questions",
+          "skills": [
+            "jan-have-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ the girls got two kites?",
+          "complete": "Have the girls got two kites?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Have the girls got two kites? В вопросе Have или Has переходит в начало. После героя остаётся got.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Have",
+              "lang": "en"
+            },
+            {
+              "text": "Has",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        }
+      ],
+      "assessmentTasks": [
+        {
+          "id": "jan-have-questions-09",
+          "moduleId": "jan-have-questions",
+          "skills": [
+            "jan-have-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ Mum got a rabbit?",
+          "complete": "Has Mum got a rabbit?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Has Mum got a rabbit? В вопросе Have или Has переходит в начало. После героя остаётся got.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Have",
+              "lang": "en"
+            },
+            {
+              "text": "Has",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "jan-have-questions-10",
+          "moduleId": "jan-have-questions",
+          "skills": [
+            "jan-have-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ Tom and I got a ball?",
+          "complete": "Have Tom and I got a ball?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Have Tom and I got a ball? В вопросе Have или Has переходит в начало. После героя остаётся got.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Have",
+              "lang": "en"
+            },
+            {
+              "text": "Has",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "jan-have-questions-11",
+          "moduleId": "jan-have-questions",
+          "skills": [
+            "jan-have-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ Lily got a baby sister?",
+          "complete": "Has Lily got a baby sister?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Has Lily got a baby sister? В вопросе Have или Has переходит в начало. После героя остаётся got.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Have",
+              "lang": "en"
+            },
+            {
+              "text": "Has",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "jan-have-questions-12",
+          "moduleId": "jan-have-questions",
+          "skills": [
+            "jan-have-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ the boys got a map?",
+          "complete": "Have the boys got a map?",
+          "prompt": "Впиши подходящий вариант из списка — Have, Has. ",
+          "explanation": "Have the boys got a map? В вопросе Have или Has переходит в начало. После героя остаётся got.",
+          "checkOnly": true,
+          "kind": "input",
+          "acceptedText": [
+            "Have"
+          ]
+        },
+        {
+          "id": "jan-have-questions-13",
+          "moduleId": "jan-have-questions",
+          "skills": [
+            "jan-have-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ Ben got two cats?",
+          "complete": "Has Ben got two cats?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Has Ben got two cats? В вопросе Have или Has переходит в начало. После героя остаётся got.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Have",
+              "lang": "en"
+            },
+            {
+              "text": "Has",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "jan-have-questions-14",
+          "moduleId": "jan-have-questions",
+          "skills": [
+            "jan-have-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ you got a camera?",
+          "complete": "Have you got a camera?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Have you got a camera? В вопросе Have или Has переходит в начало. После героя остаётся got.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Have",
+              "lang": "en"
+            },
+            {
+              "text": "Has",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "jan-have-questions-15",
+          "moduleId": "jan-have-questions",
+          "skills": [
+            "jan-have-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ my friends got a garden?",
+          "complete": "Have my friends got a garden?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Have my friends got a garden? В вопросе Have или Has переходит в начало. После героя остаётся got.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Have",
+              "lang": "en"
+            },
+            {
+              "text": "Has",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "jan-have-questions-16",
+          "moduleId": "jan-have-questions",
+          "skills": [
+            "jan-have-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ Dad got a yellow dress?",
+          "complete": "Has Dad got a yellow dress?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Has Dad got a yellow dress? В вопросе Have или Has переходит в начало. После героя остаётся got.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Have",
+              "lang": "en"
+            },
+            {
+              "text": "Has",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "jan-have-questions-17",
+          "moduleId": "jan-have-questions",
+          "skills": [
+            "jan-have-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ we got a big family?",
+          "complete": "Have we got a big family?",
+          "prompt": "Впиши подходящий вариант из списка — Have, Has. ",
+          "explanation": "Have we got a big family? В вопросе Have или Has переходит в начало. После героя остаётся got.",
+          "checkOnly": true,
+          "kind": "input",
+          "acceptedText": [
+            "Have"
+          ]
+        },
+        {
+          "id": "jan-have-questions-18",
+          "moduleId": "jan-have-questions",
+          "skills": [
+            "jan-have-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ she got a tent?",
+          "complete": "Has she got a tent?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Has she got a tent? В вопросе Have или Has переходит в начало. После героя остаётся got.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Have",
+              "lang": "en"
+            },
+            {
+              "text": "Has",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        }
+      ],
+      "prerequisites": [
+        "jan-have-got"
+      ]
+    },
+    {
+      "id": "feb-can-questions",
+      "section": "grammar-by-steps",
+      "month": "Февраль",
+      "title": "Умею и могу",
+      "description": "Февраль · Шаг 5. Can you swim?",
+      "rules": [
+        "Can подходит ко всем героям. В вопросе Can идёт первым. Если не получается, говорим can't."
+      ],
+      "examples": [
+        {
+          "en": "Can you swim?",
+          "ru": "Ты умеешь плавать?"
+        }
+      ],
+      "tasks": [
+        {
+          "id": "feb-can-questions-01",
+          "moduleId": "feb-can-questions",
+          "skills": [
+            "feb-can-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ you ride a bike?",
+          "complete": "Can you ride a bike?",
+          "prompt": "Спроси об умении.",
+          "explanation": "Can you ride a bike? Can подходит ко всем героям. В вопросе Can идёт первым. Если не получается, говорим can't.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Can",
+              "lang": "en"
+            },
+            {
+              "text": "Is",
+              "lang": "en"
+            },
+            {
+              "text": "Has",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "feb-can-questions-02",
+          "moduleId": "feb-can-questions",
+          "skills": [
+            "feb-can-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "",
+          "complete": "A fish can swim.",
+          "prompt": "Собери фразу.",
+          "explanation": "A fish can swim. Can подходит ко всем героям. В вопросе Can идёт первым. Если не получается, говорим can't.",
+          "checkOnly": false,
+          "kind": "build",
+          "ru": "Рыба умеет плавать.",
+          "tokens": [
+            "A",
+            "fish",
+            "can",
+            "swim"
+          ],
+          "answer": [
+            "A",
+            "fish",
+            "can",
+            "swim"
+          ],
+          "acceptedAnswers": [
+            [
+              "A",
+              "fish",
+              "can",
+              "swim"
+            ]
+          ]
+        },
+        {
+          "id": "feb-can-questions-03",
+          "moduleId": "feb-can-questions",
+          "skills": [
+            "feb-can-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "A cat ___ read a book.",
+          "complete": "A cat can't read a book.",
+          "prompt": "Выбери пропущенное слово или выражение. Кошка не умеет читать.",
+          "explanation": "A cat can't read a book. Can подходит ко всем героям. В вопросе Can идёт первым. Если не получается, говорим can't.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "can",
+              "lang": "en"
+            },
+            {
+              "text": "can't",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "feb-can-questions-04",
+          "moduleId": "feb-can-questions",
+          "skills": [
+            "feb-can-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ she play the piano?",
+          "complete": "Can she play the piano?",
+          "prompt": "Впиши подходящий вариант из списка — Can, Is, Has. Спроси об умении.",
+          "explanation": "Can she play the piano? Can подходит ко всем героям. В вопросе Can идёт первым. Если не получается, говорим can't.",
+          "checkOnly": false,
+          "kind": "input",
+          "acceptedText": [
+            "Can"
+          ]
+        },
+        {
+          "id": "feb-can-questions-05",
+          "moduleId": "feb-can-questions",
+          "skills": [
+            "feb-can-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "A bird ___ sing.",
+          "complete": "A bird can sing.",
+          "prompt": "Выбери пропущенное слово или выражение. Птица умеет петь.",
+          "explanation": "A bird can sing. Can подходит ко всем героям. В вопросе Can идёт первым. Если не получается, говорим can't.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "can",
+              "lang": "en"
+            },
+            {
+              "text": "can't",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "feb-can-questions-06",
+          "moduleId": "feb-can-questions",
+          "skills": [
+            "feb-can-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "",
+          "complete": "I can't skate.",
+          "prompt": "Собери фразу.",
+          "explanation": "I can't skate. Can подходит ко всем героям. В вопросе Can идёт первым. Если не получается, говорим can't.",
+          "checkOnly": false,
+          "kind": "build",
+          "ru": "Я не умею кататься на коньках.",
+          "tokens": [
+            "I",
+            "can't",
+            "skate"
+          ],
+          "answer": [
+            "I",
+            "can't",
+            "skate"
+          ],
+          "acceptedAnswers": [
+            [
+              "I",
+              "can't",
+              "skate"
+            ]
+          ]
+        },
+        {
+          "id": "feb-can-questions-07",
+          "moduleId": "feb-can-questions",
+          "skills": [
+            "feb-can-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ they dance?",
+          "complete": "Can they dance?",
+          "prompt": "Впиши подходящий вариант из списка — Can, Is, Has. Спроси об умении.",
+          "explanation": "Can they dance? Can подходит ко всем героям. В вопросе Can идёт первым. Если не получается, говорим can't.",
+          "checkOnly": false,
+          "kind": "input",
+          "acceptedText": [
+            "Can"
+          ]
+        },
+        {
+          "id": "feb-can-questions-08",
+          "moduleId": "feb-can-questions",
+          "skills": [
+            "feb-can-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "We ___ help Mum.",
+          "complete": "We can help Mum.",
+          "prompt": "Выбери пропущенное слово или выражение. Мы можем помочь маме.",
+          "explanation": "We can help Mum. Can подходит ко всем героям. В вопросе Can идёт первым. Если не получается, говорим can't.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "can",
+              "lang": "en"
+            },
+            {
+              "text": "can't",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        }
+      ],
+      "assessmentTasks": [
+        {
+          "id": "feb-can-questions-09",
+          "moduleId": "feb-can-questions",
+          "skills": [
+            "feb-can-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ your dad cook?",
+          "complete": "Can your dad cook?",
+          "prompt": "Спроси об умении.",
+          "explanation": "Can your dad cook? Can подходит ко всем героям. В вопросе Can идёт первым. Если не получается, говорим can't.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Can",
+              "lang": "en"
+            },
+            {
+              "text": "Is",
+              "lang": "en"
+            },
+            {
+              "text": "Has",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "feb-can-questions-10",
+          "moduleId": "feb-can-questions",
+          "skills": [
+            "feb-can-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "",
+          "complete": "My sister can jump.",
+          "prompt": "Собери фразу.",
+          "explanation": "My sister can jump. Can подходит ко всем героям. В вопросе Can идёт первым. Если не получается, говорим can't.",
+          "checkOnly": true,
+          "kind": "build",
+          "ru": "Моя сестра умеет прыгать.",
+          "tokens": [
+            "My",
+            "sister",
+            "can",
+            "jump"
+          ],
+          "answer": [
+            "My",
+            "sister",
+            "can",
+            "jump"
+          ],
+          "acceptedAnswers": [
+            [
+              "My",
+              "sister",
+              "can",
+              "jump"
+            ]
+          ]
+        },
+        {
+          "id": "feb-can-questions-11",
+          "moduleId": "feb-can-questions",
+          "skills": [
+            "feb-can-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "A dog ___ write.",
+          "complete": "A dog can't write.",
+          "prompt": "Выбери пропущенное слово или выражение. Собака не умеет писать.",
+          "explanation": "A dog can't write. Can подходит ко всем героям. В вопросе Can идёт первым. Если не получается, говорим can't.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "can",
+              "lang": "en"
+            },
+            {
+              "text": "can't",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "feb-can-questions-12",
+          "moduleId": "feb-can-questions",
+          "skills": [
+            "feb-can-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "He ___ run fast.",
+          "complete": "He can run fast.",
+          "prompt": "Впиши подходящий вариант из списка — can, can't. Он умеет быстро бегать.",
+          "explanation": "He can run fast. Can подходит ко всем героям. В вопросе Can идёт первым. Если не получается, говорим can't.",
+          "checkOnly": true,
+          "kind": "input",
+          "acceptedText": [
+            "can"
+          ]
+        },
+        {
+          "id": "feb-can-questions-13",
+          "moduleId": "feb-can-questions",
+          "skills": [
+            "feb-can-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ Ben swim?",
+          "complete": "Can Ben swim?",
+          "prompt": "Спроси об умении.",
+          "explanation": "Can Ben swim? Can подходит ко всем героям. В вопросе Can идёт первым. Если не получается, говорим can't.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Can",
+              "lang": "en"
+            },
+            {
+              "text": "Is",
+              "lang": "en"
+            },
+            {
+              "text": "Has",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "feb-can-questions-14",
+          "moduleId": "feb-can-questions",
+          "skills": [
+            "feb-can-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "We ___ fly.",
+          "complete": "We can't fly.",
+          "prompt": "Выбери пропущенное слово или выражение. Мы не умеем летать.",
+          "explanation": "We can't fly. Can подходит ко всем героям. В вопросе Can идёт первым. Если не получается, говорим can't.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "can",
+              "lang": "en"
+            },
+            {
+              "text": "can't",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "feb-can-questions-15",
+          "moduleId": "feb-can-questions",
+          "skills": [
+            "feb-can-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "",
+          "complete": "I can draw a cat.",
+          "prompt": "Собери фразу.",
+          "explanation": "I can draw a cat. Can подходит ко всем героям. В вопросе Can идёт первым. Если не получается, говорим can't.",
+          "checkOnly": true,
+          "kind": "build",
+          "ru": "Я умею рисовать кошку.",
+          "tokens": [
+            "I",
+            "can",
+            "draw",
+            "a",
+            "cat"
+          ],
+          "answer": [
+            "I",
+            "can",
+            "draw",
+            "a",
+            "cat"
+          ],
+          "acceptedAnswers": [
+            [
+              "I",
+              "can",
+              "draw",
+              "a",
+              "cat"
+            ]
+          ]
+        },
+        {
+          "id": "feb-can-questions-16",
+          "moduleId": "feb-can-questions",
+          "skills": [
+            "feb-can-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ your friends ski?",
+          "complete": "Can your friends ski?",
+          "prompt": "Спроси об умении.",
+          "explanation": "Can your friends ski? Can подходит ко всем героям. В вопросе Can идёт первым. Если не получается, говорим can't.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Can",
+              "lang": "en"
+            },
+            {
+              "text": "Is",
+              "lang": "en"
+            },
+            {
+              "text": "Has",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "feb-can-questions-17",
+          "moduleId": "feb-can-questions",
+          "skills": [
+            "feb-can-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "She ___ play chess.",
+          "complete": "She can't play chess.",
+          "prompt": "Впиши подходящий вариант из списка — can, can't. Она не умеет играть в шахматы.",
+          "explanation": "She can't play chess. Can подходит ко всем героям. В вопросе Can идёт первым. Если не получается, говорим can't.",
+          "checkOnly": true,
+          "kind": "input",
+          "acceptedText": [
+            "can't"
+          ]
+        },
+        {
+          "id": "feb-can-questions-18",
+          "moduleId": "feb-can-questions",
+          "skills": [
+            "feb-can-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "They ___ sing.",
+          "complete": "They can sing.",
+          "prompt": "Выбери пропущенное слово или выражение. Они умеют петь.",
+          "explanation": "They can sing. Can подходит ко всем героям. В вопросе Can идёт первым. Если не получается, говорим can't.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "can",
+              "lang": "en"
+            },
+            {
+              "text": "can't",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        }
+      ],
+      "prerequisites": [
+        "jan-have-questions"
+      ]
+    },
+    {
+      "id": "feb-plural-exceptions",
+      "section": "grammar-by-steps",
+      "month": "Февраль",
+      "title": "Необычное множественное число",
+      "description": "Февраль · Шаг 6. Two children are here.",
+      "rules": [
+        "Запомни пары. Child — children, man — men, woman — women, tooth — teeth, foot — feet, mouse — mice."
+      ],
+      "examples": [
+        {
+          "en": "Two children are here.",
+          "ru": "Здесь двое детей."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "feb-plural-exceptions-01",
+          "moduleId": "feb-plural-exceptions",
+          "skills": [
+            "feb-plural-exceptions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "I see two ___.",
+          "complete": "I see two children.",
+          "prompt": "Выбери пропущенное слово или выражение. Одно слово — child. Выбери форму для нескольких.",
+          "explanation": "I see two children. Запомни пары. Child — children, man — men, woman — women, tooth — teeth, foot — feet, mouse — mice.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "child",
+              "lang": "en"
+            },
+            {
+              "text": "childs",
+              "lang": "en"
+            },
+            {
+              "text": "children",
+              "lang": "en"
+            }
+          ],
+          "correct": 2
+        },
+        {
+          "id": "feb-plural-exceptions-02",
+          "moduleId": "feb-plural-exceptions",
+          "skills": [
+            "feb-plural-exceptions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "I see two ___.",
+          "complete": "I see two men.",
+          "prompt": "Выбери пропущенное слово или выражение. Одно слово — man. Выбери форму для нескольких.",
+          "explanation": "I see two men. Запомни пары. Child — children, man — men, woman — women, tooth — teeth, foot — feet, mouse — mice.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "man",
+              "lang": "en"
+            },
+            {
+              "text": "mans",
+              "lang": "en"
+            },
+            {
+              "text": "men",
+              "lang": "en"
+            }
+          ],
+          "correct": 2
+        },
+        {
+          "id": "feb-plural-exceptions-03",
+          "moduleId": "feb-plural-exceptions",
+          "skills": [
+            "feb-plural-exceptions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "I see two ___.",
+          "complete": "I see two women.",
+          "prompt": "Выбери пропущенное слово или выражение. Одно слово — woman. Выбери форму для нескольких.",
+          "explanation": "I see two women. Запомни пары. Child — children, man — men, woman — women, tooth — teeth, foot — feet, mouse — mice.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "woman",
+              "lang": "en"
+            },
+            {
+              "text": "womans",
+              "lang": "en"
+            },
+            {
+              "text": "women",
+              "lang": "en"
+            }
+          ],
+          "correct": 2
+        },
+        {
+          "id": "feb-plural-exceptions-04",
+          "moduleId": "feb-plural-exceptions",
+          "skills": [
+            "feb-plural-exceptions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "I see two ___.",
+          "complete": "I see two teeth.",
+          "prompt": "Впиши подходящий вариант из списка — tooth, tooths, teeth. Одно слово — tooth. Выбери форму для нескольких.",
+          "explanation": "I see two teeth. Запомни пары. Child — children, man — men, woman — women, tooth — teeth, foot — feet, mouse — mice.",
+          "checkOnly": false,
+          "kind": "input",
+          "acceptedText": [
+            "teeth"
+          ]
+        },
+        {
+          "id": "feb-plural-exceptions-05",
+          "moduleId": "feb-plural-exceptions",
+          "skills": [
+            "feb-plural-exceptions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "I see two ___.",
+          "complete": "I see two feet.",
+          "prompt": "Выбери пропущенное слово или выражение. Одно слово — foot. Выбери форму для нескольких.",
+          "explanation": "I see two feet. Запомни пары. Child — children, man — men, woman — women, tooth — teeth, foot — feet, mouse — mice.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "foot",
+              "lang": "en"
+            },
+            {
+              "text": "foots",
+              "lang": "en"
+            },
+            {
+              "text": "feet",
+              "lang": "en"
+            }
+          ],
+          "correct": 2
+        },
+        {
+          "id": "feb-plural-exceptions-06",
+          "moduleId": "feb-plural-exceptions",
+          "skills": [
+            "feb-plural-exceptions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "I see two ___.",
+          "complete": "I see two mice.",
+          "prompt": "Выбери пропущенное слово или выражение. Одно слово — mouse. Выбери форму для нескольких.",
+          "explanation": "I see two mice. Запомни пары. Child — children, man — men, woman — women, tooth — teeth, foot — feet, mouse — mice.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "mouse",
+              "lang": "en"
+            },
+            {
+              "text": "mouses",
+              "lang": "en"
+            },
+            {
+              "text": "mice",
+              "lang": "en"
+            }
+          ],
+          "correct": 2
+        },
+        {
+          "id": "feb-plural-exceptions-07",
+          "moduleId": "feb-plural-exceptions",
+          "skills": [
+            "feb-plural-exceptions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Look at these ___!",
+          "complete": "Look at these children!",
+          "prompt": "Впиши подходящий вариант из списка — child, childs, children. Одно слово — child. Выбери форму для нескольких.",
+          "explanation": "Look at these children! Запомни пары. Child — children, man — men, woman — women, tooth — teeth, foot — feet, mouse — mice.",
+          "checkOnly": false,
+          "kind": "input",
+          "acceptedText": [
+            "children"
+          ]
+        },
+        {
+          "id": "feb-plural-exceptions-08",
+          "moduleId": "feb-plural-exceptions",
+          "skills": [
+            "feb-plural-exceptions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Look at these ___!",
+          "complete": "Look at these men!",
+          "prompt": "Выбери пропущенное слово или выражение. Одно слово — man. Выбери форму для нескольких.",
+          "explanation": "Look at these men! Запомни пары. Child — children, man — men, woman — women, tooth — teeth, foot — feet, mouse — mice.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "man",
+              "lang": "en"
+            },
+            {
+              "text": "mans",
+              "lang": "en"
+            },
+            {
+              "text": "men",
+              "lang": "en"
+            }
+          ],
+          "correct": 2
+        }
+      ],
+      "assessmentTasks": [
+        {
+          "id": "feb-plural-exceptions-09",
+          "moduleId": "feb-plural-exceptions",
+          "skills": [
+            "feb-plural-exceptions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Look at these ___!",
+          "complete": "Look at these women!",
+          "prompt": "Выбери пропущенное слово или выражение. Одно слово — woman. Выбери форму для нескольких.",
+          "explanation": "Look at these women! Запомни пары. Child — children, man — men, woman — women, tooth — teeth, foot — feet, mouse — mice.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "woman",
+              "lang": "en"
+            },
+            {
+              "text": "womans",
+              "lang": "en"
+            },
+            {
+              "text": "women",
+              "lang": "en"
+            }
+          ],
+          "correct": 2
+        },
+        {
+          "id": "feb-plural-exceptions-10",
+          "moduleId": "feb-plural-exceptions",
+          "skills": [
+            "feb-plural-exceptions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Look at these ___!",
+          "complete": "Look at these teeth!",
+          "prompt": "Выбери пропущенное слово или выражение. Одно слово — tooth. Выбери форму для нескольких.",
+          "explanation": "Look at these teeth! Запомни пары. Child — children, man — men, woman — women, tooth — teeth, foot — feet, mouse — mice.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "tooth",
+              "lang": "en"
+            },
+            {
+              "text": "tooths",
+              "lang": "en"
+            },
+            {
+              "text": "teeth",
+              "lang": "en"
+            }
+          ],
+          "correct": 2
+        },
+        {
+          "id": "feb-plural-exceptions-11",
+          "moduleId": "feb-plural-exceptions",
+          "skills": [
+            "feb-plural-exceptions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Look at these ___!",
+          "complete": "Look at these feet!",
+          "prompt": "Выбери пропущенное слово или выражение. Одно слово — foot. Выбери форму для нескольких.",
+          "explanation": "Look at these feet! Запомни пары. Child — children, man — men, woman — women, tooth — teeth, foot — feet, mouse — mice.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "foot",
+              "lang": "en"
+            },
+            {
+              "text": "foots",
+              "lang": "en"
+            },
+            {
+              "text": "feet",
+              "lang": "en"
+            }
+          ],
+          "correct": 2
+        },
+        {
+          "id": "feb-plural-exceptions-12",
+          "moduleId": "feb-plural-exceptions",
+          "skills": [
+            "feb-plural-exceptions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Look at these ___!",
+          "complete": "Look at these mice!",
+          "prompt": "Впиши подходящий вариант из списка — mouse, mouses, mice. Одно слово — mouse. Выбери форму для нескольких.",
+          "explanation": "Look at these mice! Запомни пары. Child — children, man — men, woman — women, tooth — teeth, foot — feet, mouse — mice.",
+          "checkOnly": true,
+          "kind": "input",
+          "acceptedText": [
+            "mice"
+          ]
+        },
+        {
+          "id": "feb-plural-exceptions-13",
+          "moduleId": "feb-plural-exceptions",
+          "skills": [
+            "feb-plural-exceptions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "How many ___ can you see?",
+          "complete": "How many children can you see?",
+          "prompt": "Выбери пропущенное слово или выражение. Одно слово — child. Выбери форму для нескольких.",
+          "explanation": "How many children can you see? Запомни пары. Child — children, man — men, woman — women, tooth — teeth, foot — feet, mouse — mice.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "child",
+              "lang": "en"
+            },
+            {
+              "text": "childs",
+              "lang": "en"
+            },
+            {
+              "text": "children",
+              "lang": "en"
+            }
+          ],
+          "correct": 2
+        },
+        {
+          "id": "feb-plural-exceptions-14",
+          "moduleId": "feb-plural-exceptions",
+          "skills": [
+            "feb-plural-exceptions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "How many ___ can you see?",
+          "complete": "How many men can you see?",
+          "prompt": "Выбери пропущенное слово или выражение. Одно слово — man. Выбери форму для нескольких.",
+          "explanation": "How many men can you see? Запомни пары. Child — children, man — men, woman — women, tooth — teeth, foot — feet, mouse — mice.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "man",
+              "lang": "en"
+            },
+            {
+              "text": "mans",
+              "lang": "en"
+            },
+            {
+              "text": "men",
+              "lang": "en"
+            }
+          ],
+          "correct": 2
+        },
+        {
+          "id": "feb-plural-exceptions-15",
+          "moduleId": "feb-plural-exceptions",
+          "skills": [
+            "feb-plural-exceptions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "How many ___ can you see?",
+          "complete": "How many women can you see?",
+          "prompt": "Выбери пропущенное слово или выражение. Одно слово — woman. Выбери форму для нескольких.",
+          "explanation": "How many women can you see? Запомни пары. Child — children, man — men, woman — women, tooth — teeth, foot — feet, mouse — mice.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "woman",
+              "lang": "en"
+            },
+            {
+              "text": "womans",
+              "lang": "en"
+            },
+            {
+              "text": "women",
+              "lang": "en"
+            }
+          ],
+          "correct": 2
+        },
+        {
+          "id": "feb-plural-exceptions-16",
+          "moduleId": "feb-plural-exceptions",
+          "skills": [
+            "feb-plural-exceptions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "How many ___ can you see?",
+          "complete": "How many teeth can you see?",
+          "prompt": "Выбери пропущенное слово или выражение. Одно слово — tooth. Выбери форму для нескольких.",
+          "explanation": "How many teeth can you see? Запомни пары. Child — children, man — men, woman — women, tooth — teeth, foot — feet, mouse — mice.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "tooth",
+              "lang": "en"
+            },
+            {
+              "text": "tooths",
+              "lang": "en"
+            },
+            {
+              "text": "teeth",
+              "lang": "en"
+            }
+          ],
+          "correct": 2
+        },
+        {
+          "id": "feb-plural-exceptions-17",
+          "moduleId": "feb-plural-exceptions",
+          "skills": [
+            "feb-plural-exceptions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "How many ___ can you see?",
+          "complete": "How many feet can you see?",
+          "prompt": "Впиши подходящий вариант из списка — foot, foots, feet. Одно слово — foot. Выбери форму для нескольких.",
+          "explanation": "How many feet can you see? Запомни пары. Child — children, man — men, woman — women, tooth — teeth, foot — feet, mouse — mice.",
+          "checkOnly": true,
+          "kind": "input",
+          "acceptedText": [
+            "feet"
+          ]
+        },
+        {
+          "id": "feb-plural-exceptions-18",
+          "moduleId": "feb-plural-exceptions",
+          "skills": [
+            "feb-plural-exceptions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "How many ___ can you see?",
+          "complete": "How many mice can you see?",
+          "prompt": "Выбери пропущенное слово или выражение. Одно слово — mouse. Выбери форму для нескольких.",
+          "explanation": "How many mice can you see? Запомни пары. Child — children, man — men, woman — women, tooth — teeth, foot — feet, mouse — mice.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "mouse",
+              "lang": "en"
+            },
+            {
+              "text": "mouses",
+              "lang": "en"
+            },
+            {
+              "text": "mice",
+              "lang": "en"
+            }
+          ],
+          "correct": 2
+        }
+      ],
+      "prerequisites": [
+        "feb-can-questions"
+      ]
+    },
+    {
+      "id": "feb-articles",
+      "section": "grammar-by-steps",
+      "month": "Февраль",
+      "title": "Первое знакомство и знакомый предмет",
+      "description": "Февраль · Шаг 7. I see a lion. The lion is big.",
+      "rules": [
+        "Впервые называем один предмет с a или an. Перед гласным звуком берём an. Повторно укажем на тот же предмет с the."
+      ],
+      "examples": [
+        {
+          "en": "I see a lion. The lion is big.",
+          "ru": "Я вижу льва. Этот лев большой."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "feb-articles-01",
+          "moduleId": "feb-articles",
+          "skills": [
+            "feb-articles"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Look! There is ___ cat here.",
+          "complete": "Look! There is a cat here.",
+          "prompt": "Выбери пропущенное слово или выражение. Называем впервые.",
+          "explanation": "Look! There is a cat here. Впервые называем один предмет с a или an. Перед гласным звуком берём an. Повторно укажем на тот же предмет с the.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "a",
+              "lang": "en"
+            },
+            {
+              "text": "an",
+              "lang": "en"
+            },
+            {
+              "text": "the",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "feb-articles-02",
+          "moduleId": "feb-articles",
+          "skills": [
+            "feb-articles"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Look! There is ___ apple here.",
+          "complete": "Look! There is an apple here.",
+          "prompt": "Выбери пропущенное слово или выражение. Называем впервые.",
+          "explanation": "Look! There is an apple here. Впервые называем один предмет с a или an. Перед гласным звуком берём an. Повторно укажем на тот же предмет с the.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "a",
+              "lang": "en"
+            },
+            {
+              "text": "an",
+              "lang": "en"
+            },
+            {
+              "text": "the",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "feb-articles-03",
+          "moduleId": "feb-articles",
+          "skills": [
+            "feb-articles"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "I see a dog. Look at ___ dog!",
+          "complete": "I see a dog. Look at the dog!",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "I see a dog. Look at the dog! Впервые называем один предмет с a или an. Перед гласным звуком берём an. Повторно укажем на тот же предмет с the.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "a",
+              "lang": "en"
+            },
+            {
+              "text": "an",
+              "lang": "en"
+            },
+            {
+              "text": "the",
+              "lang": "en"
+            }
+          ],
+          "correct": 2
+        },
+        {
+          "id": "feb-articles-04",
+          "moduleId": "feb-articles",
+          "skills": [
+            "feb-articles"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Look! There is ___ egg here.",
+          "complete": "Look! There is an egg here.",
+          "prompt": "Впиши подходящий вариант из списка — a, an, the. Называем впервые.",
+          "explanation": "Look! There is an egg here. Впервые называем один предмет с a или an. Перед гласным звуком берём an. Повторно укажем на тот же предмет с the.",
+          "checkOnly": false,
+          "kind": "input",
+          "acceptedText": [
+            "an"
+          ]
+        },
+        {
+          "id": "feb-articles-05",
+          "moduleId": "feb-articles",
+          "skills": [
+            "feb-articles"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Look! There is ___ orange here.",
+          "complete": "Look! There is an orange here.",
+          "prompt": "Выбери пропущенное слово или выражение. Называем впервые.",
+          "explanation": "Look! There is an orange here. Впервые называем один предмет с a или an. Перед гласным звуком берём an. Повторно укажем на тот же предмет с the.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "a",
+              "lang": "en"
+            },
+            {
+              "text": "an",
+              "lang": "en"
+            },
+            {
+              "text": "the",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "feb-articles-06",
+          "moduleId": "feb-articles",
+          "skills": [
+            "feb-articles"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "I see a book. Look at ___ book!",
+          "complete": "I see a book. Look at the book!",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "I see a book. Look at the book! Впервые называем один предмет с a или an. Перед гласным звуком берём an. Повторно укажем на тот же предмет с the.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "a",
+              "lang": "en"
+            },
+            {
+              "text": "an",
+              "lang": "en"
+            },
+            {
+              "text": "the",
+              "lang": "en"
+            }
+          ],
+          "correct": 2
+        },
+        {
+          "id": "feb-articles-07",
+          "moduleId": "feb-articles",
+          "skills": [
+            "feb-articles"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Look! There is ___ elephant here.",
+          "complete": "Look! There is an elephant here.",
+          "prompt": "Впиши подходящий вариант из списка — a, an, the. Называем впервые.",
+          "explanation": "Look! There is an elephant here. Впервые называем один предмет с a или an. Перед гласным звуком берём an. Повторно укажем на тот же предмет с the.",
+          "checkOnly": false,
+          "kind": "input",
+          "acceptedText": [
+            "an"
+          ]
+        },
+        {
+          "id": "feb-articles-08",
+          "moduleId": "feb-articles",
+          "skills": [
+            "feb-articles"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Look! There is ___ kite here.",
+          "complete": "Look! There is a kite here.",
+          "prompt": "Выбери пропущенное слово или выражение. Называем впервые.",
+          "explanation": "Look! There is a kite here. Впервые называем один предмет с a или an. Перед гласным звуком берём an. Повторно укажем на тот же предмет с the.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "a",
+              "lang": "en"
+            },
+            {
+              "text": "an",
+              "lang": "en"
+            },
+            {
+              "text": "the",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        }
+      ],
+      "assessmentTasks": [
+        {
+          "id": "feb-articles-09",
+          "moduleId": "feb-articles",
+          "skills": [
+            "feb-articles"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "I see an owl. Look at ___ owl!",
+          "complete": "I see an owl. Look at the owl!",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "I see an owl. Look at the owl! Впервые называем один предмет с a или an. Перед гласным звуком берём an. Повторно укажем на тот же предмет с the.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "a",
+              "lang": "en"
+            },
+            {
+              "text": "an",
+              "lang": "en"
+            },
+            {
+              "text": "the",
+              "lang": "en"
+            }
+          ],
+          "correct": 2
+        },
+        {
+          "id": "feb-articles-10",
+          "moduleId": "feb-articles",
+          "skills": [
+            "feb-articles"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Look! There is ___ bag here.",
+          "complete": "Look! There is a bag here.",
+          "prompt": "Выбери пропущенное слово или выражение. Называем впервые.",
+          "explanation": "Look! There is a bag here. Впервые называем один предмет с a или an. Перед гласным звуком берём an. Повторно укажем на тот же предмет с the.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "a",
+              "lang": "en"
+            },
+            {
+              "text": "an",
+              "lang": "en"
+            },
+            {
+              "text": "the",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "feb-articles-11",
+          "moduleId": "feb-articles",
+          "skills": [
+            "feb-articles"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Look! There is ___ umbrella here.",
+          "complete": "Look! There is an umbrella here.",
+          "prompt": "Выбери пропущенное слово или выражение. Называем впервые.",
+          "explanation": "Look! There is an umbrella here. Впервые называем один предмет с a или an. Перед гласным звуком берём an. Повторно укажем на тот же предмет с the.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "a",
+              "lang": "en"
+            },
+            {
+              "text": "an",
+              "lang": "en"
+            },
+            {
+              "text": "the",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "feb-articles-12",
+          "moduleId": "feb-articles",
+          "skills": [
+            "feb-articles"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "I see a robot. Look at ___ robot!",
+          "complete": "I see a robot. Look at the robot!",
+          "prompt": "Впиши подходящий вариант из списка — a, an, the. ",
+          "explanation": "I see a robot. Look at the robot! Впервые называем один предмет с a или an. Перед гласным звуком берём an. Повторно укажем на тот же предмет с the.",
+          "checkOnly": true,
+          "kind": "input",
+          "acceptedText": [
+            "the"
+          ]
+        },
+        {
+          "id": "feb-articles-13",
+          "moduleId": "feb-articles",
+          "skills": [
+            "feb-articles"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Look! There is ___ ant here.",
+          "complete": "Look! There is an ant here.",
+          "prompt": "Выбери пропущенное слово или выражение. Называем впервые.",
+          "explanation": "Look! There is an ant here. Впервые называем один предмет с a или an. Перед гласным звуком берём an. Повторно укажем на тот же предмет с the.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "a",
+              "lang": "en"
+            },
+            {
+              "text": "an",
+              "lang": "en"
+            },
+            {
+              "text": "the",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "feb-articles-14",
+          "moduleId": "feb-articles",
+          "skills": [
+            "feb-articles"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Look! There is ___ pencil here.",
+          "complete": "Look! There is a pencil here.",
+          "prompt": "Выбери пропущенное слово или выражение. Называем впервые.",
+          "explanation": "Look! There is a pencil here. Впервые называем один предмет с a или an. Перед гласным звуком берём an. Повторно укажем на тот же предмет с the.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "a",
+              "lang": "en"
+            },
+            {
+              "text": "an",
+              "lang": "en"
+            },
+            {
+              "text": "the",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "feb-articles-15",
+          "moduleId": "feb-articles",
+          "skills": [
+            "feb-articles"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "I see an ice cream. Look at ___ ice cream!",
+          "complete": "I see an ice cream. Look at the ice cream!",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "I see an ice cream. Look at the ice cream! Впервые называем один предмет с a или an. Перед гласным звуком берём an. Повторно укажем на тот же предмет с the.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "a",
+              "lang": "en"
+            },
+            {
+              "text": "an",
+              "lang": "en"
+            },
+            {
+              "text": "the",
+              "lang": "en"
+            }
+          ],
+          "correct": 2
+        },
+        {
+          "id": "feb-articles-16",
+          "moduleId": "feb-articles",
+          "skills": [
+            "feb-articles"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Look! There is ___ hat here.",
+          "complete": "Look! There is a hat here.",
+          "prompt": "Выбери пропущенное слово или выражение. Называем впервые.",
+          "explanation": "Look! There is a hat here. Впервые называем один предмет с a или an. Перед гласным звуком берём an. Повторно укажем на тот же предмет с the.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "a",
+              "lang": "en"
+            },
+            {
+              "text": "an",
+              "lang": "en"
+            },
+            {
+              "text": "the",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "feb-articles-17",
+          "moduleId": "feb-articles",
+          "skills": [
+            "feb-articles"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Look! There is ___ eye here.",
+          "complete": "Look! There is an eye here.",
+          "prompt": "Впиши подходящий вариант из списка — a, an, the. Называем впервые.",
+          "explanation": "Look! There is an eye here. Впервые называем один предмет с a или an. Перед гласным звуком берём an. Повторно укажем на тот же предмет с the.",
+          "checkOnly": true,
+          "kind": "input",
+          "acceptedText": [
+            "an"
+          ]
+        },
+        {
+          "id": "feb-articles-18",
+          "moduleId": "feb-articles",
+          "skills": [
+            "feb-articles"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "I see a ball. Look at ___ ball!",
+          "complete": "I see a ball. Look at the ball!",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "I see a ball. Look at the ball! Впервые называем один предмет с a или an. Перед гласным звуком берём an. Повторно укажем на тот же предмет с the.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "a",
+              "lang": "en"
+            },
+            {
+              "text": "an",
+              "lang": "en"
+            },
+            {
+              "text": "the",
+              "lang": "en"
+            }
+          ],
+          "correct": 2
+        }
+      ],
+      "prerequisites": [
+        "feb-plural-exceptions"
+      ]
+    },
+    {
+      "id": "mar-present-i-they",
+      "section": "grammar-by-steps",
+      "month": "Март",
+      "title": "Что мы делаем обычно?",
+      "description": "Март · Шаг 8. They play football.",
+      "rules": [
+        "С I, you, we, they и несколькими героями используй глагол без окончания s."
+      ],
+      "examples": [
+        {
+          "en": "They play football.",
+          "ru": "Они играют в футбол."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "mar-present-i-they-01",
+          "moduleId": "mar-present-i-they",
+          "skills": [
+            "mar-present-i-they"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "I ___ tennis.",
+          "complete": "I play tennis.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "I play tennis. С I, you, we, they и несколькими героями используй глагол без окончания s.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "play",
+              "lang": "en"
+            },
+            {
+              "text": "plays",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "mar-present-i-they-02",
+          "moduleId": "mar-present-i-they",
+          "skills": [
+            "mar-present-i-they"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "They ___ books.",
+          "complete": "They read books.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "They read books. С I, you, we, they и несколькими героями используй глагол без окончания s.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "read",
+              "lang": "en"
+            },
+            {
+              "text": "reads",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "mar-present-i-they-03",
+          "moduleId": "mar-present-i-they",
+          "skills": [
+            "mar-present-i-they"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "We ___ apples.",
+          "complete": "We like apples.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "We like apples. С I, you, we, they и несколькими героями используй глагол без окончания s.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "like",
+              "lang": "en"
+            },
+            {
+              "text": "likes",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "mar-present-i-they-04",
+          "moduleId": "mar-present-i-they",
+          "skills": [
+            "mar-present-i-they"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "You ___ soup.",
+          "complete": "You eat soup.",
+          "prompt": "Впиши подходящий вариант из списка — eat, eats. ",
+          "explanation": "You eat soup. С I, you, we, they и несколькими героями используй глагол без окончания s.",
+          "checkOnly": false,
+          "kind": "input",
+          "acceptedText": [
+            "eat"
+          ]
+        },
+        {
+          "id": "mar-present-i-they-05",
+          "moduleId": "mar-present-i-they",
+          "skills": [
+            "mar-present-i-they"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "My friends ___ milk.",
+          "complete": "My friends drink milk.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "My friends drink milk. С I, you, we, they и несколькими героями используй глагол без окончания s.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "drink",
+              "lang": "en"
+            },
+            {
+              "text": "drinks",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "mar-present-i-they-06",
+          "moduleId": "mar-present-i-they",
+          "skills": [
+            "mar-present-i-they"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Lily and Max ___ Grandma.",
+          "complete": "Lily and Max visit Grandma.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Lily and Max visit Grandma. С I, you, we, they и несколькими героями используй глагол без окончания s.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "visit",
+              "lang": "en"
+            },
+            {
+              "text": "visits",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "mar-present-i-they-07",
+          "moduleId": "mar-present-i-they",
+          "skills": [
+            "mar-present-i-they"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "I ___ cats.",
+          "complete": "I draw cats.",
+          "prompt": "Впиши подходящий вариант из списка — draw, draws. ",
+          "explanation": "I draw cats. С I, you, we, they и несколькими героями используй глагол без окончания s.",
+          "checkOnly": false,
+          "kind": "input",
+          "acceptedText": [
+            "draw"
+          ]
+        },
+        {
+          "id": "mar-present-i-they-08",
+          "moduleId": "mar-present-i-they",
+          "skills": [
+            "mar-present-i-they"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "They ___ songs.",
+          "complete": "They sing songs.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "They sing songs. С I, you, we, they и несколькими героями используй глагол без окончания s.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "sing",
+              "lang": "en"
+            },
+            {
+              "text": "sings",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        }
+      ],
+      "assessmentTasks": [
+        {
+          "id": "mar-present-i-they-09",
+          "moduleId": "mar-present-i-they",
+          "skills": [
+            "mar-present-i-they"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "We ___ music.",
+          "complete": "We love music.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "We love music. С I, you, we, they и несколькими героями используй глагол без окончания s.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "love",
+              "lang": "en"
+            },
+            {
+              "text": "loves",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "mar-present-i-they-10",
+          "moduleId": "mar-present-i-they",
+          "skills": [
+            "mar-present-i-they"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "You ___ bikes.",
+          "complete": "You ride bikes.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "You ride bikes. С I, you, we, they и несколькими героями используй глагол без окончания s.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "ride",
+              "lang": "en"
+            },
+            {
+              "text": "rides",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "mar-present-i-they-11",
+          "moduleId": "mar-present-i-they",
+          "skills": [
+            "mar-present-i-they"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "My friends ___ Dad.",
+          "complete": "My friends help Dad.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "My friends help Dad. С I, you, we, they и несколькими героями используй глагол без окончания s.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "help",
+              "lang": "en"
+            },
+            {
+              "text": "helps",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "mar-present-i-they-12",
+          "moduleId": "mar-present-i-they",
+          "skills": [
+            "mar-present-i-they"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Lily and Max ___ TV.",
+          "complete": "Lily and Max watch TV.",
+          "prompt": "Впиши подходящий вариант из списка — watch, watches. ",
+          "explanation": "Lily and Max watch TV. С I, you, we, they и несколькими героями используй глагол без окончания s.",
+          "checkOnly": true,
+          "kind": "input",
+          "acceptedText": [
+            "watch"
+          ]
+        },
+        {
+          "id": "mar-present-i-they-13",
+          "moduleId": "mar-present-i-they",
+          "skills": [
+            "mar-present-i-they"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "I ___ the dog.",
+          "complete": "I feed the dog.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "I feed the dog. С I, you, we, they и несколькими героями используй глагол без окончания s.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "feed",
+              "lang": "en"
+            },
+            {
+              "text": "feeds",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "mar-present-i-they-14",
+          "moduleId": "mar-present-i-they",
+          "skills": [
+            "mar-present-i-they"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "They ___ to school.",
+          "complete": "They walk to school.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "They walk to school. С I, you, we, they и несколькими героями используй глагол без окончания s.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "walk",
+              "lang": "en"
+            },
+            {
+              "text": "walks",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "mar-present-i-they-15",
+          "moduleId": "mar-present-i-they",
+          "skills": [
+            "mar-present-i-they"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "We ___ cakes.",
+          "complete": "We make cakes.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "We make cakes. С I, you, we, they и несколькими героями используй глагол без окончания s.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "make",
+              "lang": "en"
+            },
+            {
+              "text": "makes",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "mar-present-i-they-16",
+          "moduleId": "mar-present-i-they",
+          "skills": [
+            "mar-present-i-they"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "You ___ the dishes.",
+          "complete": "You wash the dishes.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "You wash the dishes. С I, you, we, they и несколькими героями используй глагол без окончания s.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "wash",
+              "lang": "en"
+            },
+            {
+              "text": "washes",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "mar-present-i-they-17",
+          "moduleId": "mar-present-i-they",
+          "skills": [
+            "mar-present-i-they"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "My friends ___ the room.",
+          "complete": "My friends clean the room.",
+          "prompt": "Впиши подходящий вариант из списка — clean, cleans. ",
+          "explanation": "My friends clean the room. С I, you, we, they и несколькими героями используй глагол без окончания s.",
+          "checkOnly": true,
+          "kind": "input",
+          "acceptedText": [
+            "clean"
+          ]
+        },
+        {
+          "id": "mar-present-i-they-18",
+          "moduleId": "mar-present-i-they",
+          "skills": [
+            "mar-present-i-they"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Lily and Max ___ chess.",
+          "complete": "Lily and Max play chess.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Lily and Max play chess. С I, you, we, they и несколькими героями используй глагол без окончания s.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "play",
+              "lang": "en"
+            },
+            {
+              "text": "plays",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        }
+      ],
+      "prerequisites": [
+        "feb-articles"
+      ]
+    },
+    {
+      "id": "mar-he-she-likes",
+      "section": "grammar-by-steps",
+      "month": "Март",
+      "title": "Что любит Лили?",
+      "description": "Март · Шаг 9. She likes music. They like books.",
+      "rules": [
+        "Для he, she, it и одного героя обычно добавляем s. После ch и sh добавляем es. У нескольких героев окончания нет."
+      ],
+      "examples": [
+        {
+          "en": "She likes music. They like books.",
+          "ru": "Она любит музыку. Они любят книги."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "mar-he-she-likes-01",
+          "moduleId": "mar-he-she-likes",
+          "skills": [
+            "mar-he-she-likes"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "He ___ tennis.",
+          "complete": "He plays tennis.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "He plays tennis. Для he, she, it и одного героя обычно добавляем s. После ch и sh добавляем es. У нескольких героев окончания нет.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "play",
+              "lang": "en"
+            },
+            {
+              "text": "plays",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "mar-he-she-likes-02",
+          "moduleId": "mar-he-she-likes",
+          "skills": [
+            "mar-he-she-likes"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "She ___ books.",
+          "complete": "She reads books.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "She reads books. Для he, she, it и одного героя обычно добавляем s. После ch и sh добавляем es. У нескольких героев окончания нет.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "read",
+              "lang": "en"
+            },
+            {
+              "text": "reads",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "mar-he-she-likes-03",
+          "moduleId": "mar-he-she-likes",
+          "skills": [
+            "mar-he-she-likes"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Mum ___ apples.",
+          "complete": "Mum likes apples.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Mum likes apples. Для he, she, it и одного героя обычно добавляем s. После ch и sh добавляем es. У нескольких героев окончания нет.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "like",
+              "lang": "en"
+            },
+            {
+              "text": "likes",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "mar-he-she-likes-04",
+          "moduleId": "mar-he-she-likes",
+          "skills": [
+            "mar-he-she-likes"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Lily and Max ___ soup.",
+          "complete": "Lily and Max eat soup.",
+          "prompt": "Впиши подходящий вариант из списка — eat, eats. ",
+          "explanation": "Lily and Max eat soup. Для he, she, it и одного героя обычно добавляем s. После ch и sh добавляем es. У нескольких героев окончания нет.",
+          "checkOnly": false,
+          "kind": "input",
+          "acceptedText": [
+            "eat"
+          ]
+        },
+        {
+          "id": "mar-he-she-likes-05",
+          "moduleId": "mar-he-she-likes",
+          "skills": [
+            "mar-he-she-likes"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Lily ___ milk.",
+          "complete": "Lily drinks milk.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Lily drinks milk. Для he, she, it и одного героя обычно добавляем s. После ch и sh добавляем es. У нескольких героев окончания нет.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "drink",
+              "lang": "en"
+            },
+            {
+              "text": "drinks",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "mar-he-she-likes-06",
+          "moduleId": "mar-he-she-likes",
+          "skills": [
+            "mar-he-she-likes"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Dad ___ Grandma.",
+          "complete": "Dad visits Grandma.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Dad visits Grandma. Для he, she, it и одного героя обычно добавляем s. После ch и sh добавляем es. У нескольких героев окончания нет.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "visit",
+              "lang": "en"
+            },
+            {
+              "text": "visits",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "mar-he-she-likes-07",
+          "moduleId": "mar-he-she-likes",
+          "skills": [
+            "mar-he-she-likes"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "He ___ cats.",
+          "complete": "He draws cats.",
+          "prompt": "Впиши подходящий вариант из списка — draw, draws. ",
+          "explanation": "He draws cats. Для he, she, it и одного героя обычно добавляем s. После ch и sh добавляем es. У нескольких героев окончания нет.",
+          "checkOnly": false,
+          "kind": "input",
+          "acceptedText": [
+            "draws"
+          ]
+        },
+        {
+          "id": "mar-he-she-likes-08",
+          "moduleId": "mar-he-she-likes",
+          "skills": [
+            "mar-he-she-likes"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "You ___ songs.",
+          "complete": "You sing songs.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "You sing songs. Для he, she, it и одного героя обычно добавляем s. После ch и sh добавляем es. У нескольких героев окончания нет.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "sing",
+              "lang": "en"
+            },
+            {
+              "text": "sings",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        }
+      ],
+      "assessmentTasks": [
+        {
+          "id": "mar-he-she-likes-09",
+          "moduleId": "mar-he-she-likes",
+          "skills": [
+            "mar-he-she-likes"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Mum ___ music.",
+          "complete": "Mum loves music.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Mum loves music. Для he, she, it и одного героя обычно добавляем s. После ch и sh добавляем es. У нескольких героев окончания нет.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "love",
+              "lang": "en"
+            },
+            {
+              "text": "loves",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "mar-he-she-likes-10",
+          "moduleId": "mar-he-she-likes",
+          "skills": [
+            "mar-he-she-likes"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "My friend ___ bikes.",
+          "complete": "My friend rides bikes.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "My friend rides bikes. Для he, she, it и одного героя обычно добавляем s. После ch и sh добавляем es. У нескольких героев окончания нет.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "ride",
+              "lang": "en"
+            },
+            {
+              "text": "rides",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "mar-he-she-likes-11",
+          "moduleId": "mar-he-she-likes",
+          "skills": [
+            "mar-he-she-likes"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Lily ___ Dad.",
+          "complete": "Lily helps Dad.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Lily helps Dad. Для he, she, it и одного героя обычно добавляем s. После ch и sh добавляем es. У нескольких героев окончания нет.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "help",
+              "lang": "en"
+            },
+            {
+              "text": "helps",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "mar-he-she-likes-12",
+          "moduleId": "mar-he-she-likes",
+          "skills": [
+            "mar-he-she-likes"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "They ___ TV.",
+          "complete": "They watch TV.",
+          "prompt": "Впиши подходящий вариант из списка — watch, watches. ",
+          "explanation": "They watch TV. Для he, she, it и одного героя обычно добавляем s. После ch и sh добавляем es. У нескольких героев окончания нет.",
+          "checkOnly": true,
+          "kind": "input",
+          "acceptedText": [
+            "watch"
+          ]
+        },
+        {
+          "id": "mar-he-she-likes-13",
+          "moduleId": "mar-he-she-likes",
+          "skills": [
+            "mar-he-she-likes"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "He ___ the dog.",
+          "complete": "He feeds the dog.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "He feeds the dog. Для he, she, it и одного героя обычно добавляем s. После ch и sh добавляем es. У нескольких героев окончания нет.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "feed",
+              "lang": "en"
+            },
+            {
+              "text": "feeds",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "mar-he-she-likes-14",
+          "moduleId": "mar-he-she-likes",
+          "skills": [
+            "mar-he-she-likes"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "She ___ to school.",
+          "complete": "She walks to school.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "She walks to school. Для he, she, it и одного героя обычно добавляем s. После ch и sh добавляем es. У нескольких героев окончания нет.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "walk",
+              "lang": "en"
+            },
+            {
+              "text": "walks",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "mar-he-she-likes-15",
+          "moduleId": "mar-he-she-likes",
+          "skills": [
+            "mar-he-she-likes"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Mum ___ cakes.",
+          "complete": "Mum makes cakes.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Mum makes cakes. Для he, she, it и одного героя обычно добавляем s. После ch и sh добавляем es. У нескольких героев окончания нет.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "make",
+              "lang": "en"
+            },
+            {
+              "text": "makes",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "mar-he-she-likes-16",
+          "moduleId": "mar-he-she-likes",
+          "skills": [
+            "mar-he-she-likes"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Lily and Max ___ the dishes.",
+          "complete": "Lily and Max wash the dishes.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Lily and Max wash the dishes. Для he, she, it и одного героя обычно добавляем s. После ch и sh добавляем es. У нескольких героев окончания нет.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "wash",
+              "lang": "en"
+            },
+            {
+              "text": "washes",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "mar-he-she-likes-17",
+          "moduleId": "mar-he-she-likes",
+          "skills": [
+            "mar-he-she-likes"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Lily ___ the room.",
+          "complete": "Lily cleans the room.",
+          "prompt": "Впиши подходящий вариант из списка — clean, cleans. ",
+          "explanation": "Lily cleans the room. Для he, she, it и одного героя обычно добавляем s. После ch и sh добавляем es. У нескольких героев окончания нет.",
+          "checkOnly": true,
+          "kind": "input",
+          "acceptedText": [
+            "cleans"
+          ]
+        },
+        {
+          "id": "mar-he-she-likes-18",
+          "moduleId": "mar-he-she-likes",
+          "skills": [
+            "mar-he-she-likes"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Dad ___ chess.",
+          "complete": "Dad plays chess.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Dad plays chess. Для he, she, it и одного героя обычно добавляем s. После ch и sh добавляем es. У нескольких героев окончания нет.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "play",
+              "lang": "en"
+            },
+            {
+              "text": "plays",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        }
+      ],
+      "prerequisites": [
+        "mar-present-i-they"
+      ]
+    },
+    {
+      "id": "mar-dont-doesnt",
+      "section": "grammar-by-steps",
+      "month": "Март",
+      "title": "Говорим «не делаю»",
+      "description": "Март · Шаг 10. He doesn't like tea.",
+      "rules": [
+        "С he, she, it и одним героем ставим doesn't. С I, you, we, they — don't. После них глагол без s."
+      ],
+      "examples": [
+        {
+          "en": "He doesn't like tea.",
+          "ru": "Он не любит чай."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "mar-dont-doesnt-01",
+          "moduleId": "mar-dont-doesnt",
+          "skills": [
+            "mar-dont-doesnt"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "I ___ play tennis.",
+          "complete": "I don't play tennis.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "I don't play tennis. С he, she, it и одним героем ставим doesn't. С I, you, we, they — don't. После них глагол без s.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "don't",
+              "lang": "en"
+            },
+            {
+              "text": "doesn't",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "mar-dont-doesnt-02",
+          "moduleId": "mar-dont-doesnt",
+          "skills": [
+            "mar-dont-doesnt"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "We ___ read books.",
+          "complete": "We don't read books.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "We don't read books. С he, she, it и одним героем ставим doesn't. С I, you, we, they — don't. После них глагол без s.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "don't",
+              "lang": "en"
+            },
+            {
+              "text": "doesn't",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "mar-dont-doesnt-03",
+          "moduleId": "mar-dont-doesnt",
+          "skills": [
+            "mar-dont-doesnt"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "He ___ like apples.",
+          "complete": "He doesn't like apples.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "He doesn't like apples. С he, she, it и одним героем ставим doesn't. С I, you, we, they — don't. После них глагол без s.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "don't",
+              "lang": "en"
+            },
+            {
+              "text": "doesn't",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "mar-dont-doesnt-04",
+          "moduleId": "mar-dont-doesnt",
+          "skills": [
+            "mar-dont-doesnt"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "She ___ eat soup.",
+          "complete": "She doesn't eat soup.",
+          "prompt": "Впиши подходящий вариант из списка — don't, doesn't. ",
+          "explanation": "She doesn't eat soup. С he, she, it и одним героем ставим doesn't. С I, you, we, they — don't. После них глагол без s.",
+          "checkOnly": false,
+          "kind": "input",
+          "acceptedText": [
+            "doesn't"
+          ]
+        },
+        {
+          "id": "mar-dont-doesnt-05",
+          "moduleId": "mar-dont-doesnt",
+          "skills": [
+            "mar-dont-doesnt"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "You ___ drink milk.",
+          "complete": "You don't drink milk.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "You don't drink milk. С he, she, it и одним героем ставим doesn't. С I, you, we, they — don't. После них глагол без s.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "don't",
+              "lang": "en"
+            },
+            {
+              "text": "doesn't",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "mar-dont-doesnt-06",
+          "moduleId": "mar-dont-doesnt",
+          "skills": [
+            "mar-dont-doesnt"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "They ___ visit Grandma.",
+          "complete": "They don't visit Grandma.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "They don't visit Grandma. С he, she, it и одним героем ставим doesn't. С I, you, we, they — don't. После них глагол без s.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "don't",
+              "lang": "en"
+            },
+            {
+              "text": "doesn't",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "mar-dont-doesnt-07",
+          "moduleId": "mar-dont-doesnt",
+          "skills": [
+            "mar-dont-doesnt"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "My brother ___ draw cats.",
+          "complete": "My brother doesn't draw cats.",
+          "prompt": "Впиши подходящий вариант из списка — don't, doesn't. ",
+          "explanation": "My brother doesn't draw cats. С he, she, it и одним героем ставим doesn't. С I, you, we, they — don't. После них глагол без s.",
+          "checkOnly": false,
+          "kind": "input",
+          "acceptedText": [
+            "doesn't"
+          ]
+        },
+        {
+          "id": "mar-dont-doesnt-08",
+          "moduleId": "mar-dont-doesnt",
+          "skills": [
+            "mar-dont-doesnt"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "The girls ___ sing songs.",
+          "complete": "The girls don't sing songs.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "The girls don't sing songs. С he, she, it и одним героем ставим doesn't. С I, you, we, they — don't. После них глагол без s.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "don't",
+              "lang": "en"
+            },
+            {
+              "text": "doesn't",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        }
+      ],
+      "assessmentTasks": [
+        {
+          "id": "mar-dont-doesnt-09",
+          "moduleId": "mar-dont-doesnt",
+          "skills": [
+            "mar-dont-doesnt"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Mum ___ love music.",
+          "complete": "Mum doesn't love music.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Mum doesn't love music. С he, she, it и одним героем ставим doesn't. С I, you, we, they — don't. После них глагол без s.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "don't",
+              "lang": "en"
+            },
+            {
+              "text": "doesn't",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "mar-dont-doesnt-10",
+          "moduleId": "mar-dont-doesnt",
+          "skills": [
+            "mar-dont-doesnt"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Tom and I ___ ride bikes.",
+          "complete": "Tom and I don't ride bikes.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Tom and I don't ride bikes. С he, she, it и одним героем ставим doesn't. С I, you, we, they — don't. После них глагол без s.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "don't",
+              "lang": "en"
+            },
+            {
+              "text": "doesn't",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "mar-dont-doesnt-11",
+          "moduleId": "mar-dont-doesnt",
+          "skills": [
+            "mar-dont-doesnt"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Lily ___ help Dad.",
+          "complete": "Lily doesn't help Dad.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Lily doesn't help Dad. С he, she, it и одним героем ставим doesn't. С I, you, we, they — don't. После них глагол без s.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "don't",
+              "lang": "en"
+            },
+            {
+              "text": "doesn't",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "mar-dont-doesnt-12",
+          "moduleId": "mar-dont-doesnt",
+          "skills": [
+            "mar-dont-doesnt"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "The boys ___ watch TV.",
+          "complete": "The boys don't watch TV.",
+          "prompt": "Впиши подходящий вариант из списка — don't, doesn't. ",
+          "explanation": "The boys don't watch TV. С he, she, it и одним героем ставим doesn't. С I, you, we, they — don't. После них глагол без s.",
+          "checkOnly": true,
+          "kind": "input",
+          "acceptedText": [
+            "don't"
+          ]
+        },
+        {
+          "id": "mar-dont-doesnt-13",
+          "moduleId": "mar-dont-doesnt",
+          "skills": [
+            "mar-dont-doesnt"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Ben ___ feed the dog.",
+          "complete": "Ben doesn't feed the dog.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Ben doesn't feed the dog. С he, she, it и одним героем ставим doesn't. С I, you, we, they — don't. После них глагол без s.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "don't",
+              "lang": "en"
+            },
+            {
+              "text": "doesn't",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "mar-dont-doesnt-14",
+          "moduleId": "mar-dont-doesnt",
+          "skills": [
+            "mar-dont-doesnt"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "You ___ walk to school.",
+          "complete": "You don't walk to school.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "You don't walk to school. С he, she, it и одним героем ставим doesn't. С I, you, we, they — don't. После них глагол без s.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "don't",
+              "lang": "en"
+            },
+            {
+              "text": "doesn't",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "mar-dont-doesnt-15",
+          "moduleId": "mar-dont-doesnt",
+          "skills": [
+            "mar-dont-doesnt"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "My friends ___ make cakes.",
+          "complete": "My friends don't make cakes.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "My friends don't make cakes. С he, she, it и одним героем ставим doesn't. С I, you, we, they — don't. После них глагол без s.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "don't",
+              "lang": "en"
+            },
+            {
+              "text": "doesn't",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "mar-dont-doesnt-16",
+          "moduleId": "mar-dont-doesnt",
+          "skills": [
+            "mar-dont-doesnt"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Dad ___ wash the dishes.",
+          "complete": "Dad doesn't wash the dishes.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Dad doesn't wash the dishes. С he, she, it и одним героем ставим doesn't. С I, you, we, they — don't. После них глагол без s.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "don't",
+              "lang": "en"
+            },
+            {
+              "text": "doesn't",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "mar-dont-doesnt-17",
+          "moduleId": "mar-dont-doesnt",
+          "skills": [
+            "mar-dont-doesnt"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "We ___ clean the room.",
+          "complete": "We don't clean the room.",
+          "prompt": "Впиши подходящий вариант из списка — don't, doesn't. ",
+          "explanation": "We don't clean the room. С he, she, it и одним героем ставим doesn't. С I, you, we, they — don't. После них глагол без s.",
+          "checkOnly": true,
+          "kind": "input",
+          "acceptedText": [
+            "don't"
+          ]
+        },
+        {
+          "id": "mar-dont-doesnt-18",
+          "moduleId": "mar-dont-doesnt",
+          "skills": [
+            "mar-dont-doesnt"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "She ___ play chess.",
+          "complete": "She doesn't play chess.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "She doesn't play chess. С he, she, it и одним героем ставим doesn't. С I, you, we, they — don't. После них глагол без s.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "don't",
+              "lang": "en"
+            },
+            {
+              "text": "doesn't",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        }
+      ],
+      "prerequisites": [
+        "mar-he-she-likes"
+      ]
+    },
+    {
+      "id": "mar-do-questions",
+      "section": "grammar-by-steps",
+      "month": "Март",
+      "title": "Вопросы о привычках",
+      "description": "Март · Шаг 11. Does he play chess?",
+      "rules": [
+        "Начни с Does для he, she, it или одного героя. Для I, you, we, they возьми Do. После героя глагол без s."
+      ],
+      "examples": [
+        {
+          "en": "Does he play chess?",
+          "ru": "Он играет в шахматы?"
+        }
+      ],
+      "tasks": [
+        {
+          "id": "mar-do-questions-01",
+          "moduleId": "mar-do-questions",
+          "skills": [
+            "mar-do-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ I play chess?",
+          "complete": "Do I play chess?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Do I play chess? Начни с Does для he, she, it или одного героя. Для I, you, we, they возьми Do. После героя глагол без s.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Do",
+              "lang": "en"
+            },
+            {
+              "text": "Does",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "mar-do-questions-02",
+          "moduleId": "mar-do-questions",
+          "skills": [
+            "mar-do-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ we clean the room?",
+          "complete": "Do we clean the room?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Do we clean the room? Начни с Does для he, she, it или одного героя. Для I, you, we, they возьми Do. После героя глагол без s.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Do",
+              "lang": "en"
+            },
+            {
+              "text": "Does",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "mar-do-questions-03",
+          "moduleId": "mar-do-questions",
+          "skills": [
+            "mar-do-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ he wash the dishes?",
+          "complete": "Does he wash the dishes?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Does he wash the dishes? Начни с Does для he, she, it или одного героя. Для I, you, we, they возьми Do. После героя глагол без s.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Do",
+              "lang": "en"
+            },
+            {
+              "text": "Does",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "mar-do-questions-04",
+          "moduleId": "mar-do-questions",
+          "skills": [
+            "mar-do-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ she make cakes?",
+          "complete": "Does she make cakes?",
+          "prompt": "Впиши подходящий вариант из списка — Do, Does. ",
+          "explanation": "Does she make cakes? Начни с Does для he, she, it или одного героя. Для I, you, we, they возьми Do. После героя глагол без s.",
+          "checkOnly": false,
+          "kind": "input",
+          "acceptedText": [
+            "Does"
+          ]
+        },
+        {
+          "id": "mar-do-questions-05",
+          "moduleId": "mar-do-questions",
+          "skills": [
+            "mar-do-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ you walk to school?",
+          "complete": "Do you walk to school?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Do you walk to school? Начни с Does для he, she, it или одного героя. Для I, you, we, they возьми Do. После героя глагол без s.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Do",
+              "lang": "en"
+            },
+            {
+              "text": "Does",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "mar-do-questions-06",
+          "moduleId": "mar-do-questions",
+          "skills": [
+            "mar-do-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ they feed the dog?",
+          "complete": "Do they feed the dog?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Do they feed the dog? Начни с Does для he, she, it или одного героя. Для I, you, we, they возьми Do. После героя глагол без s.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Do",
+              "lang": "en"
+            },
+            {
+              "text": "Does",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "mar-do-questions-07",
+          "moduleId": "mar-do-questions",
+          "skills": [
+            "mar-do-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ my brother watch TV?",
+          "complete": "Does my brother watch TV?",
+          "prompt": "Впиши подходящий вариант из списка — Do, Does. ",
+          "explanation": "Does my brother watch TV? Начни с Does для he, she, it или одного героя. Для I, you, we, they возьми Do. После героя глагол без s.",
+          "checkOnly": false,
+          "kind": "input",
+          "acceptedText": [
+            "Does"
+          ]
+        },
+        {
+          "id": "mar-do-questions-08",
+          "moduleId": "mar-do-questions",
+          "skills": [
+            "mar-do-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ the girls help Dad?",
+          "complete": "Do the girls help Dad?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Do the girls help Dad? Начни с Does для he, she, it или одного героя. Для I, you, we, they возьми Do. После героя глагол без s.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Do",
+              "lang": "en"
+            },
+            {
+              "text": "Does",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        }
+      ],
+      "assessmentTasks": [
+        {
+          "id": "mar-do-questions-09",
+          "moduleId": "mar-do-questions",
+          "skills": [
+            "mar-do-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ Mum ride bikes?",
+          "complete": "Does Mum ride bikes?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Does Mum ride bikes? Начни с Does для he, she, it или одного героя. Для I, you, we, they возьми Do. После героя глагол без s.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Do",
+              "lang": "en"
+            },
+            {
+              "text": "Does",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "mar-do-questions-10",
+          "moduleId": "mar-do-questions",
+          "skills": [
+            "mar-do-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ Tom and I love music?",
+          "complete": "Do Tom and I love music?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Do Tom and I love music? Начни с Does для he, she, it или одного героя. Для I, you, we, they возьми Do. После героя глагол без s.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Do",
+              "lang": "en"
+            },
+            {
+              "text": "Does",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "mar-do-questions-11",
+          "moduleId": "mar-do-questions",
+          "skills": [
+            "mar-do-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ Lily sing songs?",
+          "complete": "Does Lily sing songs?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Does Lily sing songs? Начни с Does для he, she, it или одного героя. Для I, you, we, they возьми Do. После героя глагол без s.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Do",
+              "lang": "en"
+            },
+            {
+              "text": "Does",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "mar-do-questions-12",
+          "moduleId": "mar-do-questions",
+          "skills": [
+            "mar-do-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ the boys draw cats?",
+          "complete": "Do the boys draw cats?",
+          "prompt": "Впиши подходящий вариант из списка — Do, Does. ",
+          "explanation": "Do the boys draw cats? Начни с Does для he, she, it или одного героя. Для I, you, we, they возьми Do. После героя глагол без s.",
+          "checkOnly": true,
+          "kind": "input",
+          "acceptedText": [
+            "Do"
+          ]
+        },
+        {
+          "id": "mar-do-questions-13",
+          "moduleId": "mar-do-questions",
+          "skills": [
+            "mar-do-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ Ben visit Grandma?",
+          "complete": "Does Ben visit Grandma?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Does Ben visit Grandma? Начни с Does для he, she, it или одного героя. Для I, you, we, they возьми Do. После героя глагол без s.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Do",
+              "lang": "en"
+            },
+            {
+              "text": "Does",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "mar-do-questions-14",
+          "moduleId": "mar-do-questions",
+          "skills": [
+            "mar-do-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ you drink milk?",
+          "complete": "Do you drink milk?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Do you drink milk? Начни с Does для he, she, it или одного героя. Для I, you, we, they возьми Do. После героя глагол без s.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Do",
+              "lang": "en"
+            },
+            {
+              "text": "Does",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "mar-do-questions-15",
+          "moduleId": "mar-do-questions",
+          "skills": [
+            "mar-do-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ my friends eat soup?",
+          "complete": "Do my friends eat soup?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Do my friends eat soup? Начни с Does для he, she, it или одного героя. Для I, you, we, they возьми Do. После героя глагол без s.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Do",
+              "lang": "en"
+            },
+            {
+              "text": "Does",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "mar-do-questions-16",
+          "moduleId": "mar-do-questions",
+          "skills": [
+            "mar-do-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ Dad like apples?",
+          "complete": "Does Dad like apples?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Does Dad like apples? Начни с Does для he, she, it или одного героя. Для I, you, we, they возьми Do. После героя глагол без s.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Do",
+              "lang": "en"
+            },
+            {
+              "text": "Does",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "mar-do-questions-17",
+          "moduleId": "mar-do-questions",
+          "skills": [
+            "mar-do-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ we read books?",
+          "complete": "Do we read books?",
+          "prompt": "Впиши подходящий вариант из списка — Do, Does. ",
+          "explanation": "Do we read books? Начни с Does для he, she, it или одного героя. Для I, you, we, they возьми Do. После героя глагол без s.",
+          "checkOnly": true,
+          "kind": "input",
+          "acceptedText": [
+            "Do"
+          ]
+        },
+        {
+          "id": "mar-do-questions-18",
+          "moduleId": "mar-do-questions",
+          "skills": [
+            "mar-do-questions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ she play tennis?",
+          "complete": "Does she play tennis?",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Does she play tennis? Начни с Does для he, she, it или одного героя. Для I, you, we, they возьми Do. После героя глагол без s.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "Do",
+              "lang": "en"
+            },
+            {
+              "text": "Does",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        }
+      ],
+      "prerequisites": [
+        "mar-dont-doesnt"
+      ]
+    },
+    {
+      "id": "apr-prepositions",
+      "section": "grammar-by-steps",
+      "month": "Апрель",
+      "title": "Где лежат вещи?",
+      "description": "Апрель · Шаг 12. The toy is on the bed.",
+      "rules": [
+        "In — внутри, on — на поверхности, under — под, next to — рядом с предметом."
+      ],
+      "examples": [
+        {
+          "en": "The toy is on the bed.",
+          "ru": "Игрушка на кровати."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "apr-prepositions-01",
+          "moduleId": "apr-prepositions",
+          "skills": [
+            "apr-prepositions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "The ball is ___ the box.",
+          "complete": "The ball is in the box.",
+          "prompt": "Выбери пропущенное слово или выражение. Переведи Мяч в коробке.",
+          "explanation": "The ball is in the box. In — внутри, on — на поверхности, under — под, next to — рядом с предметом.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "in",
+              "lang": "en"
+            },
+            {
+              "text": "on",
+              "lang": "en"
+            },
+            {
+              "text": "under",
+              "lang": "en"
+            },
+            {
+              "text": "next to",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "apr-prepositions-02",
+          "moduleId": "apr-prepositions",
+          "skills": [
+            "apr-prepositions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "",
+          "complete": "The pen is on the desk.",
+          "prompt": "Собери фразу.",
+          "explanation": "The pen is on the desk. In — внутри, on — на поверхности, under — под, next to — рядом с предметом.",
+          "checkOnly": false,
+          "kind": "build",
+          "ru": "Ручка на столе.",
+          "tokens": [
+            "The",
+            "pen",
+            "is",
+            "on",
+            "the",
+            "desk"
+          ],
+          "answer": [
+            "The",
+            "pen",
+            "is",
+            "on",
+            "the",
+            "desk"
+          ],
+          "acceptedAnswers": [
+            [
+              "The",
+              "pen",
+              "is",
+              "on",
+              "the",
+              "desk"
+            ]
+          ]
+        },
+        {
+          "id": "apr-prepositions-03",
+          "moduleId": "apr-prepositions",
+          "skills": [
+            "apr-prepositions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "The book is ___ the bed.",
+          "complete": "The book is under the bed.",
+          "prompt": "Выбери пропущенное слово или выражение. Переведи Книга под кроватью.",
+          "explanation": "The book is under the bed. In — внутри, on — на поверхности, under — под, next to — рядом с предметом.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "in",
+              "lang": "en"
+            },
+            {
+              "text": "on",
+              "lang": "en"
+            },
+            {
+              "text": "under",
+              "lang": "en"
+            },
+            {
+              "text": "next to",
+              "lang": "en"
+            }
+          ],
+          "correct": 2
+        },
+        {
+          "id": "apr-prepositions-04",
+          "moduleId": "apr-prepositions",
+          "skills": [
+            "apr-prepositions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "The toy is ___ the chair.",
+          "complete": "The toy is next to the chair.",
+          "prompt": "Впиши подходящий вариант из списка — in, on, under, next to. Переведи Игрушка рядом с стулом.",
+          "explanation": "The toy is next to the chair. In — внутри, on — на поверхности, under — под, next to — рядом с предметом.",
+          "checkOnly": false,
+          "kind": "input",
+          "acceptedText": [
+            "next to"
+          ]
+        },
+        {
+          "id": "apr-prepositions-05",
+          "moduleId": "apr-prepositions",
+          "skills": [
+            "apr-prepositions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "The robot is ___ the box.",
+          "complete": "The robot is in the box.",
+          "prompt": "Выбери пропущенное слово или выражение. Переведи Робот в коробке.",
+          "explanation": "The robot is in the box. In — внутри, on — на поверхности, under — под, next to — рядом с предметом.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "in",
+              "lang": "en"
+            },
+            {
+              "text": "on",
+              "lang": "en"
+            },
+            {
+              "text": "under",
+              "lang": "en"
+            },
+            {
+              "text": "next to",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "apr-prepositions-06",
+          "moduleId": "apr-prepositions",
+          "skills": [
+            "apr-prepositions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "",
+          "complete": "The cat is on the desk.",
+          "prompt": "Собери фразу.",
+          "explanation": "The cat is on the desk. In — внутри, on — на поверхности, under — под, next to — рядом с предметом.",
+          "checkOnly": false,
+          "kind": "build",
+          "ru": "Кошка на столе.",
+          "tokens": [
+            "The",
+            "cat",
+            "is",
+            "on",
+            "the",
+            "desk"
+          ],
+          "answer": [
+            "The",
+            "cat",
+            "is",
+            "on",
+            "the",
+            "desk"
+          ],
+          "acceptedAnswers": [
+            [
+              "The",
+              "cat",
+              "is",
+              "on",
+              "the",
+              "desk"
+            ]
+          ]
+        },
+        {
+          "id": "apr-prepositions-07",
+          "moduleId": "apr-prepositions",
+          "skills": [
+            "apr-prepositions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "The doll is ___ the bed.",
+          "complete": "The doll is under the bed.",
+          "prompt": "Впиши подходящий вариант из списка — in, on, under, next to. Переведи Кукла под кроватью.",
+          "explanation": "The doll is under the bed. In — внутри, on — на поверхности, under — под, next to — рядом с предметом.",
+          "checkOnly": false,
+          "kind": "input",
+          "acceptedText": [
+            "under"
+          ]
+        },
+        {
+          "id": "apr-prepositions-08",
+          "moduleId": "apr-prepositions",
+          "skills": [
+            "apr-prepositions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "The bag is ___ the chair.",
+          "complete": "The bag is next to the chair.",
+          "prompt": "Выбери пропущенное слово или выражение. Переведи Сумка рядом с стулом.",
+          "explanation": "The bag is next to the chair. In — внутри, on — на поверхности, under — под, next to — рядом с предметом.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "in",
+              "lang": "en"
+            },
+            {
+              "text": "on",
+              "lang": "en"
+            },
+            {
+              "text": "under",
+              "lang": "en"
+            },
+            {
+              "text": "next to",
+              "lang": "en"
+            }
+          ],
+          "correct": 3
+        }
+      ],
+      "assessmentTasks": [
+        {
+          "id": "apr-prepositions-09",
+          "moduleId": "apr-prepositions",
+          "skills": [
+            "apr-prepositions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "The mouse is ___ the box.",
+          "complete": "The mouse is in the box.",
+          "prompt": "Выбери пропущенное слово или выражение. Переведи Мышка в коробке.",
+          "explanation": "The mouse is in the box. In — внутри, on — на поверхности, under — под, next to — рядом с предметом.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "in",
+              "lang": "en"
+            },
+            {
+              "text": "on",
+              "lang": "en"
+            },
+            {
+              "text": "under",
+              "lang": "en"
+            },
+            {
+              "text": "next to",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "apr-prepositions-10",
+          "moduleId": "apr-prepositions",
+          "skills": [
+            "apr-prepositions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "",
+          "complete": "The hat is on the desk.",
+          "prompt": "Собери фразу.",
+          "explanation": "The hat is on the desk. In — внутри, on — на поверхности, under — под, next to — рядом с предметом.",
+          "checkOnly": true,
+          "kind": "build",
+          "ru": "Шляпа на столе.",
+          "tokens": [
+            "The",
+            "hat",
+            "is",
+            "on",
+            "the",
+            "desk"
+          ],
+          "answer": [
+            "The",
+            "hat",
+            "is",
+            "on",
+            "the",
+            "desk"
+          ],
+          "acceptedAnswers": [
+            [
+              "The",
+              "hat",
+              "is",
+              "on",
+              "the",
+              "desk"
+            ]
+          ]
+        },
+        {
+          "id": "apr-prepositions-11",
+          "moduleId": "apr-prepositions",
+          "skills": [
+            "apr-prepositions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "The sock is ___ the bed.",
+          "complete": "The sock is under the bed.",
+          "prompt": "Выбери пропущенное слово или выражение. Переведи Носок под кроватью.",
+          "explanation": "The sock is under the bed. In — внутри, on — на поверхности, under — под, next to — рядом с предметом.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "in",
+              "lang": "en"
+            },
+            {
+              "text": "on",
+              "lang": "en"
+            },
+            {
+              "text": "under",
+              "lang": "en"
+            },
+            {
+              "text": "next to",
+              "lang": "en"
+            }
+          ],
+          "correct": 2
+        },
+        {
+          "id": "apr-prepositions-12",
+          "moduleId": "apr-prepositions",
+          "skills": [
+            "apr-prepositions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "The shoe is ___ the chair.",
+          "complete": "The shoe is next to the chair.",
+          "prompt": "Впиши подходящий вариант из списка — in, on, under, next to. Переведи Ботинок рядом с стулом.",
+          "explanation": "The shoe is next to the chair. In — внутри, on — на поверхности, under — под, next to — рядом с предметом.",
+          "checkOnly": true,
+          "kind": "input",
+          "acceptedText": [
+            "next to"
+          ]
+        },
+        {
+          "id": "apr-prepositions-13",
+          "moduleId": "apr-prepositions",
+          "skills": [
+            "apr-prepositions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "The pencil is ___ the box.",
+          "complete": "The pencil is in the box.",
+          "prompt": "Выбери пропущенное слово или выражение. Переведи Карандаш в коробке.",
+          "explanation": "The pencil is in the box. In — внутри, on — на поверхности, under — под, next to — рядом с предметом.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "in",
+              "lang": "en"
+            },
+            {
+              "text": "on",
+              "lang": "en"
+            },
+            {
+              "text": "under",
+              "lang": "en"
+            },
+            {
+              "text": "next to",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "apr-prepositions-14",
+          "moduleId": "apr-prepositions",
+          "skills": [
+            "apr-prepositions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "The apple is ___ the desk.",
+          "complete": "The apple is on the desk.",
+          "prompt": "Выбери пропущенное слово или выражение. Переведи Яблоко на столе.",
+          "explanation": "The apple is on the desk. In — внутри, on — на поверхности, under — под, next to — рядом с предметом.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "in",
+              "lang": "en"
+            },
+            {
+              "text": "on",
+              "lang": "en"
+            },
+            {
+              "text": "under",
+              "lang": "en"
+            },
+            {
+              "text": "next to",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "apr-prepositions-15",
+          "moduleId": "apr-prepositions",
+          "skills": [
+            "apr-prepositions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "",
+          "complete": "The train is under the bed.",
+          "prompt": "Собери фразу.",
+          "explanation": "The train is under the bed. In — внутри, on — на поверхности, under — под, next to — рядом с предметом.",
+          "checkOnly": true,
+          "kind": "build",
+          "ru": "Поезд под кроватью.",
+          "tokens": [
+            "The",
+            "train",
+            "is",
+            "under",
+            "the",
+            "bed"
+          ],
+          "answer": [
+            "The",
+            "train",
+            "is",
+            "under",
+            "the",
+            "bed"
+          ],
+          "acceptedAnswers": [
+            [
+              "The",
+              "train",
+              "is",
+              "under",
+              "the",
+              "bed"
+            ]
+          ]
+        },
+        {
+          "id": "apr-prepositions-16",
+          "moduleId": "apr-prepositions",
+          "skills": [
+            "apr-prepositions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "The key is ___ the chair.",
+          "complete": "The key is next to the chair.",
+          "prompt": "Выбери пропущенное слово или выражение. Переведи Ключ рядом с стулом.",
+          "explanation": "The key is next to the chair. In — внутри, on — на поверхности, under — под, next to — рядом с предметом.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "in",
+              "lang": "en"
+            },
+            {
+              "text": "on",
+              "lang": "en"
+            },
+            {
+              "text": "under",
+              "lang": "en"
+            },
+            {
+              "text": "next to",
+              "lang": "en"
+            }
+          ],
+          "correct": 3
+        },
+        {
+          "id": "apr-prepositions-17",
+          "moduleId": "apr-prepositions",
+          "skills": [
+            "apr-prepositions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "The cup is ___ the box.",
+          "complete": "The cup is in the box.",
+          "prompt": "Впиши подходящий вариант из списка — in, on, under, next to. Переведи Чашка в коробке.",
+          "explanation": "The cup is in the box. In — внутри, on — на поверхности, under — под, next to — рядом с предметом.",
+          "checkOnly": true,
+          "kind": "input",
+          "acceptedText": [
+            "in"
+          ]
+        },
+        {
+          "id": "apr-prepositions-18",
+          "moduleId": "apr-prepositions",
+          "skills": [
+            "apr-prepositions"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "The bear is ___ the desk.",
+          "complete": "The bear is on the desk.",
+          "prompt": "Выбери пропущенное слово или выражение. Переведи Мишка на столе.",
+          "explanation": "The bear is on the desk. In — внутри, on — на поверхности, under — под, next to — рядом с предметом.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "in",
+              "lang": "en"
+            },
+            {
+              "text": "on",
+              "lang": "en"
+            },
+            {
+              "text": "under",
+              "lang": "en"
+            },
+            {
+              "text": "next to",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        }
+      ],
+      "prerequisites": [
+        "mar-do-questions"
+      ]
+    },
+    {
+      "id": "apr-there-is-are",
+      "section": "grammar-by-steps",
+      "month": "Апрель",
+      "title": "Что есть в комнате?",
+      "description": "Апрель · Шаг 13. There are two chairs in my room.",
+      "rules": [
+        "Начни с There is, если называешь один предмет. Для нескольких предметов начни с There are."
+      ],
+      "examples": [
+        {
+          "en": "There are two chairs in my room.",
+          "ru": "В моей комнате два стула."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "apr-there-is-are-01",
+          "moduleId": "apr-there-is-are",
+          "skills": [
+            "apr-there-is-are"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "There ___ a rug in my room.",
+          "complete": "There is a rug in my room.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "There is a rug in my room. Начни с There is, если называешь один предмет. Для нескольких предметов начни с There are.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "apr-there-is-are-02",
+          "moduleId": "apr-there-is-are",
+          "skills": [
+            "apr-there-is-are"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "There ___ two beds in my room.",
+          "complete": "There are two beds in my room.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "There are two beds in my room. Начни с There is, если называешь один предмет. Для нескольких предметов начни с There are.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "apr-there-is-are-03",
+          "moduleId": "apr-there-is-are",
+          "skills": [
+            "apr-there-is-are"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "There ___ three toys in my room.",
+          "complete": "There are three toys in my room.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "There are three toys in my room. Начни с There is, если называешь один предмет. Для нескольких предметов начни с There are.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "apr-there-is-are-04",
+          "moduleId": "apr-there-is-are",
+          "skills": [
+            "apr-there-is-are"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "There ___ a lamp in my room.",
+          "complete": "There is a lamp in my room.",
+          "prompt": "Впиши подходящий вариант из списка — is, are. ",
+          "explanation": "There is a lamp in my room. Начни с There is, если называешь один предмет. Для нескольких предметов начни с There are.",
+          "checkOnly": false,
+          "kind": "input",
+          "acceptedText": [
+            "is"
+          ]
+        },
+        {
+          "id": "apr-there-is-are-05",
+          "moduleId": "apr-there-is-are",
+          "skills": [
+            "apr-there-is-are"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "There ___ two pictures in my room.",
+          "complete": "There are two pictures in my room.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "There are two pictures in my room. Начни с There is, если называешь один предмет. Для нескольких предметов начни с There are.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "apr-there-is-are-06",
+          "moduleId": "apr-there-is-are",
+          "skills": [
+            "apr-there-is-are"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "There ___ a desk in my room.",
+          "complete": "There is a desk in my room.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "There is a desk in my room. Начни с There is, если называешь один предмет. Для нескольких предметов начни с There are.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "apr-there-is-are-07",
+          "moduleId": "apr-there-is-are",
+          "skills": [
+            "apr-there-is-are"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "There ___ a chair in my room.",
+          "complete": "There is a chair in my room.",
+          "prompt": "Впиши подходящий вариант из списка — is, are. ",
+          "explanation": "There is a chair in my room. Начни с There is, если называешь один предмет. Для нескольких предметов начни с There are.",
+          "checkOnly": false,
+          "kind": "input",
+          "acceptedText": [
+            "is"
+          ]
+        },
+        {
+          "id": "apr-there-is-are-08",
+          "moduleId": "apr-there-is-are",
+          "skills": [
+            "apr-there-is-are"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "There ___ two windows in my room.",
+          "complete": "There are two windows in my room.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "There are two windows in my room. Начни с There is, если называешь один предмет. Для нескольких предметов начни с There are.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        }
+      ],
+      "assessmentTasks": [
+        {
+          "id": "apr-there-is-are-09",
+          "moduleId": "apr-there-is-are",
+          "skills": [
+            "apr-there-is-are"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "There ___ a clock in my room.",
+          "complete": "There is a clock in my room.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "There is a clock in my room. Начни с There is, если называешь один предмет. Для нескольких предметов начни с There are.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "apr-there-is-are-10",
+          "moduleId": "apr-there-is-are",
+          "skills": [
+            "apr-there-is-are"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "There ___ two bags in the bedroom.",
+          "complete": "There are two bags in the bedroom.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "There are two bags in the bedroom. Начни с There is, если называешь один предмет. Для нескольких предметов начни с There are.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "apr-there-is-are-11",
+          "moduleId": "apr-there-is-are",
+          "skills": [
+            "apr-there-is-are"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "There ___ a cat in the bedroom.",
+          "complete": "There is a cat in the bedroom.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "There is a cat in the bedroom. Начни с There is, если называешь один предмет. Для нескольких предметов начни с There are.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "apr-there-is-are-12",
+          "moduleId": "apr-there-is-are",
+          "skills": [
+            "apr-there-is-are"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "There ___ a sofa in the bedroom.",
+          "complete": "There is a sofa in the bedroom.",
+          "prompt": "Впиши подходящий вариант из списка — is, are. ",
+          "explanation": "There is a sofa in the bedroom. Начни с There is, если называешь один предмет. Для нескольких предметов начни с There are.",
+          "checkOnly": true,
+          "kind": "input",
+          "acceptedText": [
+            "is"
+          ]
+        },
+        {
+          "id": "apr-there-is-are-13",
+          "moduleId": "apr-there-is-are",
+          "skills": [
+            "apr-there-is-are"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "There ___ four books in the bedroom.",
+          "complete": "There are four books in the bedroom.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "There are four books in the bedroom. Начни с There is, если называешь один предмет. Для нескольких предметов начни с There are.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "apr-there-is-are-14",
+          "moduleId": "apr-there-is-are",
+          "skills": [
+            "apr-there-is-are"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "There ___ a doll in the bedroom.",
+          "complete": "There is a doll in the bedroom.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "There is a doll in the bedroom. Начни с There is, если называешь один предмет. Для нескольких предметов начни с There are.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "apr-there-is-are-15",
+          "moduleId": "apr-there-is-are",
+          "skills": [
+            "apr-there-is-are"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "There ___ two robots in the bedroom.",
+          "complete": "There are two robots in the bedroom.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "There are two robots in the bedroom. Начни с There is, если называешь один предмет. Для нескольких предметов начни с There are.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "apr-there-is-are-16",
+          "moduleId": "apr-there-is-are",
+          "skills": [
+            "apr-there-is-are"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "There ___ three balls in the bedroom.",
+          "complete": "There are three balls in the bedroom.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "There are three balls in the bedroom. Начни с There is, если называешь один предмет. Для нескольких предметов начни с There are.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "apr-there-is-are-17",
+          "moduleId": "apr-there-is-are",
+          "skills": [
+            "apr-there-is-are"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "There ___ a box in the bedroom.",
+          "complete": "There is a box in the bedroom.",
+          "prompt": "Впиши подходящий вариант из списка — is, are. ",
+          "explanation": "There is a box in the bedroom. Начни с There is, если называешь один предмет. Для нескольких предметов начни с There are.",
+          "checkOnly": true,
+          "kind": "input",
+          "acceptedText": [
+            "is"
+          ]
+        },
+        {
+          "id": "apr-there-is-are-18",
+          "moduleId": "apr-there-is-are",
+          "skills": [
+            "apr-there-is-are"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "There ___ two pencils in the bedroom.",
+          "complete": "There are two pencils in the bedroom.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "There are two pencils in the bedroom. Начни с There is, если называешь один предмет. Для нескольких предметов начни с There are.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        }
+      ],
+      "prerequisites": [
+        "apr-prepositions"
+      ]
+    },
+    {
+      "id": "may-room-stories",
+      "section": "grammar-by-steps",
+      "month": "Май",
+      "title": "Рассказываем о комнате",
+      "description": "Май · Шаг 14. This is my room. There is a bed. My bag is on the bed.",
+      "rules": [
+        "Назови комнату, скажи, что в ней есть, а потом уточни, где лежат вещи. Прочитай рассказ вслух и придумай свой."
+      ],
+      "examples": [
+        {
+          "en": "This is my room. There is a bed. My bag is on the bed.",
+          "ru": "Это моя комната. В ней есть кровать. Моя сумка на кровати."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "may-room-stories-01",
+          "moduleId": "may-room-stories",
+          "skills": [
+            "may-room-stories"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "This ___ my room.",
+          "complete": "This is my room.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "This is my room. Назови комнату, скажи, что в ней есть, а потом уточни, где лежат вещи. Прочитай рассказ вслух и придумай свой.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "may-room-stories-02",
+          "moduleId": "may-room-stories",
+          "skills": [
+            "may-room-stories"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "",
+          "complete": "There is a small bed.",
+          "prompt": "Собери фразу.",
+          "explanation": "There is a small bed. Назови комнату, скажи, что в ней есть, а потом уточни, где лежат вещи. Прочитай рассказ вслух и придумай свой.",
+          "checkOnly": false,
+          "kind": "build",
+          "ru": "Здесь есть маленькая кровать.",
+          "tokens": [
+            "There",
+            "is",
+            "a",
+            "small",
+            "bed"
+          ],
+          "answer": [
+            "There",
+            "is",
+            "a",
+            "small",
+            "bed"
+          ],
+          "acceptedAnswers": [
+            [
+              "There",
+              "is",
+              "a",
+              "small",
+              "bed"
+            ]
+          ]
+        },
+        {
+          "id": "may-room-stories-03",
+          "moduleId": "may-room-stories",
+          "skills": [
+            "may-room-stories"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Two toys ___ on the bed.",
+          "complete": "Two toys are on the bed.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Two toys are on the bed. Назови комнату, скажи, что в ней есть, а потом уточни, где лежат вещи. Прочитай рассказ вслух и придумай свой.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "may-room-stories-04",
+          "moduleId": "may-room-stories",
+          "skills": [
+            "may-room-stories"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "My ball is ___ the bed.",
+          "complete": "My ball is under the bed.",
+          "prompt": "Впиши подходящий вариант из списка — in, on, under, next to. Мяч под кроватью.",
+          "explanation": "My ball is under the bed. Назови комнату, скажи, что в ней есть, а потом уточни, где лежат вещи. Прочитай рассказ вслух и придумай свой.",
+          "checkOnly": false,
+          "kind": "input",
+          "acceptedText": [
+            "under"
+          ]
+        },
+        {
+          "id": "may-room-stories-05",
+          "moduleId": "may-room-stories",
+          "skills": [
+            "may-room-stories"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "There ___ two chairs.",
+          "complete": "There are two chairs.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "There are two chairs. Назови комнату, скажи, что в ней есть, а потом уточни, где лежат вещи. Прочитай рассказ вслух и придумай свой.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "may-room-stories-06",
+          "moduleId": "may-room-stories",
+          "skills": [
+            "may-room-stories"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "",
+          "complete": "My desk is next to the window.",
+          "prompt": "Собери фразу.",
+          "explanation": "My desk is next to the window. Назови комнату, скажи, что в ней есть, а потом уточни, где лежат вещи. Прочитай рассказ вслух и придумай свой.",
+          "checkOnly": false,
+          "kind": "build",
+          "ru": "Мой стол рядом с окном.",
+          "tokens": [
+            "My",
+            "desk",
+            "is",
+            "next",
+            "to",
+            "the",
+            "window"
+          ],
+          "answer": [
+            "My",
+            "desk",
+            "is",
+            "next",
+            "to",
+            "the",
+            "window"
+          ],
+          "acceptedAnswers": [
+            [
+              "My",
+              "desk",
+              "is",
+              "next",
+              "to",
+              "the",
+              "window"
+            ]
+          ]
+        },
+        {
+          "id": "may-room-stories-07",
+          "moduleId": "may-room-stories",
+          "skills": [
+            "may-room-stories"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "My books ___ on the desk.",
+          "complete": "My books are on the desk.",
+          "prompt": "Впиши подходящий вариант из списка — is, are, am. ",
+          "explanation": "My books are on the desk. Назови комнату, скажи, что в ней есть, а потом уточни, где лежат вещи. Прочитай рассказ вслух и придумай свой.",
+          "checkOnly": false,
+          "kind": "input",
+          "acceptedText": [
+            "are"
+          ]
+        },
+        {
+          "id": "may-room-stories-08",
+          "moduleId": "may-room-stories",
+          "skills": [
+            "may-room-stories"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "I ___ happy here!",
+          "complete": "I am happy here!",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "I am happy here! Назови комнату, скажи, что в ней есть, а потом уточни, где лежат вещи. Прочитай рассказ вслух и придумай свой.",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            }
+          ],
+          "correct": 2
+        }
+      ],
+      "assessmentTasks": [
+        {
+          "id": "may-room-stories-09",
+          "moduleId": "may-room-stories",
+          "skills": [
+            "may-room-stories"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "This ___ Ben's room.",
+          "complete": "This is Ben's room.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "This is Ben's room. Назови комнату, скажи, что в ней есть, а потом уточни, где лежат вещи. Прочитай рассказ вслух и придумай свой.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "may-room-stories-10",
+          "moduleId": "may-room-stories",
+          "skills": [
+            "may-room-stories"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "",
+          "complete": "There are three pictures.",
+          "prompt": "Собери фразу.",
+          "explanation": "There are three pictures. Назови комнату, скажи, что в ней есть, а потом уточни, где лежат вещи. Прочитай рассказ вслух и придумай свой.",
+          "checkOnly": true,
+          "kind": "build",
+          "ru": "Здесь три картины.",
+          "tokens": [
+            "There",
+            "are",
+            "three",
+            "pictures"
+          ],
+          "answer": [
+            "There",
+            "are",
+            "three",
+            "pictures"
+          ],
+          "acceptedAnswers": [
+            [
+              "There",
+              "are",
+              "three",
+              "pictures"
+            ]
+          ]
+        },
+        {
+          "id": "may-room-stories-11",
+          "moduleId": "may-room-stories",
+          "skills": [
+            "may-room-stories"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "There ___ a big window.",
+          "complete": "There is a big window.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "There is a big window. Назови комнату, скажи, что в ней есть, а потом уточни, где лежат вещи. Прочитай рассказ вслух и придумай свой.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "may-room-stories-12",
+          "moduleId": "may-room-stories",
+          "skills": [
+            "may-room-stories"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "The curtains ___ blue.",
+          "complete": "The curtains are blue.",
+          "prompt": "Впиши подходящий вариант из списка — is, are, am. ",
+          "explanation": "The curtains are blue. Назови комнату, скажи, что в ней есть, а потом уточни, где лежат вещи. Прочитай рассказ вслух и придумай свой.",
+          "checkOnly": true,
+          "kind": "input",
+          "acceptedText": [
+            "are"
+          ]
+        },
+        {
+          "id": "may-room-stories-13",
+          "moduleId": "may-room-stories",
+          "skills": [
+            "may-room-stories"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "His cat is ___ the chair.",
+          "complete": "His cat is on the chair.",
+          "prompt": "Выбери пропущенное слово или выражение. Кот на стуле.",
+          "explanation": "His cat is on the chair. Назови комнату, скажи, что в ней есть, а потом уточни, где лежат вещи. Прочитай рассказ вслух и придумай свой.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "in",
+              "lang": "en"
+            },
+            {
+              "text": "on",
+              "lang": "en"
+            },
+            {
+              "text": "under",
+              "lang": "en"
+            },
+            {
+              "text": "next to",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "may-room-stories-14",
+          "moduleId": "may-room-stories",
+          "skills": [
+            "may-room-stories"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Two boxes ___ under the desk.",
+          "complete": "Two boxes are under the desk.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Two boxes are under the desk. Назови комнату, скажи, что в ней есть, а потом уточни, где лежат вещи. Прочитай рассказ вслух и придумай свой.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "may-room-stories-15",
+          "moduleId": "may-room-stories",
+          "skills": [
+            "may-room-stories"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "",
+          "complete": "His cars are in the boxes.",
+          "prompt": "Собери фразу.",
+          "explanation": "His cars are in the boxes. Назови комнату, скажи, что в ней есть, а потом уточни, где лежат вещи. Прочитай рассказ вслух и придумай свой.",
+          "checkOnly": true,
+          "kind": "build",
+          "ru": "Его машинки в коробках.",
+          "tokens": [
+            "His",
+            "cars",
+            "are",
+            "in",
+            "the",
+            "boxes"
+          ],
+          "answer": [
+            "His",
+            "cars",
+            "are",
+            "in",
+            "the",
+            "boxes"
+          ],
+          "acceptedAnswers": [
+            [
+              "His",
+              "cars",
+              "are",
+              "in",
+              "the",
+              "boxes"
+            ]
+          ]
+        },
+        {
+          "id": "may-room-stories-16",
+          "moduleId": "may-room-stories",
+          "skills": [
+            "may-room-stories"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "The carpet ___ green.",
+          "complete": "The carpet is green.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "The carpet is green. Назови комнату, скажи, что в ней есть, а потом уточни, где лежат вещи. Прочитай рассказ вслух и придумай свой.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "may-room-stories-17",
+          "moduleId": "may-room-stories",
+          "skills": [
+            "may-room-stories"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Ben ___ at home.",
+          "complete": "Ben is at home.",
+          "prompt": "Впиши подходящий вариант из списка — is, are, am. ",
+          "explanation": "Ben is at home. Назови комнату, скажи, что в ней есть, а потом уточни, где лежат вещи. Прочитай рассказ вслух и придумай свой.",
+          "checkOnly": true,
+          "kind": "input",
+          "acceptedText": [
+            "is"
+          ]
+        },
+        {
+          "id": "may-room-stories-18",
+          "moduleId": "may-room-stories",
+          "skills": [
+            "may-room-stories"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "His friends ___ here too.",
+          "complete": "His friends are here too.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "His friends are here too. Назови комнату, скажи, что в ней есть, а потом уточни, где лежат вещи. Прочитай рассказ вслух и придумай свой.",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            },
+            {
+              "text": "am",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        }
+      ],
+      "prerequisites": [
+        "apr-there-is-are"
+      ]
+    },
+    {
+      "id": "may-story",
+      "section": "grammar-by-steps",
+      "month": "Май",
+      "title": "Мой рассказ о себе и семье",
+      "description": "Май · Шаг 15. I am Lily. My brother is Max. We like to swim.",
+      "rules": [
+        "Представься, расскажи о близких и о том, что вы любите делать вместе. Затем попробуй рассказать о себе без подсказок в разделе «Говорим»."
+      ],
+      "examples": [
+        {
+          "en": "I am Lily. My brother is Max. We like to swim.",
+          "ru": "Я Лили. Мой брат — Макс. Мы любим плавать."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "may-story-01",
+          "moduleId": "may-story",
+          "skills": [
+            "may-story"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "I ___ Mia.",
+          "complete": "I am Mia.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "I am Mia. Представься, расскажи о близких и о том, что вы любите делать вместе. Затем попробуй рассказать о себе без подсказок в разделе «Говорим».",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "am",
+              "lang": "en"
+            },
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "may-story-02",
+          "moduleId": "may-story",
+          "skills": [
+            "may-story"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "",
+          "complete": "I am eight.",
+          "prompt": "Собери фразу.",
+          "explanation": "I am eight. Представься, расскажи о близких и о том, что вы любите делать вместе. Затем попробуй рассказать о себе без подсказок в разделе «Говорим».",
+          "checkOnly": false,
+          "kind": "build",
+          "ru": "Мне восемь лет.",
+          "tokens": [
+            "I",
+            "am",
+            "eight"
+          ],
+          "answer": [
+            "I",
+            "am",
+            "eight"
+          ],
+          "acceptedAnswers": [
+            [
+              "I",
+              "am",
+              "eight"
+            ]
+          ]
+        },
+        {
+          "id": "may-story-03",
+          "moduleId": "may-story",
+          "skills": [
+            "may-story"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "I ___ a brother.",
+          "complete": "I have got a brother.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "I have got a brother. Представься, расскажи о близких и о том, что вы любите делать вместе. Затем попробуй рассказать о себе без подсказок в разделе «Говорим».",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "have got",
+              "lang": "en"
+            },
+            {
+              "text": "has got",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "may-story-04",
+          "moduleId": "may-story",
+          "skills": [
+            "may-story"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ name is Ben.",
+          "complete": "His name is Ben.",
+          "prompt": "Впиши подходящий вариант из списка — My, His, Her. Его зовут Бен.",
+          "explanation": "His name is Ben. Представься, расскажи о близких и о том, что вы любите делать вместе. Затем попробуй рассказать о себе без подсказок в разделе «Говорим».",
+          "checkOnly": false,
+          "kind": "input",
+          "acceptedText": [
+            "His"
+          ]
+        },
+        {
+          "id": "may-story-05",
+          "moduleId": "may-story",
+          "skills": [
+            "may-story"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Ben ___ football.",
+          "complete": "Ben likes football.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Ben likes football. Представься, расскажи о близких и о том, что вы любите делать вместе. Затем попробуй рассказать о себе без подсказок в разделе «Говорим».",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "like",
+              "lang": "en"
+            },
+            {
+              "text": "likes",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "may-story-06",
+          "moduleId": "may-story",
+          "skills": [
+            "may-story"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "",
+          "complete": "He can swim.",
+          "prompt": "Собери фразу.",
+          "explanation": "He can swim. Представься, расскажи о близких и о том, что вы любите делать вместе. Затем попробуй рассказать о себе без подсказок в разделе «Говорим».",
+          "checkOnly": false,
+          "kind": "build",
+          "ru": "Он умеет плавать.",
+          "tokens": [
+            "He",
+            "can",
+            "swim"
+          ],
+          "answer": [
+            "He",
+            "can",
+            "swim"
+          ],
+          "acceptedAnswers": [
+            [
+              "He",
+              "can",
+              "swim"
+            ]
+          ]
+        },
+        {
+          "id": "may-story-07",
+          "moduleId": "may-story",
+          "skills": [
+            "may-story"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "We ___ in the garden.",
+          "complete": "We play in the garden.",
+          "prompt": "Впиши подходящий вариант из списка — play, plays. ",
+          "explanation": "We play in the garden. Представься, расскажи о близких и о том, что вы любите делать вместе. Затем попробуй рассказать о себе без подсказок в разделе «Говорим».",
+          "checkOnly": false,
+          "kind": "input",
+          "acceptedText": [
+            "play"
+          ]
+        },
+        {
+          "id": "may-story-08",
+          "moduleId": "may-story",
+          "skills": [
+            "may-story"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "We ___ good friends.",
+          "complete": "We are good friends.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "We are good friends. Представься, расскажи о близких и о том, что вы любите делать вместе. Затем попробуй рассказать о себе без подсказок в разделе «Говорим».",
+          "checkOnly": false,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "am",
+              "lang": "en"
+            },
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 2
+        }
+      ],
+      "assessmentTasks": [
+        {
+          "id": "may-story-09",
+          "moduleId": "may-story",
+          "skills": [
+            "may-story"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ name is Tom.",
+          "complete": "My name is Tom.",
+          "prompt": "Выбери пропущенное слово или выражение. Меня зовут Том.",
+          "explanation": "My name is Tom. Представься, расскажи о близких и о том, что вы любите делать вместе. Затем попробуй рассказать о себе без подсказок в разделе «Говорим».",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "My",
+              "lang": "en"
+            },
+            {
+              "text": "His",
+              "lang": "en"
+            },
+            {
+              "text": "Her",
+              "lang": "en"
+            }
+          ],
+          "correct": 0
+        },
+        {
+          "id": "may-story-10",
+          "moduleId": "may-story",
+          "skills": [
+            "may-story"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "",
+          "complete": "I have got a sister.",
+          "prompt": "Собери фразу.",
+          "explanation": "I have got a sister. Представься, расскажи о близких и о том, что вы любите делать вместе. Затем попробуй рассказать о себе без подсказок в разделе «Говорим».",
+          "checkOnly": true,
+          "kind": "build",
+          "ru": "У меня есть сестра.",
+          "tokens": [
+            "I",
+            "have",
+            "got",
+            "a",
+            "sister"
+          ],
+          "answer": [
+            "I",
+            "have",
+            "got",
+            "a",
+            "sister"
+          ],
+          "acceptedAnswers": [
+            [
+              "I",
+              "have",
+              "got",
+              "a",
+              "sister"
+            ]
+          ]
+        },
+        {
+          "id": "may-story-11",
+          "moduleId": "may-story",
+          "skills": [
+            "may-story"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "___ name is Alice.",
+          "complete": "Her name is Alice.",
+          "prompt": "Выбери пропущенное слово или выражение. Её зовут Алиса.",
+          "explanation": "Her name is Alice. Представься, расскажи о близких и о том, что вы любите делать вместе. Затем попробуй рассказать о себе без подсказок в разделе «Говорим».",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "My",
+              "lang": "en"
+            },
+            {
+              "text": "His",
+              "lang": "en"
+            },
+            {
+              "text": "Her",
+              "lang": "en"
+            }
+          ],
+          "correct": 2
+        },
+        {
+          "id": "may-story-12",
+          "moduleId": "may-story",
+          "skills": [
+            "may-story"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Alice ___ seven.",
+          "complete": "Alice is seven.",
+          "prompt": "Впиши подходящий вариант из списка — am, is, are. ",
+          "explanation": "Alice is seven. Представься, расскажи о близких и о том, что вы любите делать вместе. Затем попробуй рассказать о себе без подсказок в разделе «Говорим».",
+          "checkOnly": true,
+          "kind": "input",
+          "acceptedText": [
+            "is"
+          ]
+        },
+        {
+          "id": "may-story-13",
+          "moduleId": "may-story",
+          "skills": [
+            "may-story"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "She ___ a guitar.",
+          "complete": "She has got a guitar.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "She has got a guitar. Представься, расскажи о близких и о том, что вы любите делать вместе. Затем попробуй рассказать о себе без подсказок в разделе «Говорим».",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "have got",
+              "lang": "en"
+            },
+            {
+              "text": "has got",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "may-story-14",
+          "moduleId": "may-story",
+          "skills": [
+            "may-story"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Alice ___ music.",
+          "complete": "Alice plays music.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Alice plays music. Представься, расскажи о близких и о том, что вы любите делать вместе. Затем попробуй рассказать о себе без подсказок в разделе «Говорим».",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "play",
+              "lang": "en"
+            },
+            {
+              "text": "plays",
+              "lang": "en"
+            }
+          ],
+          "correct": 1
+        },
+        {
+          "id": "may-story-15",
+          "moduleId": "may-story",
+          "skills": [
+            "may-story"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "",
+          "complete": "We like to sing.",
+          "prompt": "Собери фразу.",
+          "explanation": "We like to sing. Представься, расскажи о близких и о том, что вы любите делать вместе. Затем попробуй рассказать о себе без подсказок в разделе «Говорим».",
+          "checkOnly": true,
+          "kind": "build",
+          "ru": "Мы любим петь.",
+          "tokens": [
+            "We",
+            "like",
+            "to",
+            "sing"
+          ],
+          "answer": [
+            "We",
+            "like",
+            "to",
+            "sing"
+          ],
+          "acceptedAnswers": [
+            [
+              "We",
+              "like",
+              "to",
+              "sing"
+            ]
+          ]
+        },
+        {
+          "id": "may-story-16",
+          "moduleId": "may-story",
+          "skills": [
+            "may-story"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "Our parents ___ kind.",
+          "complete": "Our parents are kind.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "Our parents are kind. Представься, расскажи о близких и о том, что вы любите делать вместе. Затем попробуй рассказать о себе без подсказок в разделе «Говорим».",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "am",
+              "lang": "en"
+            },
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 2
+        },
+        {
+          "id": "may-story-17",
+          "moduleId": "may-story",
+          "skills": [
+            "may-story"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "They ___ not play the guitar.",
+          "complete": "They do not play the guitar.",
+          "prompt": "Впиши подходящий вариант из списка — do, does. ",
+          "explanation": "They do not play the guitar. Представься, расскажи о близких и о том, что вы любите делать вместе. Затем попробуй рассказать о себе без подсказок в разделе «Говорим».",
+          "checkOnly": true,
+          "kind": "input",
+          "acceptedText": [
+            "do"
+          ]
+        },
+        {
+          "id": "may-story-18",
+          "moduleId": "may-story",
+          "skills": [
+            "may-story"
+          ],
+          "difficulty": 2,
+          "themes": [],
+          "stimulus": "We ___ a happy family.",
+          "complete": "We are a happy family.",
+          "prompt": "Выбери пропущенное слово или выражение.",
+          "explanation": "We are a happy family. Представься, расскажи о близких и о том, что вы любите делать вместе. Затем попробуй рассказать о себе без подсказок в разделе «Говорим».",
+          "checkOnly": true,
+          "kind": "choice",
+          "choices": [
+            {
+              "text": "am",
+              "lang": "en"
+            },
+            {
+              "text": "is",
+              "lang": "en"
+            },
+            {
+              "text": "are",
+              "lang": "en"
+            }
+          ],
+          "correct": 2
+        }
+      ],
+      "prerequisites": [
+        "may-room-stories"
+      ]
     }
   ]
 };
@@ -50593,7 +58127,10 @@ function schoolItems(test=false){
  }
  if(!test){
   const scope=new Set([focus.id,p.extra,'words-'+p.topic,...family.map(m=>m.id)]);
-  dueTasks().filter(q=>scope.has(q.moduleId)&&!q.manual).slice(0,2).forEach(add);
+  if(p.main==='to-be')scope.add('be');
+  const difficult=difficulties().find(d=>scope.has(d.items[0].moduleId));
+  if(difficult)freshExamples(difficult).slice(0,2).forEach(add);
+  dueTasks().filter(q=>scope.has(q.moduleId)&&!q.manual).slice(0,2-items.length).forEach(add);
  }
  scheduledWords(test?4:3,test).forEach(add);
  if(family.length){
@@ -50652,6 +58189,635 @@ function bindPlan(){
  };
 }
 
+'use strict';
+const PLAY_DATA = {
+  fix: [
+    ['I is happy.', 'am', 1, ['is', 'are'], 'С I употребляется am.', 'be'],
+    ['She are my sister.', 'is', 1, ['am', 'are'], 'С she употребляется is.', 'be-family'],
+    ['We is at school.', 'are', 1, ['am', 'is'], 'С we употребляется are.', 'be'],
+    ['My brother am seven.', 'is', 2, ['am', 'are'], 'С одним человеком употребляется is.', 'be-age'],
+    ['They is in the room.', 'are', 1, ['am', 'is'], 'С they употребляется are.', 'be-place'],
+    ['The cat are small.', 'is', 2, ['am', 'are'], 'С одним животным употребляется is.', 'be-description'],
+    ['I has a book.', 'have', 1, ['has', 'are'], 'С I употребляется have.', 'have'],
+    ['He have a dog.', 'has', 1, ['have', 'is'], 'С he употребляется has.', 'have'],
+    ['She like apples.', 'likes', 1, ['like', 'liking'], 'С she к глаголу добавляем s.', 'present-simple'],
+    ['Tom play football.', 'plays', 1, ['play', 'is'], 'С одним именем к глаголу добавляем s.', 'present-simple'],
+    ['I can swims.', 'swim', 2, ['swims', 'swimming'], 'После can глагол без окончания.', 'can'],
+    ['The dog can runs.', 'run', 3, ['runs', 'running'], 'После can глагол без окончания.', 'can'],
+    ['There are a cat.', 'is', 1, ['are', 'am'], 'С одним предметом говорим there is.', 'there-is-are'],
+    ['There is two books.', 'are', 1, ['is', 'am'], 'С несколькими предметами говорим there are.', 'there-is-are'],
+    ['This is an book.', 'a', 2, ['an', 'am'], 'Перед согласным звуком употребляется a.', 'articles-a-an'],
+    ['I see a apple.', 'an', 2, ['a', 'are'], 'Перед гласным звуком употребляется an.', 'articles-a-an'],
+    ['My mum are kind.', 'is', 2, ['am', 'are'], 'С одним человеком употребляется is.', 'be-family'],
+    ['The books is red.', 'are', 2, ['is', 'am'], 'С несколькими предметами употребляется are.', 'be'],
+    ['He do not like milk.', 'does', 1, ['do', 'is'], 'С he в отрицании используем does not.', 'negatives'],
+    ['I does not like fish.', 'do', 1, ['does', 'am'], 'С I в отрицании используем do not.', 'negatives'],
+    ['Is she your mother? Yes, she are.', 'is', 6, ['are', 'am'], 'К she относится ответ yes, she is.', 'short-answers'],
+    ['Do you like cats? Yes, I does.', 'do', 6, ['does', 'am'], 'В коротком ответе с you повторяется do.', 'short-answers'],
+    ['The ball are on the table.', 'is', 2, ['am', 'are'], 'С одним предметом употребляется is.', 'be'],
+    ['I is eight years old.', 'am', 1, ['is', 'are'], 'С I употребляется am.', 'be-age']
+  ],
+  snow: [
+    ['I see', 'I see a cat', 'I see a black cat', 'I see a black cat on the bed'],
+    ['We', 'We have', 'We have a dog'],
+    ['She is', 'She is my sister', 'She is my little sister'],
+    ['He', 'He can', 'He can run'],
+    ['I', 'I like', 'I like milk'],
+    ['Tom', 'Tom has', 'Tom has a book'],
+    ['My mum', 'My mum is', 'My mum is kind'],
+    ['The cat', 'The cat is', 'The cat is on the bed'],
+    ['I', 'I go', 'I go to school'],
+    ['We', 'We play', 'We play football'],
+    ['Anna', 'Anna likes', 'Anna likes apples'],
+    ['My room', 'My room is', 'My room is big'],
+    ['This', 'This is', 'This is my red bag'],
+    ['My brother', 'My brother can', 'My brother can swim'],
+    ['There', 'There is', 'There is a lamp on the table'],
+    ['I', 'I have', 'I have a book in my bag']
+  ],
+  odd: [
+    ['apple','banana','orange','chair','Это три фрукта и один предмет мебели.'],
+    ['cat','dog','rabbit','pencil','Три слова называют животных, одно — школьную вещь.'],
+    ['mother','father','sister','window','Три слова называют родных, одно — часть комнаты.'],
+    ['book','pen','ruler','milk','Книга, ручка и линейка нужны на уроке. Молоко — напиток.'],
+    ['red','blue','green','teacher','Три слова называют цвета, одно — человека.'],
+    ['run','walk','jump','chair','Три слова обозначают движения, одно — предмет.'],
+    ['bed','sofa','chair','banana','На диване, стуле и кровати можно сидеть. Банан — еда.'],
+    ['sun','moon','star','shoe','Солнце, луна и звёзды видны на небе. Ботинок носят на ноге.'],
+    ['school','teacher','pupil','apple','Три слова связаны со школой, ещё одно слово — фрукт.'],
+    ['bread','cheese','egg','window','Хлеб, сыр и яйцо можно съесть. Окно — часть дома.'],
+    ['eye','ear','nose','book','Глаз, ухо и нос — части тела. Книгу читают.'],
+    ['bird','fish','horse','lamp','Птица, рыба и лошадь — животные. Лампа освещает комнату.'],
+    ['Monday','Tuesday','Friday','summer','Три слова — дни недели, ещё одно слово — время года.'],
+    ['January','March','June','Sunday','Три слова — месяцы, ещё одно слово — день недели.'],
+    ['happy','sad','angry','table','Три слова — чувства, ещё одно слово — предмет мебели.'],
+    ['shirt','coat','dress','grape','Три слова — одежда, ещё одно слово — фрукт.'],
+    ['doctor','nurse','teacher','rabbit','Три слова — профессии, ещё одно слово — животное.'],
+    ['swimming','running','cycling','kitchen','Три слова — занятия спортом, ещё одно слово — комната.'],
+    ['cloud','rain','snow','pencil','Три слова связаны с погодой, ещё одно слово — школьная вещь.'],
+    ['grandma','grandpa','mother','carrot','Три слова — члены семьи, ещё одно слово — овощ.']
+  ],
+  detective: [
+    ['cat','dog','rabbit','I am an animal.','I say meow.','I like milk.','Это кошка: она мяукает и любит молоко.'],
+    ['dog','cat','horse','I am an animal.','I can run.','I say woof.','Это собака: она лает и умеет бегать.'],
+    ['rabbit','mouse','bird','I am an animal.','I have long ears.','I like carrots.','Это кролик: у него длинные уши.'],
+    ['bird','fish','cat','I am an animal.','I have wings.','I can fly.','Это птица: у неё есть крылья.'],
+    ['fish','bird','duck','I am an animal.','I have fins.','I can swim.','Это рыба: она живёт в воде и плавает.'],
+    ['horse','cow','sheep','I am an animal.','I can run fast.','People can ride me.','Это лошадь: на ней можно ездить верхом.'],
+    ['apple','lemon','banana','I am food.','I can be red.','I grow on a tree.','Это яблоко: оно растёт на дереве и бывает красным.'],
+    ['banana','apple','orange','I am food.','I am yellow.','Monkeys like me.','Это банан: он жёлтый, его любят обезьяны.'],
+    ['milk','water','juice','I am a drink.','I am white.','You can drink me.','Это молоко: оно белое и его пьют.'],
+    ['bread','cake','cheese','I am food.','I can be on a plate.','People eat me with butter.','Это хлеб: его едят с маслом.'],
+    ['book','ruler','bag','I am at school.','You can read me.','I have pages.','Это книга: её читают, в ней есть страницы.'],
+    ['pencil','pen','ruler','I am at school.','You can sharpen me.','You write with me.','Это карандаш: им пишут, часто он жёлтый.'],
+    ['bed','lamp','table','I am at home.','I am in a room.','You sleep on me.','Это кровать: на ней спят.'],
+    ['lamp','clock','chair','I am in a room.','I help you see at night.','I have a light.','Это лампа: она даёт свет в темноте.'],
+    ['mother','sister','grandma','I am in a family.','I am a woman.','I am your mum.','Это мама: так называют свою mother.']
+  ],
+  speak: [
+    {"title": "Знакомство", "lines": [["What is your name?", "Как тебя зовут?", "My name is Lily.", "Меня зовут Лили."], ["How old are you?", "Сколько тебе лет?", "I am eight.", "Мне восемь лет."], ["How are you today?", "Как у тебя дела сегодня?", "I am happy, thank you.", "Я рада, спасибо."], ["Where are you from?", "Откуда ты?", "I am from Russia.", "Я из России."], ["What is your favourite colour?", "Какой твой любимый цвет?", "I like blue.", "Мне нравится синий."]]},
+    {"title": "Семейный альбом", "lines": [["Who is this?", "Кто это?", "This is my grandma.", "Это моя бабушка."], ["Is she your mother?", "Она твоя мама?", "No, she is my aunt.", "Нет, это моя тётя."], ["Have you got a brother?", "У тебя есть брат?", "Yes, I have. His name is Max.", "Да. Его зовут Макс."], ["How old is Max?", "Сколько лет Максу?", "He is six.", "Ему шесть."], ["What can you do together?", "Что вы можете делать вместе?", "We can ride our bikes.", "Мы можем кататься на велосипедах."]]},
+    {"title": "В школе", "lines": [["What is in your bag?", "Что у тебя в рюкзаке?", "I have got a book and a pencil.", "У меня есть книга и карандаш."], ["Is this your pen?", "Это твоя ручка?", "No, it is Ben's pen.", "Нет, это ручка Бена."], ["Can I use your ruler?", "Можно взять твою линейку?", "Yes, here you are.", "Да, держи."], ["Where is your book?", "Где твоя книга?", "It is on my desk.", "Она на парте."], ["Do you like English?", "Тебе нравится английский?", "Yes, I do. I like songs.", "Да. Мне нравятся песни."]]},
+    {"title": "Моя комната", "lines": [["Is your room big?", "Твоя комната большая?", "No, it is small.", "Нет, она маленькая."], ["What is in your room?", "Что есть в твоей комнате?", "There is a bed and a desk.", "Там есть кровать и стол."], ["How many chairs are there?", "Сколько там стульев?", "There are two chairs.", "Там два стула."], ["Where are your toys?", "Где твои игрушки?", "They are in a box.", "Они в коробке."], ["What do you do in your room?", "Что ты делаешь в своей комнате?", "I draw pictures and read books.", "Я рисую картинки и читаю книги."]]},
+    {"title": "Мои увлечения", "lines": [["What do you like to do?", "Чем тебе нравится заниматься?", "I like to dance.", "Мне нравится танцевать."], ["Can you swim?", "Ты умеешь плавать?", "Yes, I can.", "Да, умею."], ["Do you play football?", "Ты играешь в футбол?", "No, I play tennis.", "Нет, я играю в теннис."], ["Who do you play with?", "С кем ты играешь?", "I play with my friend.", "Я играю с другом."], ["When do you play?", "Когда ты играешь?", "On Saturdays.", "По субботам."]]},
+    {"title": "Угощаем капибару", "lines": [["Are you hungry?", "Ты голодна?", "Yes, I am.", "Да."], ["Would you like an apple?", "Хочешь яблоко?", "Yes, please.", "Да, пожалуйста."], ["Do you like carrots?", "Тебе нравится морковь?", "No, I don't.", "Нет."], ["What would you like to drink?", "Что ты хочешь выпить?", "Water, please.", "Воды, пожалуйста."], ["What is your favourite fruit?", "Какой твой любимый фрукт?", "I love pears.", "Я очень люблю груши."]]},
+    {"title": "Мой день", "lines": [["What day is it today?", "Какой сегодня день?", "It is Monday.", "Сегодня понедельник."], ["What time do you get up?", "Во сколько ты встаёшь?", "I get up at seven.", "Я встаю в семь."], ["What do you have for breakfast?", "Что ты ешь на завтрак?", "I have eggs and toast.", "Я ем яйца и тосты."], ["How do you get to school?", "Как ты добираешься до школы?", "I walk to school.", "Я хожу в школу пешком."], ["What do you do after school?", "Что ты делаешь после школы?", "I play in the park.", "Я играю в парке."]]},
+    {"title": "Рассказ о себе", "lines": [["Tell me your name and age.", "Назови своё имя и возраст.", "I am Mia. I am eight.", "Я Мия. Мне восемь."], ["Tell me about your family.", "Расскажи о своей семье.", "I have got a sister. Her name is Rose.", "У меня есть сестра. Её зовут Роза."], ["What is she like?", "Какая она?", "She is kind and funny.", "Она добрая и весёлая."], ["What do you like to do together?", "Что вы любите делать вместе?", "We like to sing.", "Мы любим петь."], ["Can you tell the whole story?", "Расскажешь всё с самого начала?", "I am Mia. I am eight. My sister is Rose. She is kind and funny. We like to sing.", "Я Мия. Мне восемь. Мою сестру зовут Роза. Она добрая и весёлая. Мы любим петь."]]}
+  ]
+};
+
+/**
+ * Static, self-contained SVG scenes for the capybara companion.
+ * All scenery and purchase items are inline vector shapes; no external assets.
+ */
+function petScene(place, hat, toy, decor) {
+  const backgrounds = {
+    home: `
+      <rect width="640" height="380" fill="#f8e6c6"/>
+      <path d="M0 0h640v235H0z" fill="#f6dcb4"/>
+      <path d="M0 236h640v144H0z" fill="#d9ad79"/>
+      <path d="M0 235h640" stroke="#c69461" stroke-width="5"/>
+      <path d="M44 0v236M596 0v236" stroke="#efd0a0" stroke-width="12"/>
+      <rect x="55" y="42" width="145" height="122" rx="8" fill="#fff4d9" stroke="#b77b51" stroke-width="7"/>
+      <path d="M127 45v114M59 103h137" stroke="#b77b51" stroke-width="6"/>
+      <rect x="69" y="54" width="118" height="96" fill="#a8d8dc"/>
+      <circle cx="98" cy="78" r="17" fill="#fff0ad"/><path d="M70 135l31-31 20 18 21-27 45 45H70z" fill="#83ad78"/>
+      <rect x="470" y="177" width="104" height="59" rx="5" fill="#a85846"/><path d="M455 178h135l-17-23h-102z" fill="#db805e"/>
+      <path d="M488 200h67M488 216h67" stroke="#f2bd84" stroke-width="5"/>
+      <ellipse cx="322" cy="344" rx="248" ry="19" fill="#ab815c" opacity=".23"/>
+      <path d="M45 320q18-38 36 0m-25 0q17-26 34 0" fill="none" stroke="#71936c" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="76" cy="294" r="7" fill="#e88780"/><circle cx="47" cy="302" r="6" fill="#f2c65f"/>`,
+    lake: `
+      <rect width="640" height="380" fill="#bde5dc"/>
+      <path d="M0 0h640v158q-150 27-320 0T0 158z" fill="#c9e8bd"/>
+      <circle cx="80" cy="77" r="32" fill="#ffe58a"/><path d="M0 158q150-22 320 0t320 0v44q-155 22-320 0T0 202z" fill="#8ac9c1"/>
+      <path d="M0 195q150-21 320 0t320 0v185H0z" fill="#81c7c1"/>
+      <path d="M0 238q145-18 290 0t350 0M0 290q145-18 290 0t350 0" fill="none" stroke="#a8dfd3" stroke-width="5" opacity=".8"/>
+      <path d="M46 158q20-48 38 0m-14 0q18-34 34 0m468 0q17-55 37 0m-15 0q16-33 32 0" fill="none" stroke="#71986e" stroke-width="7" stroke-linecap="round"/>
+      <ellipse cx="123" cy="264" rx="48" ry="13" fill="#65a77c"/><path d="M123 264q-24-20-42-5 17 20 42 5 20-21 43-9-18 23-43 9" fill="#77bd87"/><circle cx="123" cy="254" r="8" fill="#f4a0a0"/>
+      <ellipse cx="514" cy="306" rx="41" ry="11" fill="#65a77c"/><path d="M514 306q-20-18-36-5 15 18 36 5 18-19 37-8-15 20-37 8" fill="#77bd87"/><circle cx="514" cy="297" r="7" fill="#fff1aa"/>
+      <ellipse cx="322" cy="349" rx="250" ry="17" fill="#467f72" opacity=".22"/>`,
+    beach: `
+      <rect width="640" height="380" fill="#bde9ef"/><circle cx="516" cy="70" r="38" fill="#ffdf80"/>
+      <path d="M0 183q82-53 164 0t164 0 164 0 148 0v68H0z" fill="#71c8d1"/>
+      <path d="M0 226q85-46 170 0t170 0 170 0 130 0v48H0z" fill="#93d6d5"/>
+      <path d="M0 260q150-16 310 5t330-1v116H0z" fill="#f3d394"/>
+      <path d="M0 282q180 17 330 0t310 0" fill="none" stroke="#fff0c8" stroke-width="8"/>
+      <path d="M69 281Q113 184 97 82" fill="none" stroke="#9b6946" stroke-width="18" stroke-linecap="round"/>
+      <path d="M98 85Q25 23 8 97Q37 82 98 85Q30 84 39 150Q61 108 98 85Q146 108 152 156Q183 108 98 85Q145 66 201 96Q175 31 98 85Q132 42 100 9Q73 43 98 85" fill="#478f60"/>
+      <circle cx="87" cy="93" r="11" fill="#84573d"/><circle cx="105" cy="101" r="12" fill="#b2784e"/>
+      <path d="M121 320q26-38 52 0m-18 0q24-29 46 0" fill="none" stroke="#e88a81" stroke-width="5" stroke-linecap="round"/>
+      <ellipse cx="322" cy="349" rx="250" ry="17" fill="#a58354" opacity=".2"/>
+      <path d="M540 277l16 18-16 18-16-18z" fill="#f39b76"/><path d="M540 313v34m0-14-18 12m18-12 18 12" stroke="#a96b51" stroke-width="3" stroke-linecap="round"/>`,
+    garden: `
+      <rect width="640" height="380" fill="#c9e9cf"/><path d="M0 0h640v218H0z" fill="#c0e4c4"/>
+      <circle cx="92" cy="69" r="31" fill="#ffe58b"/>
+      <path d="M0 213q150-20 320 0t320 0v167H0z" fill="#a9ce8d"/>
+      <path d="M0 300q150-27 320 0t320 0v80H0z" fill="#91bb79"/>
+      <path d="M53 236v-61m0 28q-26-26-35-9 13 24 35 25m0-12q22-30 34-14-8 26-34 30M587 237v-71m0 32q-23-27-34-10 12 23 34 26m0-13q23-29 36-12-9 24-36 29" fill="none" stroke="#638f63" stroke-width="7" stroke-linecap="round"/>
+      <g fill="#f2949a"><circle cx="41" cy="165" r="8"/><circle cx="66" cy="157" r="8"/><circle cx="574" cy="155" r="8"/><circle cx="601" cy="149" r="8"/></g>
+      <g fill="#ffe28d"><circle cx="54" cy="151" r="7"/><circle cx="586" cy="139" r="7"/></g>
+      <path d="M58 303q-25-24-42-5 17 22 42 5 23-21 45-7-18 22-45 7" fill="#6ea978"/><path d="M562 323q-24-24-41-6 16 22 41 6 22-20 43-7-18 22-43 7" fill="#6ea978"/>
+      <ellipse cx="322" cy="349" rx="250" ry="17" fill="#587d4d" opacity=".2"/>`
+  };
+
+  const hats = {
+    '': '',
+    cap: `<g transform="translate(2 5)"><path d="M255 108q9-43 48-43 38 0 47 43z" fill="#68a9bd" stroke="#447c8b" stroke-width="5"/><path d="M338 103q36 1 43 15-22 10-48 1" fill="#f2ce76" stroke="#447c8b" stroke-width="4"/><path d="M279 87q21-15 44-1" fill="none" stroke="#a9d8db" stroke-width="5" stroke-linecap="round"/></g>`,
+    crown: `<g><path d="M263 109l9-45 29 26 23-36 25 37 27-23 7 42z" fill="#f4c84e" stroke="#c99435" stroke-width="5" stroke-linejoin="round"/><path d="M268 100h110v17H268z" fill="#e7aa3e"/><circle cx="319" cy="87" r="6" fill="#fff1ad"/></g>`,
+    bow: `<g transform="translate(-32 18)"><path d="M303 91q-32-37-52-13-3 27 47 27zm14 0q32-37 52-13 3 27-47 27z" fill="#e989a4" stroke="#b95e7a" stroke-width="4"/><circle cx="310" cy="98" r="10" fill="#f4b7c5" stroke="#b95e7a" stroke-width="3"/></g>`,
+    scarf: `<g transform="translate(-128 132) scale(1.4 1.35)"><path d="M267 103q54 25 108 0l-5 24q-48 22-98 0z" fill="#e88a69" stroke="#b76650" stroke-width="4"/><path d="M348 119l19 11-13 29-20-8z" fill="#e88a69" stroke="#b76650" stroke-width="4"/><path d="M282 113q28 9 57 2" fill="none" stroke="#ffd0a1" stroke-width="4" stroke-linecap="round"/></g>`
+  };
+  const toys = {
+    '': '',
+    ball: `<g><circle cx="500" cy="291" r="35" fill="#f28e73" stroke="#bb6255" stroke-width="5"/><path d="M469 284q30-18 62 0M484 263q20 25 0 56m34-55q-20 25 0 55" fill="none" stroke="#ffe2a4" stroke-width="5"/></g>`,
+    duck: `<g><ellipse cx="502" cy="299" rx="34" ry="25" fill="#ffdb69" stroke="#d5a843" stroke-width="4"/><circle cx="482" cy="274" r="22" fill="#ffdf76" stroke="#d5a843" stroke-width="4"/><path d="M461 275l-19 8 20 7z" fill="#ed925f" stroke="#c7774d" stroke-width="3"/><circle cx="477" cy="270" r="3.5" fill="#543d34"/><path d="M488 291q20 14 29 0" fill="none" stroke="#f4bd4c" stroke-width="4"/></g>`,
+    bear: `<g><circle cx="503" cy="271" r="13" fill="#b97c58"/><circle cx="535" cy="271" r="13" fill="#b97c58"/><path d="M486 291q0-20 33-20t33 20v33q0 11-11 11h-44q-11 0-11-11z" fill="#c58b65" stroke="#936348" stroke-width="4"/><ellipse cx="519" cy="299" rx="16" ry="13" fill="#f0cba3"/><circle cx="508" cy="286" r="3" fill="#49372f"/><circle cx="529" cy="286" r="3" fill="#49372f"/><path d="M515 299q4 5 8 0" fill="none" stroke="#71503d" stroke-width="3" stroke-linecap="round"/><path d="M493 321q26-15 52 0" fill="none" stroke="#e5b48b" stroke-width="4"/></g>`,
+    kite: `<g><path d="M508 238l31 31-31 31-31-31z" fill="#78b8cf" stroke="#4e879d" stroke-width="4"/><path d="M508 238v62m-31-31h62" stroke="#e9f4df" stroke-width="3"/><path d="M508 300q-22 22-3 35 19 13 0 26" fill="none" stroke="#8a6654" stroke-width="3"/><path d="M503 312l11 6-10 8" fill="#f29c83"/></g>`
+  };
+  const decors = {
+    '': '',
+    flowers: `<g><path d="M100 285v48m0-27q-17-17-28-5 11 18 28 17m0-5q17-17 28-5-11 18-28 17" fill="none" stroke="#5d9767" stroke-width="5"/><g fill="#ef91a1"><circle cx="100" cy="272" r="9"/><circle cx="88" cy="282" r="9"/><circle cx="112" cy="282" r="9"/><circle cx="100" cy="291" r="9"/></g><circle cx="100" cy="282" r="6" fill="#ffdf75"/><path d="M550 285v48m0-27q-17-17-28-5 11 18 28 17m0-5q17-17 28-5-11 18-28 17" fill="none" stroke="#5d9767" stroke-width="5"/><g fill="#f2c85b"><circle cx="550" cy="272" r="9"/><circle cx="538" cy="282" r="9"/><circle cx="562" cy="282" r="9"/><circle cx="550" cy="291" r="9"/></g><circle cx="550" cy="282" r="6" fill="#fff3c1"/></g>`,
+    stars: `<g fill="#fff0a1" stroke="#e6ba58" stroke-width="3"><path d="M109 65l7 16 17 1-13 11 4 17-15-9-15 9 4-17-13-11 18-1z"/><path d="M530 87l5 11 12 1-9 8 3 12-11-6-10 6 3-12-9-8 12-1z"/><path d="M560 186l4 9 10 1-8 7 2 10-8-5-8 5 2-10-8-7 10-1z"/></g>`,
+    lamp: `<g><path d="M536 68v168" stroke="#916c52" stroke-width="6"/><path d="M510 105q26-28 52 0l-7 31h-38z" fill="#ffd77c" stroke="#c5964f" stroke-width="4"/><path d="M523 136h27l12 91h-51z" fill="#e8b764" stroke="#a87b45" stroke-width="4"/><ellipse cx="537" cy="233" rx="31" ry="7" fill="#966e4d"/><path d="M526 148v55m20-55v55" stroke="#ffebac" stroke-width="5" opacity=".8"/></g>`,
+    flags: `<g><path d="M75 54q240 82 487 0" fill="none" stroke="#9e795c" stroke-width="4"/><path d="M111 67l29 8-7 33-29-8zm90 24 30 4-3 34-30-4zm94 22 30-1 1 34-30 1zm95-13 30-5 6 34-30 5zm91-30 29-9 10 32-29 9z" fill="#f18d91" stroke="#ce6f78" stroke-width="2"/><path d="M207 95l22-4m74 18 22-2m95-12 20-5" stroke="#fff0cc" stroke-width="3"/></g>`
+  };
+
+  const scenery = backgrounds[place] || backgrounds.garden;
+  const accessoryHat = hats[hat] ?? '';
+  const accessoryToy = toys[toy] ?? '';
+  const accessoryDecor = decors[decor] ?? '';
+  const capybara = `
+    <g stroke="#70432c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M206 317Q192 235 242 192L398 192Q448 235 434 317Q420 353 320 353T206 317" fill="#ad653d"/>
+      <ellipse cx="320" cy="292" rx="82" ry="56" fill="#dfa06b" stroke="none"/>
+      <path d="M236 314q-41 0-33 26 6 13 54 7 12-29-21-33M404 314q41 0 33 26-6 13-54 7-12-29 21-33" fill="#864d32"/>
+      <path d="M215 344v-7m12 9v-8m198 6v-7m-12 9v-8" fill="none" stroke-width="3"/>
+      <path d="M224 188Q221 110 320 102Q419 110 416 188Q450 259 406 279Q371 296 320 295Q269 296 234 279Q190 259 224 188Z" fill="#ca8550"/>
+      <path d="M243 153C192 144 217 85 252 117Q262 127 262 134M397 153C448 144 423 85 388 117Q378 127 378 134" fill="#be7446"/>
+      <path d="M245 136q-17-24-16-3 1 8 10 8M395 136q17-24 16-3-1 8-10 8" stroke="#925337" stroke-width="8" fill="none"/>
+      <path d="M254 173q9-6 20-4m112 4q-9-6-20-4" fill="none" stroke="#995837"/>
+      <g fill="#38231f" stroke="none"><ellipse cx="265" cy="194" rx="10" ry="13"/><ellipse cx="375" cy="194" rx="10" ry="13"/></g>
+      <g fill="white" stroke="none"><circle cx="262" cy="190" r="3.6"/><circle cx="372" cy="190" r="3.6"/></g>
+      <g fill="#f1a187" stroke="none"><ellipse cx="250" cy="217" rx="17" ry="9"/><ellipse cx="390" cy="217" rx="17" ry="9"/></g>
+      <path d="M259 234Q262 202 320 202Q378 202 381 234Q392 282 320 282Q248 282 259 234" stroke="none" fill="#a6603c"/>
+      <path d="M287 229q2-12 13-10m53 10q-2-12-13-10M320 229v18m-23 2q11 13 23-2 12 15 23 2" fill="none" stroke="#422720" stroke-width="6"/>
+      <g fill="#743f2a" stroke="none"><circle cx="277" cy="243" r="2"/><circle cx="285" cy="251" r="2"/><circle cx="363" cy="243" r="2"/><circle cx="355" cy="251" r="2"/></g>
+      <path d="M240 281q-10 49 34 47 28-4 9-30m117-17q10 49-34 47-28-4-9-30" fill="#bd7747"/>
+      <path d="M263 326v-9m11 10v-9m92 9v-9m11 8v-9" fill="none" stroke-width="3.5"/>
+    </g>`;
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" class="pet-scene" role="img" aria-label="Твоя капибара">
+    <g>${scenery}${accessoryDecor}<ellipse cx="320" cy="347" rx="155" ry="12" fill="#634a39" opacity=".17"/>${capybara}${accessoryHat}${accessoryToy}<rect width="640" height="110" fill="#fff" opacity=".08" pointer-events="none"/></g>
+  </svg>`;
+}
+
+const shop=[
+ ['hat','cap','Кепка',4],['hat','bow','Бант',5],['hat','scarf','Шарф',6],['hat','crown','Корона',10],
+ ['toy','ball','Мяч',3],['toy','duck','Утёнок',4],['toy','bear','Мишка',6],['toy','kite','Воздушный змей',8],
+ ['decor','flowers','Цветы',4],['decor','stars','Звёзды',6],['decor','lamp','Лампа',7],['decor','flags','Флажки',8]
+];
+const places=[['home','Дом',0],['lake','Озеро',1],['garden','Сад',3],['beach','Пляж',6]];
+function milestones(){
+ const j=state.journey;
+ const blocks=CURRICULUM.modules.filter(m=>moduleCount(m.id)>=m.tasks.length||latest(m.id)?.score>=8).length;
+ const learned=learnedWords();
+ const count=blocks+TOPICS.filter(t=>learned.filter(w=>w.topic===t.id).length>=5).length;
+ const checks=[
+  ['🌱','Первый шаг',j.awards.lesson],['🔎','Знаток игр',Object.keys(j.wins).length>=6],
+  ['🎤','Собеседница',j.awards.talk],['🏅','Знаток слов',learned.length>=10],
+  ['🌟','Без ошибок',Object.values(state.tests).some(t=>t.history.some(h=>h.total===h.score))],
+  ['🏡','Уютный дом',j.bought.length>=3],['📚','Знаток тем',count>=3],['🌴','Путешественница',count>=6]
+ ];
+ checks.forEach(([icon,name,ok])=>{if(ok&&!j.badges[name])j.badges[name]=now();});
+ j.awards.level=Math.max(j.awards.level||0,count);
+ return checks;
+}
+function earn(type,amount){
+ const j=state.journey;j.coins+=amount;j.awards[type]=(j.awards[type]||0)+1;
+ if(type==='game')logActivity('games');
+ milestones();petButton();save();toast('🟡 +'+amount+' · Баланс — '+j.coins+'. Загляни к капибаре!');
+}
+function petButton(){
+ const j=state.journey;
+ $('pet-go').innerHTML=`<img src="assets/capybara.svg" alt=""><span>${j.coins} 🟡</span>`;
+ $('pet-go').onclick=()=>navigate('pet');
+}
+function renderPet(){
+ const j=state.journey,badges=milestones(),level=j.awards.level;
+ const {hat,toy,decor}=j.worn;
+ $('activity').innerHTML=heading('Моя капибара','Собирай монетки и украшай любимые места.',j.coins+' 🟡')+
+ `<div class="pet-window">${petScene(j.place,hat,toy,decor)}</div>
+ <div class="place-row">${places.map(([id,name,cost])=>`<button class="secondary" aria-pressed="${j.place===id}" data-place="${id}" ${level<cost?'disabled':''}>${name} ${level<cost?'🔒 '+level+'/'+cost:''}</button>`).join('')}</div>
+ <p class="muted">Открывай места за изученные темы. Пройди все задания блока, набери 8 из 10 в его проверке или закрепи 5 слов одной темы.</p>
+ <h2 class="subheading">Лавка капибары</h2>${Object.entries({hat:'Наряды',toy:'Игрушки',decor:'Украшения'}).map(([group,title])=>
+ `<h3 class="pet-category">${title}</h3><div class="pet-shop">${shop.filter(s=>s[0]===group).map(([k,id,label,price])=>{
+  const have=j.bought.includes(id),used=j.worn[k]===id;
+  return `<button class="shop-item" data-shop="${id}" aria-pressed="${used}" ${!have&&j.coins<price?'disabled':''}><b>${label}</b><span>${used?'Убрать':have?'Выбрать':'Купить · '+price+' 🟡'}</span></button>`;
+ }).join('')}</div>`).join('')}
+ <h2 class="subheading">Мои достижения</h2><div class="badges">${badges.map(([icon,name])=>`<div class="${j.badges[name]?'won':''}"><span>${icon}</span>${name} ${j.badges[name]?'✓':'🔒'}</div>`).join('')}</div>`;
+ $('side-panel').innerHTML=`<div class="side-card blue-card"><h3>Как собрать монетки?</h3><p>Заверши тренировку или проверку и получи 5 монет. За игру или беседу полагается 3 монеты. Монетки остаются у тебя, даже если ты пропустишь день.</p><button class="secondary" data-home="today">К занятиям</button></div><div class="side-card"><h3>Где побываем?</h3><p>После первой темы откроется озеро, после трёх — сад, после шести — пляж.</p></div>`;
+ document.querySelectorAll('[data-place]').forEach(b=>b.onclick=()=>{j.place=b.dataset.place;render();});
+ document.querySelectorAll('[data-shop]').forEach(b=>b.onclick=()=>{
+  const [k,id,name,price]=shop.find(s=>s[1]===b.dataset.shop);
+  if(!j.bought.includes(id)){
+   if(j.coins<price||!confirm('Купить «'+name+'» за '+price+' игровых монет?'))return;
+   j.coins-=price;j.bought.push(id);
+  }
+  j.worn[k]=j.worn[k]===id?'':id;render();document.querySelector('.pet-window').scrollIntoView({block:'nearest'});
+ });
+}
+
+// Сведения об активности не содержат записей голоса и текстов ответов.
+function readJourney(raw={}){
+ const integers=o=>Object.fromEntries(Object.entries(o||{}).filter(([,n])=>Number.isSafeInteger(n)&&n>=0));
+ const goodMap=o=>o&&typeof o==='object'&&!Array.isArray(o)?o:{};
+ return {
+  coins:Number.isSafeInteger(raw?.coins)&&raw.coins>=0?raw.coins:0,
+  bought:Array.isArray(raw?.bought)?raw.bought.filter(k=>shop.some(s=>s[1]===k)):[],
+  worn:goodMap(raw?.worn),place:places.some(p=>p[0]===raw?.place)?raw.place:'home',
+  wins:integers(raw?.wins),dialogues:integers(raw?.dialogues),awards:integers(raw?.awards),
+  days:goodMap(raw?.days),skills:goodMap(raw?.skills),badges:integers(raw?.badges)
+ };
+}
+function dateKey(d=new Date()){
+ return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
+}
+function logActivity(type,value=1){
+ const days=state.journey.days,day=days[dateKey()]||={};
+ day[type]=(day[type]||0)+value;
+ if(Object.keys(days).length>366)delete days[Object.keys(days).sort()[0]];
+}
+let previousTouch=0;
+function trackTime(){
+ const active=!document.hidden&&!$('settings-dialog').open&&(view==='session'||game||conversation||tab==='dictionary'&&activeWord||view==='module'||view==='own-family'||tab==='songs'&&$('song-player')&&!$('song-player').paused);
+ const t=now();
+ if(previousTouch&&t>previousTouch&&t-previousTouch<90000)logActivity('ms',t-previousTouch);
+ previousTouch=active?t:0;
+}
+function watchStudy(){
+ for(const event of ['pointerdown','keydown','input'])document.addEventListener(event,trackTime,true);
+ document.addEventListener('visibilitychange',()=>{previousTouch=0;save();});
+ window.addEventListener('pagehide',()=>{leaveLine();save();});
+}
+const beRules={
+ I:['am','I am — так говорю о себе.',['at the zoo','in the garden','a pupil','ready','hungry','on the bus']],
+ you:['are','С you ставь are, даже когда говоришь с одним другом.',['at home','kind','my friend','tall','in the park','late']],
+ he:['is','He — это он. Говорим he is.',['at the lake','my cousin','in the garden','a dancer','happy today','eight now']],
+ she:['is','She — это она. Говорим she is.',['in the kitchen','my aunt','a good friend','at the zoo','tired today','a singer']],
+ it:['is','Для одного предмета или животного подходит it is.',['a toy','a red kite','under the desk','a small frog','on my bed','my bag']],
+ we:['are','We значит мы. Говорим we are.',['at the lake','a team','in the car','sisters','ready now','at the shop']],
+ they:['are','They значит они. Говорим they are.',['on the bus','my grandparents','at the lake','new here','good friends','in the kitchen']]
+};
+function registerExtraPractice(){
+ for(const [key,[answer,rule,lines]] of Object.entries(beRules)){
+  const name=key[0].toUpperCase()+key.slice(1);
+  lines.forEach((text,i)=>{
+   const id='focus-'+key+'-'+i,complete=name+' '+answer+' '+text+'.';
+   TASKS.set(id,{id,moduleId:'be',checkOnly:true,prompt:'Выбери форму глагола.',kind:'choice',stimulus:name+' ___ '+text+'.',
+    choices:['am','is','are'].map(text=>({text,lang:'en'})),correct:['am','is','are'].indexOf(answer),complete,explanation:rule+' '+complete});
+  });
+ }
+}
+function skillKey(q){
+ if(q.wordMode)return 'word:'+q.word;
+ const m=MODULES.get(q.moduleId);
+ if(m?.section==='to-be'&&!['be-question','be-answer','be-wh','be-short'].includes(m.id)){
+  const found=/^(I|He|She|It|We|You|They) (?:___|am\b|is\b|are\b)/i.exec(q.stimulus||q.complete||'');
+  if(found)return 'be:'+ (found[1].toLowerCase()==='i'?'I':found[1].toLowerCase());
+ }
+ return q.moduleId;
+}
+function rememberSkill(q,success){
+ if(q.manual)return;
+ const key=skillKey(q);
+ const s=state.journey.skills[key]||={wrong:0,run:0,recent:[]};
+ if(q.id)s.recent=[q.id,...s.recent.filter(x=>x!==q.id)].slice(0,6);
+ if(success){if(++s.run>=3)s.wrong=0;}
+ else{s.wrong=Math.min(s.wrong+1,9);s.run=0;}
+ s.at=now();
+}
+function skillInfo(key){
+ if(key.startsWith('be:')){
+  const p=key.slice(3),rule=beRules[p];if(!rule)return;
+  return {title:p+' '+rule[0],rule:rule[1],items:rule[2].map((_,i)=>TASKS.get('focus-'+p+'-'+i))};
+ }
+ if(key.startsWith('word:')){
+  const w=WORDS.get(key.slice(5));if(!w)return;
+  return {title:w.en,rule:w.en+' — '+w.ru+'. '+w.example,items:['listen','read','letters','write'].map(mode=>wordTask(w,mode))};
+ }
+ const m=MODULES.get(key);if(!m||m.adventure)return;
+ return {title:m.title,rule:m.rules[0],items:m.tasks.filter(q=>!q.manual)};
+}
+function difficulties(min=3){
+ return Object.entries(state.journey.skills).filter(([,s])=>s?.wrong>=min&&s.run<3)
+  .sort((a,b)=>b[1].wrong-a[1].wrong||b[1].at-a[1].at)
+  .map(([key,s])=>({key,s,...skillInfo(key)})).filter(a=>a.items?.length);
+}
+function freshExamples(d){
+ const rank=q=>d.s.recent.includes(q.id)?10-d.s.recent.indexOf(q.id):state.review[q.id]?1:0;
+ return shuffled(d.items).sort((a,b)=>rank(a)-rank(b)).slice(0,3);
+}
+function focusCards(limit){
+ const list=difficulties().slice(0,limit);
+ if(!list.length)return '';
+ return `<section class="focus-box"><h2>Разберём вместе</h2>${list.map(d=>`<article><strong>${mixed(d.title)}</strong><p>${mixed(d.rule)}</p><button class="secondary" data-focus="${esc(d.key)}">Закрепить · ${Math.min(3,d.items.length)} упр.</button></article>`).join('')}</section>`;
+}
+function startFocus(key){
+ const d=difficulties(1).find(d=>d.key===key);if(!d)return;
+ if(state.practice?.skill===key){resumePractice();return;}
+ const run=makeRun(freshExamples(d),'review','review');run.skill=key;
+ if(replacePractice(run))resumePractice();
+}
+function learnedWords(){
+ return VOCAB.filter(w=>{
+  const ok=mode=>state.review[wordKey(mode,w.en)]?.streak>0;
+  return ok('listen')&&ok('read')&&(ok('write')||ok('letters'));
+ });
+}
+function dashboard(){
+ const days=state.journey.days,learned=learnedWords(),difficult=difficulties(1);
+ const offset=n=>{const d=new Date();d.setDate(d.getDate()+n);return d;};
+ const weeks=[3,2,1,0].map(n=>{
+  const start=-n*7-((new Date().getDay()+6)%7);
+  const items=Array.from({length:7},(_,i)=>offset(start+i));
+  const sum=k=>items.reduce((a,d)=>a+(days[dateKey(d)]?.[k]||0),0);
+  return {items,sum};
+ });
+ const format=d=>d.toLocaleDateString('ru-RU',{day:'numeric',month:'numeric'});
+ const duration=ms=>ms<60000?(ms?'менее минуты':'—'):Math.round(ms/60000)+' мин';
+ const focus=difficult[0],w=weeks[3];
+ const plan=focus?`Начните с «${mixed(focus.title)}». ${mixed(focus.rule)} После трёх самостоятельных успехов подряд рекомендация исчезнет.`:
+ `Продолжайте «${mixed(recommend().title)}». Потренируйте слова по теме «${esc(TOPICS.find(t=>t.id===state.plan.topic).title)}» и пройдите проверку недели.`;
+ return `<section class="dashboard"><h3>Как идут занятия</h3><p>На этой неделе · ${duration(w.sum('ms'))} · выполнено заданий — ${w.sum('done')} · реплик — ${w.sum('talk')} · игр — ${w.sum('games')}</p>
+ <div class="calendar">${['Пн','Вт','Ср','Чт','Пт','Сб','Вс'].map(x=>`<b>${x}</b>`).join('')}
+ ${weeks.flatMap(x=>x.items).map(d=>{
+  const day=days[dateKey(d)]||{},count=(day.done||0)+(day.game||0)+(day.talk||0);
+  return `<button type="button" class="${count||day.ms?'active-day':''}" data-day="${dateKey(d)}" ${d>new Date()?'disabled':''} aria-label="${format(d)}">${d.getDate()}</button>`;
+ }).join('')}</div><p id="day-summary" role="status">Нажмите на дату для подробностей.</p>
+ <h3>По неделям</h3>${weeks.map(({items,sum})=>`<div class="week-stat"><small>${format(items[0])}–${format(items[6])}</small><span>${duration(sum('ms'))}</span><b>${sum('tries')?sum('right')+' / '+sum('tries')+' · '+Math.round(100*sum('right')/sum('tries'))+'%':'—'}</b></div>`).join('')}
+ <p class="muted">Справа — верные первые ответы без подсказок в заданиях и проверках. Время примерное, между действиями с перерывами до 90 секунд. Статистика собирается с обновления.</p>
+ <details><summary>Закреплено слов · ${learned.length} из ${VOCAB.length}</summary><p>Слово засчитывается после успешного слушания, перевода и сборки по буквам или диктанта.</p>${TOPICS.map(t=>{const rows=learned.filter(w=>w.topic===t.id);return rows.length?`<p><b>${esc(t.title)}</b> · ${rows.map(w=>esc(w.en)).join(', ')}</p>`:'';}).join('')}</details>
+ <h3>Что повторить</h3>${difficult.slice(0,5).map(d=>`<button class="parent-result" data-coach="${esc(d.key)}">${mixed(d.title)} · затруднений — ${d.s.wrong}</button>`).join('')||'<p>Пока нет отмеченных трудностей.</p>'}
+ <h3>На следующую неделю</h3><p>${plan}</p></section>`;
+}
+function bindDashboard(){
+ document.querySelectorAll('[data-day]').forEach(b=>b.onclick=()=>{
+  const d=state.journey.days[b.dataset.day]||{};
+  $('day-summary').textContent=b.dataset.day.split('-').reverse().join('.')+' · '+Math.round((d.ms||0)/1000)+' сек. · заданий — '+(d.done||0)+' · игр — '+(d.games||0)+' · реплик — '+(d.talk||0);
+ });
+ document.querySelectorAll('[data-coach]').forEach(b=>b.onclick=()=>{$('settings-dialog').close();startFocus(b.dataset.coach);});
+}
+
+const games={
+ family:['🌳','Угадай родственника','Найди героя на дереве Лили.'],
+ fix:['✏️','Исправь капибару','Найди ошибку и замени одно слово.'],
+ snow:['☃️','Снежный ком','Запомни фразу и сделай её длиннее.'],
+ memory:['🃏','Мемори','Открой пары слов и картинок.'],
+ detective:['🔎','Детектив','Отгадай слово по трём подсказкам.'],
+ odd:['🧩','Лишнее слово','Какое слово не подходит к остальным?']
+};
+const familyRiddles=[
+ ['Max',"I am Lily's brother. I am six."],['Ben',"I am Kate's son. Lily is my cousin."],
+ ['Sarah',"Max is my son. Lily is my daughter."],['David',"I am Lily's dad. Kate is my sister."],
+ ['Kate',"I am Ben's mum. David is my brother."],['Tom',"I am Ben's father. Max is my nephew."],
+ ['Mary',"I am a grandmother. Lily is my granddaughter."],['George',"I am a grandfather. David is my son."],
+ ['Lily',"Ben is my cousin. I am Max's sister."],['Max',"Sarah is my mum. I am Lily's little brother."],
+ ['Kate',"I am Lily's aunt. Ben is my son."],['Ben',"Tom is my dad. Max is my cousin."]
+];
+let game=null;
+function beginGame(id){
+ const list=id==='family'?familyRiddles:PLAY_DATA[id];
+ game={id,n:0,correct:0,steps:id==='memory'?[0]:shuffled(list.map((_,i)=>i)).slice(0,id==='snow'?3:5)};
+ if(id==='memory'){
+  const pool=shuffled(VOCAB.filter(w=>w.topic===state.plan.topic));
+  const picks=[];
+  for(const w of pool)if(!picks.some(v=>v.ru===w.ru||v.emoji===w.emoji))picks.push(w);
+  for(const w of pool)if(picks.length<5&&!picks.some(v=>v.ru===w.ru))picks.push(w);
+  game.cards=shuffled(picks.slice(0,5).flatMap(w=>[{w,en:true},{w,en:false}]));
+  game.shown=[];game.found=new Set();game.turns=0;
+ }
+ render();
+}
+function renderGames(){
+ const g=game;
+ $('side-panel').innerHTML=`<div class="side-card blue-card"><h3>Играем вместе</h3><p>За каждую законченную игру ты получишь 3 монетки. Ошибаться можно!</p></div><div class="side-card"><h3>Мемори</h3><p>Сегодня играем со словами темы «${esc(TOPICS.find(t=>t.id===state.plan.topic).title)}». Её можно сменить в настройках для родителя.</p></div>`;
+ if(!g){
+  $('activity').innerHTML=heading('Играем','Выбери игру с капибарой.')+`<div class="play-grid">${Object.entries(games).map(([id,[icon,title,line]])=>`<button class="play-card" data-play="${id}"><span>${icon}</span><strong>${title}</strong><p>${line}</p>${state.journey.wins[id]?`<small>✓ Сыграно · ${state.journey.wins[id]}</small>`:''}</button>`).join('')}</div>`;
+  document.querySelectorAll('[data-play]').forEach(b=>b.onclick=()=>beginGame(b.dataset.play));return;
+ }
+ const [symbol,title,tip]=games[g.id];
+ $('activity').innerHTML=`<div class="session-top"><button class="text-button" data-home="games">Все игры</button><h1 class="session-title" id="activity-title">${title}</h1><span class="task-counter">${g.id==='memory'?g.found.size+' / 5':(g.n+1)+' / '+g.steps.length}</span></div><p class="session-prompt">${tip}</p><div id="game-stage"></div><p aria-live="polite" id="game-note" class="feedback"></p><div class="button-row"><button class="primary" id="game-next" hidden>${g.n+1===g.steps.length?'Завершить':'Дальше'}</button></div>`;
+ const stage=$('game-stage'),note=$('game-note'),next=$('game-next');
+ function miss(text){
+  g.missed=true;note.className='feedback try';note.textContent=text;
+ }
+ function win(text,sound){
+  if(g.won)return;
+  g.won=true;if(!g.missed)g.correct++;
+  logActivity('game');save();
+  note.className='feedback good';note.innerHTML=mixed(text);next.hidden=false;
+  stage.querySelectorAll('button:not([data-speech])').forEach(b=>b.disabled=true);
+  if(sound)speak(sound);
+ }
+ next.onclick=()=>{
+  stopSpeech();
+  if(g.n+1<g.steps.length){g.n++;g.missed=g.won=false;render();return;}
+  const j=state.journey;j.wins[g.id]=(j.wins[g.id]||0)+1;
+  earn('game',3);game=null;
+  $('activity').innerHTML=heading('Игра пройдена!',(g.id==='memory'?'Найдено пять пар. Ходов — '+g.turns:'С первой попытки — '+g.correct+' из '+g.steps.length)+'. Ты получила 3 монетки!')+`<div class="finish-illustration"><img src="assets/capybara.svg" alt=""></div><div class="button-row"><button class="primary" id="again">Сыграть ещё</button><button class="secondary" data-home="games">Все игры</button><button class="secondary" data-home="pet">К капибаре</button></div>`;
+  $('again').onclick=()=>beginGame(g.id);bindNavigation();save();
+ };
+ const row=(g.id==='family'?familyRiddles:PLAY_DATA[g.id])?.[g.steps[g.n]];
+ const read=text=>`<button class="text-button clue" data-speech="${esc(text)}">${icon('volume-2')}<span lang="en">${esc(text)}</span></button>`;
+ function choose(options,answer,onCorrect){
+  const grid=document.createElement('div');grid.className='game-options';stage.append(grid);
+  for(const word of shuffled(options)){
+   const b=document.createElement('button');b.className='choice';b.lang='en';b.textContent=word;grid.append(b);
+   b.onclick=()=>{if(word===answer){b.classList.add('correct');onCorrect();}else{b.classList.add('incorrect');b.disabled=true;miss('Попробуй ещё раз.');}};
+  }
+ }
+ if(g.id==='memory'){
+  stage.className='memory-grid';
+  const draw=()=>{
+   stage.innerHTML=g.cards.map(({w,en},i)=>{
+    const done=g.found.has(w.en),open=done||g.shown.includes(i);
+    return `<button class="memory-card ${done?'matched':open?'flipped':''}" data-card="${i}" ${open?'disabled':''}>${open?en?esc(w.en):`<span>${esc(w.emoji||'')}</span>${esc(w.ru)}`:`<span aria-label="Карточка ${i+1}">?</span>`}</button>`;
+   }).join('');
+   stage.querySelectorAll('[data-card]').forEach(b=>b.onclick=()=>{
+    if(g.shown.length>=2)return;
+    const i=+b.dataset.card,w=g.cards[i].w;g.shown.push(i);if(g.cards[i].en)speak(w.en);
+    if(g.shown.length===2){
+     g.turns++;
+     if(g.cards[g.shown[0]].w===w){
+      g.found.add(w.en);g.shown=[];speak(w.en);logActivity('game');
+      document.querySelector('.task-counter').textContent=g.found.size+' / 5';
+      note.textContent=w.en+' — '+w.ru;
+     }else setTimeout(()=>{if(game===g&&stage.isConnected){g.shown=[];draw();}},1150);
+    }
+    draw();if(g.found.size===5)win('Все пары найдены!');
+   });
+  };draw();return;
+ }
+ if(g.id==='family'){
+  stage.innerHTML=read(row[1])+lilyTree('',null,true);
+  stage.querySelectorAll('[data-relative]').forEach(b=>b.onclick=()=>{
+   if(b.dataset.relative===row[0]){b.classList.add('speaker');win('Верно! Это '+row[0]+'.',row[0]);}
+   else miss('Посмотри, кто с кем связан на дереве.');
+  });return;
+ }
+ if(g.id==='fix'){
+  const [sentence,answer,pos,wrong,why,mid]=row,tokens=sentence.split(' ');
+  stage.innerHTML=`<div class="fix-words">${tokens.map((w,i)=>`<button data-fix="${i}">${esc(w)}</button>`).join('')}</div>`;
+  stage.querySelectorAll('[data-fix]').forEach(b=>b.onclick=()=>{
+   if(+b.dataset.fix!==pos){miss('Это слово на месте. Найди другое.');return;}
+   b.textContent='___';stage.querySelectorAll('[data-fix]').forEach(btn=>btn.disabled=true);
+   note.textContent='Чем заменить пропуск?';
+   choose([...wrong,answer],answer,()=>{
+    b.textContent=tokens[pos]=answer+tokens[pos].replace(/[a-z']/ig,'');
+    const line=tokens.join(' ');
+    rememberSkill({moduleId:mid,stimulus:line},!g.missed);
+    win(line+' '+why,line);
+   });
+  });return;
+ }
+ if(g.id==='snow'){
+  let level=0;
+  function snow(){
+   const line=row[level];stage.innerHTML=`<div class="snow-line" lang="en">${esc(line)}</div><button class="secondary" id="snow-ready">Запомнила</button>`;
+   $('snow-ready').onclick=()=>{
+    const tokens=line.split(' '),chosen=[];
+    stage.innerHTML='<div class="snow-line" lang="en">…</div><div class="game-options"></div>';
+    for(const word of shuffled(tokens)){
+     const b=document.createElement('button');b.textContent=word;b.className='choice';stage.lastElementChild.append(b);
+     b.onclick=()=>{
+      if(tokens[chosen.length]!==word){miss('Вспомни порядок слов.');speak(line,true);return;}
+      chosen.push(word);b.disabled=true;stage.firstElementChild.textContent=chosen.join(' ');
+      if(chosen.length===tokens.length){
+       if(++level===row.length)win('Фраза собрана!',line);
+       else{note.textContent='А теперь добавим ещё слова.';snow();}
+      }
+     };
+    }
+   };speak(line);
+  }snow();return;
+ }
+ if(g.id==='detective'){
+  stage.innerHTML=`<div class="clue-list">${row.slice(3,6).map(read).join('')}</div>`;
+  choose(row.slice(0,3),row[0],()=>win(row[6],row[0]));return;
+ }
+ choose(row.slice(0,4),row[3],()=>win(row[3]+' — '+WORDS.get(row[3]).ru+'. '+row[4],row[3]));
+}
+
+let conversation=null, voiceClip='', recording=null, microphoneRequest=0;
+function endMic(){
+ const rec=recording;
+ recording=null;
+ if(!rec)return;
+ clearTimeout(rec.timer);
+ if(rec.device.state==='recording')rec.device.stop();
+ rec.stream.getTracks().forEach(t=>t.stop());
+}
+function leaveLine(){
+ microphoneRequest++;
+ endMic();
+ const player=$('my-voice');
+ if(player){player.pause();player.removeAttribute('src');}
+ if(voiceClip)URL.revokeObjectURL(voiceClip);
+ voiceClip='';
+}
+async function recordLine(){
+ if(recording){endMic();return;}
+ if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder){
+  $('mic-status').textContent='Здесь запись недоступна. Открой сайт в Chrome или просто ответь вслух.';return;
+ }
+ stopSpeech();leaveLine();
+ const ref=$('record-line'),ticket=microphoneRequest;
+ ref.disabled=true;$('playback').hidden=true;
+ $('mic-status').textContent='Ждём разрешения на микрофон…';
+ let stream;
+ try{
+  stream=await navigator.mediaDevices.getUserMedia({audio:true});
+  if(ticket!==microphoneRequest||document.hidden||$('settings-dialog').open){
+   stream.getTracks().forEach(t=>t.stop());ref.disabled=false;
+   if(ticket===microphoneRequest)$('mic-status').textContent='Запись не начата.';
+   return;
+  }
+  const device=new MediaRecorder(stream),chunks=[];
+  device.ondataavailable=e=>{if(e.data.size)chunks.push(e.data);};
+  device.onstop=()=>{
+   stream.getTracks().forEach(t=>t.stop());
+   if(ticket!==microphoneRequest)return;
+   if(recording?.device===device){clearTimeout(recording.timer);recording=null;}
+   ref.textContent='Записать ещё раз';ref.classList.remove('recording');
+   $('mic-status').textContent=chunks.length?'Послушай себя и сравни с примером.':'Звук не записался. Попробуй ещё раз.';
+   if(!chunks.length)return;
+   voiceClip=URL.createObjectURL(new Blob(chunks,{type:device.mimeType||chunks[0].type}));
+   $('my-voice').src=voiceClip;$('playback').hidden=false;
+  };
+  device.onerror=()=>{if(ticket===microphoneRequest)endMic();};
+  device.start();recording={device,stream,timer:setTimeout(endMic,20000)};
+  ref.disabled=false;ref.textContent='Остановить запись';ref.classList.add('recording');
+  $('mic-status').textContent='Идёт запись. Она остановится через 20 секунд.';
+ }catch(e){
+  stream?.getTracks().forEach(t=>t.stop());
+  if(ticket!==microphoneRequest)return;
+  ref.disabled=false;$('mic-status').textContent='Нет доступа к микрофону. Можно ответить вслух и послушать пример без записи.';
+ }
+}
+function renderSpeak(){
+ const list=PLAY_DATA.speak,log=state.journey.dialogues;
+ $('side-panel').innerHTML=`<div class="side-card blue-card"><h3>Говори о себе</h3><p>Послушай вопрос, ответь своими словами и сравни с примером. Можно придумать имя и свою историю.</p></div><div class="side-card"><h3>Микрофон по желанию</h3><p>Запись никуда не отправляется. Она удалится при смене задания. Произношение проверяйте вместе.</p></div>`;
+ if(!conversation){
+  $('activity').innerHTML=heading('Говорим','Выбери беседу с капибарой.')+`<div class="module-grid">${list.map((d,i)=>`<button class="module-card" data-talk="${i}"><strong class="module-title">${esc(d.title)}</strong><span lang="en">${esc(d.lines[0][0])}</span><small>${log[i]===d.lines.length?'✓ Пройдено · повторить':log[i]?'Продолжить · '+log[i]+' / '+d.lines.length:'Начать · '+d.lines.length+' реплик'}</small></button>`).join('')}</div>`;
+  document.querySelectorAll('[data-talk]').forEach(b=>b.onclick=()=>{
+   const i=+b.dataset.talk;
+   conversation={i,n:(log[i]||0)%list[i].lines.length};render();speak(list[i].lines[conversation.n][0]);
+  });
+  return;
+ }
+ const {i,n}=conversation,d=list[i],[question,ru,reply,translation]=d.lines[n];
+ $('activity').innerHTML=`<div class="session-top"><button class="text-button" id="talk-back">Все беседы</button><h1 class="session-title" id="activity-title">${esc(d.title)}</h1><span class="task-counter">${n+1} / ${d.lines.length}</span></div>
+ <div class="talk-question"><img src="assets/capybara.svg" alt=""><div><h2 lang="en">${esc(question)}</h2><div class="button-row"><button class="secondary" id="talk-question">${icon('volume-2')}Ещё раз</button><button class="text-button" id="talk-slow">${icon('volume-2')}Медленнее</button></div><details><summary>Перевод</summary><p>${esc(ru)}</p></details></div></div>
+ <div class="talk-response"><h2>Твоя очередь</h2><p id="mic-status" aria-live="polite">Ответь вслух. Можно записать до 20 секунд и послушать себя.</p>
+ <button class="secondary" id="record-line">🎙 Записать ответ</button>
+ <div id="playback" hidden><audio id="my-voice" controls></audio><button class="text-button" id="delete-line">Удалить запись</button></div></div>
+ <div class="talk-sample"><button class="secondary" id="talk-model">${icon('volume-2')}Послушать пример</button><div id="talk-example" hidden><h2 lang="en">${esc(reply)}</h2><p>${esc(translation)}</p></div></div>
+ <div class="activity-footer"><span>Я ответила вслух</span><button class="primary" id="talk-next">${n+1===d.lines.length?'Завершить':'Дальше'} ${icon('arrow-right')}</button></div>`;
+ const say=(text,slow=false)=>{endMic();$('my-voice').pause();speak(text,slow);};
+ $('talk-question').onclick=()=>say(question);$('talk-slow').onclick=()=>say(question,true);
+ $('talk-model').onclick=()=>{$('talk-example').hidden=false;say(reply);};
+ $('my-voice').onplay=stopSpeech;
+ $('record-line').onclick=recordLine;
+ $('delete-line').onclick=()=>{leaveLine();$('playback').hidden=true;$('mic-status').textContent='Запись удалена.';};
+ $('talk-back').onclick=()=>navigate('speak');
+ $('talk-next').onclick=()=>{
+  leaveLine();stopSpeech();log[i]=Math.max(n+1,log[i]||0);logActivity('talk');
+  if(n+1===d.lines.length){earn('talk',3);navigate('speak');return;}
+  conversation.n++;render();speak(d.lines[n+1][0]);
+ };
+}
+
 const STORE='capybara-english-curriculum-v1';
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -50671,8 +58837,8 @@ const TASKS=new Map(CURRICULUM.modules.flatMap(m=>[...m.tasks,...(m.assessmentTa
 const WORDS=new Map(VOCAB.map(w=>[w.en,w]));
 const TOPIC_ICONS={backpack:'🎒',school:'🏫',animals:'🐱',family:'👨‍👩‍👧‍👦',home:'🏠',food:'🍎',body:'✋',nature:'🌳',qualities:'🎨',actions:'🏃',professions:'🧑‍⚕️',sport:'🏅',calendar:'📅'};
 const now=()=>Date.now();
-registerWords();
-function freshState(){return {version:1,plan:{...defaultPlan},relatives:[],voice:'',rate:.85,focusModule:null,words:[],training:{},tests:{},review:{},practice:null,daily:null};}
+registerWords();registerExtraPractice();
+function freshState(){return {version:1,journey:readJourney(),plan:{...defaultPlan},relatives:[],voice:'',rate:.85,focusModule:null,words:[],training:{},tests:{},review:{},practice:null,daily:null};}
 let state=freshState(),storageAvailable=true,tab='today',view='home',activeModule=null,activeSection=null,wordTopic=null,activeWord=null,resultTarget=null,resultIndex=0;
 let activeSongId=SONGS[0]?.id||null,selectedSongWord=null;
 let solved=false,selected=[],clockHour=12,clockMinute=0,voices=[],toastTimer=null,speechTimer=null,speechGeneration=0;
@@ -50704,6 +58870,7 @@ function cleanRun(raw){
 try{
  const raw=JSON.parse(localStorage.getItem(STORE));
  if(raw?.version===1){
+  state.journey=readJourney(raw.journey);
   state.plan=readPlan(raw.plan);
   state.relatives=Array.isArray(raw.relatives)?raw.relatives.filter(p=>personalRoles.includes(p?.role)&&typeof p.name==='string'&&p.name.length<=24).slice(0,20):[];
   state.voice=typeof raw.voice==='string'?raw.voice:'';state.rate=Number.isFinite(raw.rate)?Math.max(.65,Math.min(1,raw.rate)):.85;
@@ -50742,17 +58909,21 @@ function percent(id){return Math.round(moduleCount(id)/MODULES.get(id).tasks.len
 function dueTasks(){return Object.entries(state.review).filter(([id,r])=>r.due<=now()).sort((a,b)=>a[1].due-b[1].due).map(([id])=>TASKS.get(id));}
 function localDate(){const d=new Date();return `${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`;}
 function recommend(){const school=schoolFocus();if(school)return school;const focus=MODULES.get(state.focusModule);return focus&&moduleCount(focus.id)<focus.tasks.length?focus:CURRICULUM.modules.find(m=>moduleCount(m.id)<m.tasks.length&&m.prerequisites.every(id=>moduleCount(id)>0))||CURRICULUM.modules.find(m=>moduleCount(m.id)<m.tasks.length)||CURRICULUM.modules[0];}
-function navigate(next){stopSpeech();resultTarget=null;tab=next;view='home';activeModule=null;activeSection=null;solved=false;render();}
+function navigate(next){stopSpeech();leaveLine();game=null;conversation=null;resultTarget=null;tab=next;view='home';activeModule=null;activeSection=null;solved=false;render();}
 function heading(title,sub='',counter=''){return `<div class="activity-header"><div><h1 id="activity-title">${mixed(title)}</h1><p>${mixed(sub)}</p></div>${counter?`<span class="task-counter">${esc(counter)}</span>`:''}</div>`;}
 function backbar(){return `<div class="breadcrumbs"><button class="text-button" data-home="learn">Все разделы</button>${activeSection?`<button class="text-button" data-section="${activeSection}">${esc(CURRICULUM.sections.find(s=>s.id===activeSection)?.title)}</button>`:''}</div>`;}
 function render(){
- $('main-nav').innerHTML=[['today','☀️','Сегодня'],['learn','📚','Учимся'],['dictionary','🎒','Словарь'],['songs','🎵','Песни'],['review','🔁','Повторяем']].map(([id,e,t])=>`<button data-nav="${id}" class="nav-button ${tab===id?'active':''}" ${tab===id?'aria-current="page"':''}><span aria-hidden="true">${e}</span>${t}</button>`).join('');
+ if(tab!=='speak'&&conversation){leaveLine();conversation=null;}
+ if(tab!=='games')game=null;
+ petButton();
+ $('main-nav').innerHTML=[['today','☀️','Сегодня'],['learn','📚','Учимся'],['dictionary','🎒','Словарь'],['games','🎲','Играем'],['speak','💬','Говорим'],['songs','🎵','Песни'],['review','🔁','Повторяем']].map(([id,e,t])=>`<button data-nav="${id}" class="nav-button ${tab===id?'active':''}" ${tab===id?'aria-current="page"':''}><span aria-hidden="true">${e}</span>${t}</button>`).join('');
  $('main-nav').querySelectorAll('button').forEach(b=>b.onclick=()=>navigate(b.dataset.nav));
  $('side-panel').hidden=false;
- if(view==='own-family')personalTree();else if(view==='session')renderSession();else if(view==='result')renderResult();else if(view==='practice-finish')renderPracticeFinish();else if(view==='module')renderModule();else if(view==='section')renderSection();else if(tab==='today')renderToday();else if(tab==='learn')renderLearn();else if(tab==='dictionary')renderDictionary();else if(tab==='songs')renderSongs();else renderReview();
- bindNavigation();save();
+ if(view==='own-family')personalTree();else if(view==='session')renderSession();else if(view==='result')renderResult();else if(view==='practice-finish')renderPracticeFinish();else if(view==='module')renderModule();else if(view==='section')renderSection();else if(tab==='games')renderGames();else if(tab==='speak')renderSpeak();else if(tab==='pet')renderPet();else if(tab==='today')renderToday();else if(tab==='learn')renderLearn();else if(tab==='dictionary')renderDictionary();else if(tab==='songs')renderSongs();else renderReview();
+ bindNavigation();trackTime();save();
 }
 function bindNavigation(){
+ $('activity').querySelectorAll('[data-focus]').forEach(b=>b.onclick=()=>startFocus(b.dataset.focus));
  if($('own-family'))bindFamily();
  $('activity').querySelectorAll('[data-module]').forEach(b=>b.onclick=()=>openModule(b.dataset.module));
  $('activity').querySelectorAll('[data-section]').forEach(b=>b.onclick=()=>openSection(b.dataset.section));
@@ -50768,7 +58939,7 @@ function progressSide(){
 function moduleCard(m){const last=latest(m.id);return `<button class="module-card" data-module="${m.id}"><span class="module-title">${mixed(m.title)}</span><span>${mixed(m.description)}</span><span class="mini-progress"><span style="width:${percent(m.id)}%"></span></span><span class="module-status">Тренировка: ${moduleCount(m.id)}/${m.tasks.length}${last?` · Проверка: ${last.score}/${last.total}`:''}</span></button>`;}
 function renderToday(){
  const m=recommend(),due=dueTasks().length,active=state.practice,dayDone=state.daily?.date===localDate()&&state.daily.complete;
- $('activity').innerHTML=heading('Пора учиться с капибарой','Сегодня тренируем слова и строим фразы.')+`<div class="welcome"><img src="assets/capybara.svg" alt="Капибара"><div><span class="eyebrow">СЕГОДНЯ</span><h2>${dayDone?'Сегодня уже позанимались!':mixed(m.title)}</h2><p>${dayDone?'Можно выбрать ещё один блок или повторить трудное.':mixed(m.description)}</p><p>Словарь · ${esc(TOPICS.find(t=>t.id===state.plan.topic).title)}</p><div class="button-row"><button class="primary" id="daily-start">${active&&active.mode==='daily'?`Продолжить · ${active.answers.length}/${active.items.length}`:'Короткое занятие'}</button><button class="secondary" data-module="${m.id}">Сначала объяснение</button></div></div></div>${active&&active.mode!=='daily'?`<div class="resume-card"><p>Осталась незавершённая тренировка.</p><button class="secondary" id="resume-practice">Продолжить</button></div>`:''}${weekCard()}<div class="summary-grid"><div><strong>${due}</strong><span>заданий пора повторить</span></div><div><strong>${CURRICULUM.modules.length}</strong><span>учебных блоков</span></div><div><strong>${VOCAB.length}</strong><span>слов в словаре</span></div></div><h2 class="subheading">Выбрать направление</h2><div class="section-grid">${CURRICULUM.sections.map(s=>`<button class="section-card" data-section="${s.id}"><span aria-hidden="true">${s.icon}</span><strong>${s.title}</strong></button>`).join('')}</div>`;
+ $('activity').innerHTML=heading('Пора учиться с капибарой','Сегодня тренируем слова и строим фразы.')+`<div class="welcome"><img src="assets/capybara.svg" alt="Капибара"><div><span class="eyebrow">СЕГОДНЯ</span><h2>${dayDone?'Сегодня уже позанимались!':mixed(m.title)}</h2><p>${dayDone?'Можно выбрать ещё один блок или повторить трудное.':mixed(m.description)}</p><p>Словарь · ${esc(TOPICS.find(t=>t.id===state.plan.topic).title)}</p><div class="button-row"><button class="primary" id="daily-start">${active&&active.mode==='daily'?`Продолжить · ${active.answers.length}/${active.items.length}`:'Короткое занятие'}</button><button class="secondary" data-module="${m.id}">Сначала объяснение</button></div></div></div>${active&&active.mode!=='daily'?`<div class="resume-card"><p>Осталась незавершённая тренировка.</p><button class="secondary" id="resume-practice">Продолжить</button></div>`:''}${focusCards(1)}${weekCard()}<div class="summary-grid"><div><strong>${due}</strong><span>заданий пора повторить</span></div><div><strong>${CURRICULUM.modules.length}</strong><span>учебных блоков</span></div><div><strong>${VOCAB.length}</strong><span>слов в словаре</span></div></div><h2 class="subheading">Выбрать направление</h2><div class="section-grid">${CURRICULUM.sections.map(s=>`<button class="section-card" data-section="${s.id}"><span aria-hidden="true">${s.icon}</span><strong>${s.title}</strong></button>`).join('')}</div>`;
  $('week-start').onclick=weeklyStart;$('daily-start').onclick=startDaily;if($('resume-practice'))$('resume-practice').onclick=resumePractice;progressSide();
  $('side-panel').insertAdjacentHTML('afterbegin',schoolSummary());
  $('edit-school').onclick=()=>{
@@ -50885,8 +59056,9 @@ function feedback(message,kind='neutral'){$('feedback').className='feedback '+ki
 function scheduleReview(id,correct){const old=state.review[id]||{streak:0},streak=correct?old.streak+1:0;state.review[id]={streak,due:now()+(correct?[1,3,7,14][Math.min(streak-1,3)]*86400000:0),lastCorrect:correct};}
 function submitAnswer(correct,response,extra={}){
  const r=currentRun();if(!r||r.answers[r.position]||solved)return;const q=currentTask(),test=r.mode==='test';r.attempts=(r.attempts||0)+1;
+ if(r.attempts===1&&!q.manual&&!test){rememberSkill(q,correct&&!r.hinted);logActivity('tries');if(correct&&!r.hinted)logActivity('right');}
  if(!correct&&!test){scheduleReview(q.id,false);feedback('Попробуй ещё раз. '+q.explanation,'try');if(Number.isInteger(extra.chosen))$('activity').querySelector(`[data-choice="${extra.chosen}"]`)?.classList.add('incorrect');save();return;}
- const a={taskId:q.id,moduleId:q.moduleId,correct:!!correct,firstTry:r.attempts===1&&!r.hinted&&!q.manual,response:String(response),expected:expected(q),at:now(),...extra};r.answers.push(a);solved=true;
+ const a={taskId:q.id,moduleId:q.moduleId,correct:!!correct,firstTry:r.attempts===1&&!r.hinted&&!q.manual,response:String(response),expected:expected(q),at:now(),...extra};r.answers.push(a);solved=true;if(!test)logActivity('done');
  if(!test)scheduleReview(q.id,q.manual?correct:a.firstTry);
  if(!test&&!q.checkOnly){const p=training(q.moduleId);p.done[q.id]={at:now(),firstTry:a.firstTry};p.cursor=q.id;}
  save();restoreAnswer(a,test,q);renderSessionSide(r,test);
@@ -50900,7 +59072,8 @@ function renderSessionSide(r,test){const manual=r.items.every(q=>q.manual);$('si
 function nextQuestion(){
  const r=currentRun();if(!r||!r.answers[r.position])return;stopSpeech();solved=false;selected=[];
  if(r.position<r.items.length-1){r.position++;r.attempts=0;r.hinted=false;r.draft=null;save();render();return;}
- if(r.mode==='test'){const t=testing(r.owner),result={id:r.id,finishedAt:now(),total:r.items.length,score:r.answers.filter(a=>a.correct).length,answers:r.answers,items:r.items};if(!t.history.some(h=>h.id===r.id)){t.history.unshift(result);r.answers.forEach(a=>scheduleReview(a.taskId,a.correct));}t.history=t.history.slice(0,10);t.active=null;save();openResult(r.owner,0);}
+ earn('lesson',5);
+ if(r.mode==='test'){const t=testing(r.owner),result={id:r.id,finishedAt:now(),total:r.items.length,score:r.answers.filter(a=>a.correct).length,answers:r.answers,items:r.items};if(!t.history.some(h=>h.id===r.id)){t.history.unshift(result);r.answers.forEach((a,i)=>{scheduleReview(a.taskId,a.correct);rememberSkill(r.items[i],a.correct);logActivity('done');logActivity('tries');if(a.correct)logActivity('right');});milestones();}t.history=t.history.slice(0,10);t.active=null;save();openResult(r.owner,0);}
  else{state.lastPractice={mode:r.mode,owner:r.owner,total:r.items.length,firstTry:r.answers.filter(a=>a.firstTry).length,manualCount:r.answers.filter(a=>a.manual).length};if(r.mode==='daily')state.daily={date:localDate(),complete:true};state.practice=null;resultTarget=null;view='practice-finish';save();render();}
 }
 function renderPracticeFinish(){
@@ -50921,7 +59094,7 @@ function renderResult(){
 }
 function renderReview(){
  const due=dueTasks(),later=Object.keys(state.review).length-due.length,active=state.practice?.mode==='review';
- $('activity').innerHTML=heading('Повторяем','Трудные задания возвращаются сразу; успешные — через 1, 3, 7 и 14 дней.')+`<div class="training-card"><h2>${due.length?'Есть что повторить':'На сейчас всё повторено'}</h2><p>${due.length} заданий сейчас · ${later} назначено на следующие дни.</p><div class="button-row">${due.length||active?`<button class="primary" id="review-start">${active?'Продолжить повторение':'Повторить сейчас'}</button>`:''}${Object.keys(state.review).length?'<button class="secondary" id="review-all">Повторить заранее</button>':''}<button class="text-button" data-home="learn">Выбрать новый блок</button></div></div><div class="review-list">${due.slice(0,12).map(q=>`<div><strong>${mixed(MODULES.get(q.moduleId).title)}</strong><span>${mixed(q.audioOnly?'Задание на слух':q.stimulus||q.ru||q.prompt)}</span></div>`).join('')}</div>`;
+ $('activity').innerHTML=heading('Повторяем','Трудные задания возвращаются сразу; успешные — через 1, 3, 7 и 14 дней.')+focusCards(4)+`<div class="training-card"><h2>${due.length?'Есть что повторить':'На сейчас всё повторено'}</h2><p>${due.length} заданий сейчас · ${later} назначено на следующие дни.</p><div class="button-row">${due.length||active?`<button class="primary" id="review-start">${active?'Продолжить повторение':'Повторить сейчас'}</button>`:''}${Object.keys(state.review).length?'<button class="secondary" id="review-all">Повторить заранее</button>':''}<button class="text-button" data-home="learn">Выбрать новый блок</button></div></div><div class="review-list">${due.slice(0,12).map(q=>`<div><strong>${mixed(MODULES.get(q.moduleId).title)}</strong><span>${mixed(q.audioOnly?'Задание на слух':q.stimulus||q.ru||q.prompt)}</span></div>`).join('')}</div>`;
  if($('review-start'))$('review-start').onclick=()=>startReview();if($('review-all'))$('review-all').onclick=()=>startReview(true);progressSide();
 }
 function dictionaryWordList(words,topic){
@@ -51001,15 +59174,15 @@ function renderSongs(){
 function renderParent(){
  const rows=CURRICULUM.modules.map(m=>{const h=state.tests['module:'+m.id]?.history||[],last=h[0],active=state.tests['module:'+m.id]?.active;return `<tr><th scope="row">${mixed(m.title)}</th><td>${moduleCount(m.id)}/${m.tasks.length}</td><td>${last?`<button class="text-button" data-parent-result="module:${m.id}">${last.score}/${last.total}</button>`:active?'В процессе':m.practiceOnly?'Совместная работа':'—'}</td></tr>`;}).join('');
  const sections=CURRICULUM.sections.filter(s=>state.tests['section:'+s.id]?.history.length);
- $('parent-content').innerHTML=schoolSettings()+`<p>Тренировки допускают подсказки и повторные попытки. Проверки учитывают первый ответ и показывают самостоятельный результат. Произношение ребёнка оценивайте вместе: голос не записывается.</p><div class="table-scroll"><table class="parent-table"><caption>Учебные блоки</caption><thead><tr><th>Блок</th><th>Тренировка</th><th>Проверка</th></tr></thead><tbody>${rows}</tbody></table></div>${sections.length?`<h3>Проверки разделов</h3>${sections.map(s=>{const h=state.tests['section:'+s.id].history[0];return `<button class="parent-result" data-parent-result="section:${s.id}">${s.title}: ${h.score}/${h.total}</button>`;}).join('')}`:''}<p>Хранятся последние 10 проверок каждого блока и раздела. Результаты остаются в этом браузере; очистка его данных удалит прогресс.</p><button class="text-button" id="reset-all">Начать всё заново</button>`;
- bindPlan();
+ $('parent-content').innerHTML=dashboard()+schoolSettings()+`<p>Тренировки допускают подсказки и повторные попытки. Проверки учитывают первый ответ и показывают самостоятельный результат. В разделе «Говорим» запись доступна по кнопке. Она удаляется при переходе к другой реплике.</p><div class="table-scroll"><table class="parent-table"><caption>Учебные блоки</caption><thead><tr><th>Блок</th><th>Тренировка</th><th>Проверка</th></tr></thead><tbody>${rows}</tbody></table></div>${sections.length?`<h3>Проверки разделов</h3>${sections.map(s=>{const h=state.tests['section:'+s.id].history[0];return `<button class="parent-result" data-parent-result="section:${s.id}">${s.title}: ${h.score}/${h.total}</button>`;}).join('')}`:''}<p>Хранятся последние 10 проверок каждого блока и раздела. Результаты остаются в этом браузере; очистка его данных удалит прогресс.</p><button class="text-button" id="reset-all">Начать всё заново</button>`;
+ bindDashboard();bindPlan();
  $('parent-content').querySelectorAll('[data-parent-result]').forEach(b=>b.onclick=()=>{$('settings-dialog').close();openResult(b.dataset.parentResult,0);});
- $('reset-all').onclick=()=>{if(!confirm('Удалить прогресс слов, тренировок и проверок?'))return;const prefs={voice:state.voice,rate:state.rate};state={...freshState(),...prefs};resultTarget=null;$('settings-dialog').close();wordTopic=null;activeWord=null;navigate('today');};
+ $('reset-all').onclick=()=>{if(!confirm('Удалить прогресс, семейное дерево, статистику, монеты и покупки?'))return;const prefs={voice:state.voice,rate:state.rate};state={...freshState(),...prefs};resultTarget=null;$('settings-dialog').close();wordTopic=null;activeWord=null;navigate('today');};
 }
-$('settings').onclick=()=>{voiceList();$('speed').value=state.rate;$('speed-value').textContent=state.rate.toFixed(2);renderParent();$('settings-dialog').showModal();};
+$('settings').onclick=()=>{endMic();stopSpeech();$('my-voice')?.pause();voiceList();$('speed').value=state.rate;$('speed-value').textContent=state.rate.toFixed(2);renderParent();$('settings-dialog').showModal();};
 $('voice').onchange=()=>{state.voice=$('voice').value;save();};$('speed').oninput=()=>{state.rate=Number($('speed').value);$('speed-value').textContent=state.rate.toFixed(2);save();};$('test-voice').onclick=()=>speak('Hello! Let us learn English together.');
 document.querySelector('.brand').onclick=e=>{e.preventDefault();navigate('today');};
-document.addEventListener('visibilitychange',()=>{if(document.hidden)stopSpeech();});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){stopSpeech();endMic();$('my-voice')?.pause();}});
 if(window.speechSynthesis){speechSynthesis.addEventListener('voiceschanged',voiceList);voiceList();}
-save();render();
+watchStudy();save();render();
 if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('./sw.js').catch(()=>{});
