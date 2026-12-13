@@ -1,6 +1,6 @@
 from pathlib import Path
 import json,re
-VERSION=22
+VERSION=23
 base=Path(__file__).resolve().parent.parent/'src'
 root=base.parent/'docs'
 v=json.loads((base/'curriculum-vocab.json').read_text(encoding='utf-8'))

@@ -284,15 +284,43 @@ function showSongWord(song,word){
  $('activity').querySelectorAll('[data-song-word]').forEach(button=>{if(button.dataset.songWord===word)button.classList.add('selected');});
  pronounceSongWord(word);
 }
+function bindSongModes(song){
+ const player=$('song-player');
+ const modes=$('activity').querySelectorAll('[data-song-mode]');
+ player.onplay=stopSpeech;
+ for(const button of modes)button.onclick=()=>{
+  if(button.getAttribute('aria-pressed')==='true')return;
+  const resume=!player.paused&&!player.ended;
+  const at=player.ended?0:player.currentTime;
+  const rate=player.playbackRate;
+  stopSpeech();
+  player.pause();
+  for(const mode of modes)mode.setAttribute('aria-pressed',String(mode===button));
+  player.src=button.dataset.songMode==='karaoke'?song.karaoke:song.video;
+  if(at>0)player.currentTime=at;
+  player.playbackRate=rate;
+  if(resume)player.play().catch(error=>{
+   if(player.isConnected&&error.name!=='AbortError')toast('Нажми ▶ на видео, чтобы продолжить.');
+  });
+ };
+}
 function renderSongs(){
  const song=SONGS.find(s=>s.id===activeSongId)||SONGS[0];
  if(!song){$('activity').innerHTML=heading('Песни','Скоро здесь появятся песни.');progressSide();return;}
  $('activity').innerHTML=heading('Песни','Слушай целиком, затем нажимай на слова в тексте.')+
   (SONGS.length>1?`<div class="song-chooser">${SONGS.map(s=>`<button type="button" class="secondary" data-song="${esc(s.id)}" aria-pressed="${s.id===song.id}">${esc(s.title)}</button>`).join('')}</div>`:'')+
-  `<h2 class="song-title" lang="en">${esc(song.title)}</h2><video id="song-player" class="song-player" controls playsinline preload="metadata" poster="${esc(song.poster)}" src="${esc(song.video)}">Ваш браузер не может воспроизвести видео.</video><p class="song-credit">${esc(song.credit)}</p><div class="song-gloss" id="song-gloss" role="status">Нажми на слово в тексте: услышишь его и увидишь перевод.</div><h2 class="song-lyrics-title">Текст песни</h2>`+
+  (song.karaoke?`<div class="song-modes" role="group" aria-label="Как петь">
+   <button type="button" data-song-mode="original" aria-pressed="true">С голосом</button>
+   <button type="button" data-song-mode="karaoke" aria-pressed="false">Караоке</button>
+  </div>`:`<h2 class="song-title" lang="en">${esc(song.title)}</h2>`)+
+  `<video id="song-player" class="song-player" aria-label="${esc(song.title)}" controls playsinline preload="metadata" poster="${esc(song.poster)}" src="${esc(song.video)}">Ваш браузер не может воспроизвести видео.</video><p class="song-credit">${esc(song.credit)}</p><div class="song-gloss" id="song-gloss" role="status">Нажми на слово в тексте: услышишь его и увидишь перевод.</div><h2 class="song-lyrics-title">Текст песни</h2>`+
   song.order.map(id=>{const section=song.sections[id];return `<section class="song-verse"><h3>${esc(section.title)}</h3><div class="song-lines">${section.lines.map(line=>`<p class="song-line" lang="en">${songLine(line)}</p>`).join('')}</div></section>`;}).join('');
  $('activity').querySelectorAll('[data-song-word]').forEach(button=>button.onclick=()=>showSongWord(song,button.dataset.songWord));
- $('activity').querySelectorAll('[data-song]').forEach(button=>button.onclick=()=>{activeSongId=button.dataset.song;selectedSongWord=null;render();});
+ bindSongModes(song);
+ $('activity').querySelectorAll('[data-song]').forEach(button=>button.onclick=()=>{
+  if(button.dataset.song===song.id)return;
+  stopSpeech();$('song-player').pause();activeSongId=button.dataset.song;selectedSongWord=null;render();
+ });
  $('side-panel').innerHTML=`<div class="side-card blue-card"><span class="eyebrow">КАК УЧИТЬ ПЕСНЮ</span><h3>Слушай и подпевай</h3><p>Сначала послушай песню целиком. Потом нажимай на непонятные слова и повторяй за голосом.</p></div><div class="side-card"><h3>Видео</h3><p>Для просмотра видео на сайте нужен интернет. Текст песни доступен и без него после первой загрузки приложения.</p></div>`;
 }
 function renderParent(){

@@ -7,7 +7,11 @@ songs = json.loads((root / 'src/songs.json').read_text(encoding='utf-8'))['songs
 assert len({song['id'] for song in songs}) == len(songs), 'Duplicate song IDs'
 for song in songs:
     assert song['title'] and song['credit'] and song['sections'] and song['order'], song['id']
-    for name in ('video', 'poster'):
+    assets = ['video', 'poster']
+    if 'karaoke' in song:
+        assert song['karaoke'] != song['video'], song['id']
+        assets.append('karaoke')
+    for name in assets:
         asset = root / 'docs' / song[name]
         assert asset.is_file() and asset.stat().st_size > 0, (song['id'], name)
     assert set(song['order']) == set(song['sections']), song['id']
