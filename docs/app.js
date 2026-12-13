@@ -57778,6 +57778,20 @@ const SONGS = [
       "special": "особенный",
       "silk": "шёлк",
       "jewelry": "украшения"
+    },
+    "files": {
+      "video": {
+        "bytes": 18774654,
+        "hash": "931dcede86848d9ae19420ccd65f3b6a382aa01694f697438c914788c2a333f1"
+      },
+      "karaoke": {
+        "bytes": 20852491,
+        "hash": "b6d7500a106585e4039e5cbcc3e5406a38903eaadb8a69cfdcf5accbc79ab8b5"
+      },
+      "poster": {
+        "bytes": 76439,
+        "hash": "6f57c373414cbdb9b6d8fde68caef42a113e22fc5bfe6a1cd785f6d04f7024cd"
+      }
     }
   },
   {
@@ -57889,6 +57903,20 @@ const SONGS = [
       "flowers": "цветы",
       "they're": "они; сокращение от they are",
       "bringing": "приносят"
+    },
+    "files": {
+      "video": {
+        "bytes": 26469680,
+        "hash": "9d1d644c1362de02ea28be9212e1038ba2f41f8a501133d1ab5018fb689ede75"
+      },
+      "karaoke": {
+        "bytes": 28688150,
+        "hash": "95a095438b80b399012441f166e510ce9887f5e86d6862d80acbb3cf33edb8d7"
+      },
+      "poster": {
+        "bytes": 121424,
+        "hash": "1835de541e679d88b6e9f3577e7444deb342469ea001e2003eb14d3f38cea789"
+      }
     }
   }
 ];
@@ -58818,6 +58846,182 @@ function renderSpeak(){
  };
 }
 
+// Каждый файл хранится целиком. В ключе нет номера версии уроков.
+const CLIP_CACHE='capybara-song-files';
+const builtInSongs=SONGS.every(song=>song.video.startsWith('data:'));
+const filesBySong=SONGS.map(song=>Object.entries(song.files).map(([field,meta])=>({
+ ...meta,field,title:song.title,url:song[field]
+})));
+const songFiles=filesBySong.flat();
+const fileCaption={video:'с голосом',karaoke:'караоке',poster:'обложка'};
+const downloads={saved:new Set(),old:new Set(),ready:false,error:'',notice:'',job:null,persistent:null,scan:0};
+function songSource(song,field){
+ if(builtInSongs||location.protocol==='file:')return song[field];
+ return song[field]+'?clip='+song.files[field].hash;
+}
+const fileTotal=list=>list.reduce((sum,f)=>sum+f.bytes,0);
+const missingFiles=list=>list.filter(f=>!downloads.saved.has(f.url));
+const fileSize=n=>n<1000000?Math.ceil(n/1000)+' КБ':(n/1000000).toLocaleString('ru-RU',{maximumFractionDigits:1})+' МБ';
+async function scanDownloads(){
+ const scan=++downloads.scan;
+ if(builtInSongs)return;
+ if(!window.isSecureContext||!window.caches||!navigator.serviceWorker||!window.crypto?.subtle||location.protocol==='file:'){
+  downloads.error='Для загрузки открой сайт в обычной вкладке Chrome через HTTPS.';return;
+ }
+ try{
+  const cache=await caches.open(CLIP_CACHE),saved=new Set(),old=new Set();
+  for(const f of songFiles){
+   const res=await cache.match(f.url);
+   if(res&&res.headers.get('X-Clip-Hash')===f.hash&&Number(res.headers.get('Content-Length'))===f.bytes)saved.add(f.url);
+   else if(res)old.add(f.url);
+  }
+  const script=document.querySelector('script[src^="app.js"]');
+  const ready=!!(navigator.serviceWorker.controller&&script&&await caches.match(script.src)&&await caches.match(new URL('index.html',document.baseURI)));
+  const persistent=await navigator.storage?.persisted?.().catch(()=>null);
+  if(scan!==downloads.scan)return;
+  Object.assign(downloads,{saved,old,ready,persistent,error:''});
+ }catch{
+  if(scan===downloads.scan)downloads.error='Не удалось открыть хранилище браузера. Проверь разрешения сайта и свободное место.';
+ }
+}
+function songDownloadStatus(){
+ const info=$('song-offline'),open=$('manage-downloads');
+ if(!info)return;
+ const i=SONGS.findIndex(s=>s.id===activeSongId);
+ const files=filesBySong[i]||[],missing=missingFiles(files);
+ const other=SONGS.find((song,index)=>index!==i&&missingFiles(filesBySong[index]).length);
+ const ready=!missing.length&&downloads.ready;
+ info.textContent=builtInSongs?'Видео и караоке уже в этом файле.':downloads.error||
+  (downloads.job?'Идёт загрузка. Оставь приложение открытым.':
+  ready?'Песня сохранена. Можно смотреть без сети.'+(other?' Ещё можно скачать «'+other.title+'».':''):
+  'Скачай песню вместе с караоке, чтобы смотреть без сети.');
+ open.hidden=builtInSongs;
+ open.onclick=()=>{$('settings').click();$('downloads').scrollIntoView({block:'start'});};
+ if(!downloads.job&&!builtInSongs){
+  open.innerHTML=icon('download')+(missing.length||other?'Скачать в настройках':'Мои загрузки');
+ }
+}
+function paintDownloads(){
+ const el=$('downloads'),d=downloads;
+ songDownloadStatus();
+ const heading='<h3 id="download-title">Без интернета</h3>';
+ if(builtInSongs){el.innerHTML=heading+'<p>Уроки, словарь, видео и караоке уже встроены в этот файл.</p>';return;}
+ if(d.error){el.innerHTML=heading+'<p>'+esc(d.error)+'</p><button class="secondary" id="check-storage">Проверить ещё раз</button>';$('check-storage').onclick=showDownloads;return;}
+ const pending=missingFiles(songFiles),stored=songFiles.filter(f=>d.saved.has(f.url)||d.old.has(f.url));
+ const busy=d.job,lock=busy||!d.ready?'disabled':'';
+ el.innerHTML=heading+`<p class="offline-state">${d.ready?'✓ Уроки и словарь сохранены':'Ждём сохранения уроков и словаря. При первом открытии нужен интернет.'}</p>
+ <div class="download-list">${SONGS.map((s,i)=>{
+  const files=filesBySong[i],missing=missingFiles(files);
+  const local=files.some(f=>d.saved.has(f.url)||d.old.has(f.url));
+  const status=missing.length?(missing.length<files.length?'Осталось скачать · ':'')+fileSize(fileTotal(missing)):'✓ Сохранено · '+fileSize(fileTotal(files));
+  return `<div class="download-item"><div><strong lang="en">${esc(s.title)}</strong><small>${s.karaoke?'С голосом и караоке':'С голосом'} · ${status}</small></div>
+  <div class="download-actions">${missing.length?`<button class="secondary" data-fetch-song="${i}" ${lock}>${files.some(f=>d.old.has(f.url))?'Обновить':'Скачать'}</button>`:''}
+  ${local?`<button class="text-button" data-erase-song="${i}" ${busy?'disabled':''}>Удалить</button>`:''}</div></div>`;
+ }).join('')}</div>
+ ${busy?`<div class="download-track"><p id="file-progress"></p><progress id="download-progress" max="100" value="0" aria-label="Загружено"></progress><p id="byte-progress"></p>
+ <p class="muted">Оставь приложение открытым до завершения.</p><button class="secondary" id="cancel-download">Остановить</button></div>`:
+ `<div class="button-row">${pending.length?`<button class="primary" id="download-all" ${lock}>${icon('download')}${stored.length?'Докачать всё':'Скачать всё'} · ${fileSize(fileTotal(pending))}</button>`:''}
+ ${stored.length?'<button class="text-button" id="erase-all">Удалить все видео</button>':''}
+ ${!d.ready?'<button class="text-button" id="check-storage">Проверить ещё раз</button>':''}</div>`}
+ <p role="status" id="download-notice">${esc(d.notice||(!pending.length&&d.ready?'Всё готово для занятий без интернета.':''))}</p>
+ <p class="muted">${d.persistent?'Браузер разрешил постоянное хранение.':'При нехватке места браузер может удалить загрузки.'} Видео хранятся на этом устройстве. Удаление видео не затрагивает прогресс.</p>`;
+ if($('check-storage'))$('check-storage').onclick=showDownloads;
+ if($('download-all'))$('download-all').onclick=()=>downloadSongs(songFiles);
+ if($('erase-all'))$('erase-all').onclick=()=>eraseSongs(songFiles,'Удалить все скачанные видео и обложки?');
+ el.querySelectorAll('[data-fetch-song]').forEach(b=>b.onclick=()=>downloadSongs(filesBySong[+b.dataset.fetchSong]));
+ el.querySelectorAll('[data-erase-song]').forEach(b=>b.onclick=()=>{
+  const i=+b.dataset.eraseSong;eraseSongs(filesBySong[i],'Удалить загруженные файлы песни «'+SONGS[i].title+'»?');
+ });
+ if(busy){
+  paintProgress();
+  $('cancel-download').onclick=()=>{busy.controller.abort();$('cancel-download').disabled=true;};
+ }
+}
+function paintProgress(){
+ const job=downloads.job;if(!job||!$('download-progress'))return;
+ const percent=Math.min(99,Math.floor(100*job.received/job.total));
+ $('download-progress').value=percent;
+ $('file-progress').textContent=job.label;
+ $('byte-progress').textContent=percent+'% · '+fileSize(job.received)+' из '+fileSize(job.total);
+}
+async function showDownloads(){
+ if(downloads.job){paintDownloads();return;}
+ await scanDownloads();paintDownloads();
+}
+async function downloadFile(f,job,cache){
+ const {signal}=job.controller;
+ job.label=f.title+' · '+fileCaption[f.field];paintProgress();
+ const response=await fetch(f.url+'?save='+f.hash,{cache:'no-store',signal});
+ if(response.status!==200||!response.body)throw Error('fetch');
+ const data=new Uint8Array(f.bytes),reader=response.body.getReader();
+ let offset=0;
+ try{
+  while(true){
+   const {done,value}=await reader.read();
+   if(done)break;
+   if(offset+value.length>data.length)throw Error('size');
+   data.set(value,offset);offset+=value.length;job.received+=value.length;
+   if(performance.now()-job.lastPaint>90){paintProgress();job.lastPaint=performance.now();}
+  }
+ }finally{reader.cancel().catch(()=>{});}
+ if(offset!==f.bytes)throw Error('size');
+ job.label='Проверяем файл · '+f.title;paintProgress();
+ const digest=new Uint8Array(await crypto.subtle.digest('SHA-256',data));
+ if(Array.from(digest,x=>x.toString(16).padStart(2,'0')).join('')!==f.hash)throw Error('hash');
+ if(signal.aborted)return;
+ await cache.put(f.url,new Response(data,{headers:{
+  'Content-Type':f.field==='poster'?'image/jpeg':'video/mp4',
+  'Content-Length':String(f.bytes),'Accept-Ranges':'bytes','X-Clip-Hash':f.hash
+ }}));
+ downloads.saved.add(f.url);downloads.old.delete(f.url);paintDownloads();
+}
+async function downloadSongs(files){
+ const d=downloads,pending=missingFiles(files);
+ if(d.job||!pending.length||!d.ready)return;
+ const job=d.job={total:fileTotal(pending),received:0,label:'Проверяем место на устройстве…',lastPaint:0,controller:new AbortController()};
+ d.notice='';paintDownloads();
+ try{
+  if(!d.persistent&&navigator.storage?.persist)d.persistent=await navigator.storage.persist().catch(()=>false);
+  const estimate=await navigator.storage?.estimate?.().catch(()=>null);
+  if(estimate&&estimate.quota-estimate.usage<job.total)throw Error('space');
+  const cache=await caches.open(CLIP_CACHE);
+  for(const f of pending){
+   if(job.controller.signal.aborted)break;
+   await downloadFile(f,job,cache);
+  }
+  d.notice=job.controller.signal.aborted?'Загрузка остановлена. Готовые файлы сохранены.':'✓ Загружено 100%. Можно смотреть без сети.';
+ }catch(e){
+  d.notice=job.controller.signal.aborted?'Загрузка остановлена. Готовые файлы сохранены.':
+   e.name==='QuotaExceededError'||e.message==='space'?'Недостаточно места. Освободи память устройства и повтори загрузку.':
+   ['size','hash'].includes(e.message)?'Файл не прошёл проверку. Повтори загрузку позже.':'Не удалось скачать файл. Проверь интернет и попробуй снова. Готовые файлы сохранены.';
+ }finally{
+  await scanDownloads();d.job=null;paintDownloads();
+  if(!$('settings-dialog').open)toast(d.notice);
+  const player=$('song-player');if(player?.error)player.load();
+ }
+}
+async function eraseSongs(files,question){
+ if(downloads.job||!confirm(question))return;
+ try{
+  const cache=await caches.open(CLIP_CACHE);
+  for(const f of files)await cache.delete(f.url);
+  downloads.notice='Загрузки удалены. Учебный прогресс сохранён.';
+ }catch{downloads.notice='Часть файлов не удалось удалить. Повтори удаление.';}
+ await showDownloads();
+}
+function watchDownloads(){
+ if(builtInSongs)return;
+ const refresh=async()=>{
+  if(downloads.job)return;
+  await scanDownloads();songDownloadStatus();
+  if($('settings-dialog').open)paintDownloads();
+ };
+ refresh();
+ navigator.serviceWorker?.addEventListener('controllerchange',refresh);
+ window.addEventListener('pageshow',refresh);
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});
+}
+
 const STORE='capybara-english-curriculum-v1';
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -58920,7 +59124,7 @@ function render(){
  $('main-nav').querySelectorAll('button').forEach(b=>b.onclick=()=>navigate(b.dataset.nav));
  $('side-panel').hidden=false;
  if(view==='own-family')personalTree();else if(view==='session')renderSession();else if(view==='result')renderResult();else if(view==='practice-finish')renderPracticeFinish();else if(view==='module')renderModule();else if(view==='section')renderSection();else if(tab==='games')renderGames();else if(tab==='speak')renderSpeak();else if(tab==='pet')renderPet();else if(tab==='today')renderToday();else if(tab==='learn')renderLearn();else if(tab==='dictionary')renderDictionary();else if(tab==='songs')renderSongs();else renderReview();
- bindNavigation();trackTime();save();
+ bindNavigation();trackTime();save();if($('song-offline'))songDownloadStatus();
 }
 function bindNavigation(){
  $('activity').querySelectorAll('[data-focus]').forEach(b=>b.onclick=()=>startFocus(b.dataset.focus));
@@ -59144,7 +59348,7 @@ function bindSongModes(song){
   stopSpeech();
   player.pause();
   for(const mode of modes)mode.setAttribute('aria-pressed',String(mode===button));
-  player.src=button.dataset.songMode==='karaoke'?song.karaoke:song.video;
+  player.src=songSource(song,button.dataset.songMode==='karaoke'?'karaoke':'video');
   if(at>0)player.currentTime=at;
   player.playbackRate=rate;
   if(resume)player.play().catch(error=>{
@@ -59161,7 +59365,7 @@ function renderSongs(){
    <button type="button" data-song-mode="original" aria-pressed="true">С голосом</button>
    <button type="button" data-song-mode="karaoke" aria-pressed="false">Караоке</button>
   </div>`:`<h2 class="song-title" lang="en">${esc(song.title)}</h2>`)+
-  `<video id="song-player" class="song-player" aria-label="${esc(song.title)}" controls playsinline preload="metadata" poster="${esc(song.poster)}" src="${esc(song.video)}">Ваш браузер не может воспроизвести видео.</video><p class="song-credit">${esc(song.credit)}</p><div class="song-gloss" id="song-gloss" role="status">Нажми на слово в тексте: услышишь его и увидишь перевод.</div><h2 class="song-lyrics-title">Текст песни</h2>`+
+  `<video id="song-player" class="song-player" aria-label="${esc(song.title)}" controls playsinline preload="metadata" poster="${esc(songSource(song,'poster'))}" src="${esc(songSource(song,'video'))}">Ваш браузер не может воспроизвести видео.</video><p class="song-credit">${esc(song.credit)}</p><div class="song-gloss" id="song-gloss" role="status">Нажми на слово в тексте: услышишь его и увидишь перевод.</div><h2 class="song-lyrics-title">Текст песни</h2>`+
   song.order.map(id=>{const section=song.sections[id];return `<section class="song-verse"><h3>${esc(section.title)}</h3><div class="song-lines">${section.lines.map(line=>`<p class="song-line" lang="en">${songLine(line)}</p>`).join('')}</div></section>`;}).join('');
  $('activity').querySelectorAll('[data-song-word]').forEach(button=>button.onclick=()=>showSongWord(song,button.dataset.songWord));
  bindSongModes(song);
@@ -59169,7 +59373,7 @@ function renderSongs(){
   if(button.dataset.song===song.id)return;
   stopSpeech();$('song-player').pause();activeSongId=button.dataset.song;selectedSongWord=null;render();
  });
- $('side-panel').innerHTML=`<div class="side-card blue-card"><span class="eyebrow">КАК УЧИТЬ ПЕСНЮ</span><h3>Слушай и подпевай</h3><p>Сначала послушай песню целиком. Потом нажимай на непонятные слова и повторяй за голосом.</p></div><div class="side-card"><h3>Видео</h3><p>Для просмотра видео на сайте нужен интернет. Текст песни доступен и без него после первой загрузки приложения.</p></div>`;
+ $('side-panel').innerHTML=`<div class="side-card blue-card"><span class="eyebrow">КАК УЧИТЬ ПЕСНЮ</span><h3>Слушай и подпевай</h3><p>Сначала послушай песню целиком. Потом нажимай на непонятные слова и повторяй за голосом.</p></div><div class="side-card"><h3>Без интернета</h3><p id="song-offline"></p><button class="text-button" id="manage-downloads">${icon('download')}Мои загрузки</button></div>`;
 }
 function renderParent(){
  const rows=CURRICULUM.modules.map(m=>{const h=state.tests['module:'+m.id]?.history||[],last=h[0],active=state.tests['module:'+m.id]?.active;return `<tr><th scope="row">${mixed(m.title)}</th><td>${moduleCount(m.id)}/${m.tasks.length}</td><td>${last?`<button class="text-button" data-parent-result="module:${m.id}">${last.score}/${last.total}</button>`:active?'В процессе':m.practiceOnly?'Совместная работа':'—'}</td></tr>`;}).join('');
@@ -59179,10 +59383,10 @@ function renderParent(){
  $('parent-content').querySelectorAll('[data-parent-result]').forEach(b=>b.onclick=()=>{$('settings-dialog').close();openResult(b.dataset.parentResult,0);});
  $('reset-all').onclick=()=>{if(!confirm('Удалить прогресс, семейное дерево, статистику, монеты и покупки?'))return;const prefs={voice:state.voice,rate:state.rate};state={...freshState(),...prefs};resultTarget=null;$('settings-dialog').close();wordTopic=null;activeWord=null;navigate('today');};
 }
-$('settings').onclick=()=>{endMic();stopSpeech();$('my-voice')?.pause();voiceList();$('speed').value=state.rate;$('speed-value').textContent=state.rate.toFixed(2);renderParent();$('settings-dialog').showModal();};
+$('settings').onclick=()=>{endMic();stopSpeech();$('my-voice')?.pause();voiceList();$('speed').value=state.rate;$('speed-value').textContent=state.rate.toFixed(2);renderParent();$('settings-dialog').showModal();$('settings-dialog').scrollTop=0;showDownloads();};
 $('voice').onchange=()=>{state.voice=$('voice').value;save();};$('speed').oninput=()=>{state.rate=Number($('speed').value);$('speed-value').textContent=state.rate.toFixed(2);save();};$('test-voice').onclick=()=>speak('Hello! Let us learn English together.');
 document.querySelector('.brand').onclick=e=>{e.preventDefault();navigate('today');};
 document.addEventListener('visibilitychange',()=>{if(document.hidden){stopSpeech();endMic();$('my-voice')?.pause();}});
 if(window.speechSynthesis){speechSynthesis.addEventListener('voiceschanged',voiceList);voiceList();}
-watchStudy();save();render();
+watchDownloads();watchStudy();save();render();
 if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('./sw.js').catch(()=>{});

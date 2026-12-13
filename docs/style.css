@@ -160,3 +160,24 @@
  #pet-go{padding:6px 9px}
  .activity-header:has(+.pet-window){flex-wrap:wrap}
 }
+
+#downloads{border:1px solid #d5e3f8;border-radius:20px;background:#f2f7ff;margin:0 0 24px;padding:18px;scroll-margin-top:12px}
+#downloads h3{margin:0 0 6px}
+#downloads .offline-state{font-size:15px;color:#24547e;margin-bottom:12px}
+.download-list{background:#fff;border:1px solid #dae5f7;border-radius:14px}
+.download-item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px;flex-wrap:wrap}
+.download-item+.download-item{border-top:1px solid #dae5f7}
+.download-item small{display:block;color:#4e6584;margin-top:6px;line-height:1.4}
+.download-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+#downloads .secondary{min-height:44px;padding:10px 16px}
+#downloads .button-row,.download-track{margin-top:16px}
+#downloads .muted{font-size:14px;margin:10px 0 0}
+#download-notice:not(:empty){font-weight:650;margin-top:12px}
+#download-progress{accent-color:#1653e8;width:100%;height:18px}
+#byte-progress{font-size:17px;font-weight:700;font-variant-numeric:tabular-nums}
+#manage-downloads{display:inline-flex;align-items:center;gap:8px}
+@media(max-width:560px){
+ #downloads{padding:12px}
+ .download-item{padding:12px;gap:8px}
+ #download-all{width:100%;font-size:15px;white-space:normal;padding:11px 8px}
+}

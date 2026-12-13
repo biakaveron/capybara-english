@@ -100,7 +100,7 @@ function render(){
  $('main-nav').querySelectorAll('button').forEach(b=>b.onclick=()=>navigate(b.dataset.nav));
  $('side-panel').hidden=false;
  if(view==='own-family')personalTree();else if(view==='session')renderSession();else if(view==='result')renderResult();else if(view==='practice-finish')renderPracticeFinish();else if(view==='module')renderModule();else if(view==='section')renderSection();else if(tab==='games')renderGames();else if(tab==='speak')renderSpeak();else if(tab==='pet')renderPet();else if(tab==='today')renderToday();else if(tab==='learn')renderLearn();else if(tab==='dictionary')renderDictionary();else if(tab==='songs')renderSongs();else renderReview();
- bindNavigation();trackTime();save();
+ bindNavigation();trackTime();save();if($('song-offline'))songDownloadStatus();
 }
 function bindNavigation(){
  $('activity').querySelectorAll('[data-focus]').forEach(b=>b.onclick=()=>startFocus(b.dataset.focus));
@@ -324,7 +324,7 @@ function bindSongModes(song){
   stopSpeech();
   player.pause();
   for(const mode of modes)mode.setAttribute('aria-pressed',String(mode===button));
-  player.src=button.dataset.songMode==='karaoke'?song.karaoke:song.video;
+  player.src=songSource(song,button.dataset.songMode==='karaoke'?'karaoke':'video');
   if(at>0)player.currentTime=at;
   player.playbackRate=rate;
   if(resume)player.play().catch(error=>{
@@ -341,7 +341,7 @@ function renderSongs(){
    <button type="button" data-song-mode="original" aria-pressed="true">С голосом</button>
    <button type="button" data-song-mode="karaoke" aria-pressed="false">Караоке</button>
   </div>`:`<h2 class="song-title" lang="en">${esc(song.title)}</h2>`)+
-  `<video id="song-player" class="song-player" aria-label="${esc(song.title)}" controls playsinline preload="metadata" poster="${esc(song.poster)}" src="${esc(song.video)}">Ваш браузер не может воспроизвести видео.</video><p class="song-credit">${esc(song.credit)}</p><div class="song-gloss" id="song-gloss" role="status">Нажми на слово в тексте: услышишь его и увидишь перевод.</div><h2 class="song-lyrics-title">Текст песни</h2>`+
+  `<video id="song-player" class="song-player" aria-label="${esc(song.title)}" controls playsinline preload="metadata" poster="${esc(songSource(song,'poster'))}" src="${esc(songSource(song,'video'))}">Ваш браузер не может воспроизвести видео.</video><p class="song-credit">${esc(song.credit)}</p><div class="song-gloss" id="song-gloss" role="status">Нажми на слово в тексте: услышишь его и увидишь перевод.</div><h2 class="song-lyrics-title">Текст песни</h2>`+
   song.order.map(id=>{const section=song.sections[id];return `<section class="song-verse"><h3>${esc(section.title)}</h3><div class="song-lines">${section.lines.map(line=>`<p class="song-line" lang="en">${songLine(line)}</p>`).join('')}</div></section>`;}).join('');
  $('activity').querySelectorAll('[data-song-word]').forEach(button=>button.onclick=()=>showSongWord(song,button.dataset.songWord));
  bindSongModes(song);
@@ -349,7 +349,7 @@ function renderSongs(){
   if(button.dataset.song===song.id)return;
   stopSpeech();$('song-player').pause();activeSongId=button.dataset.song;selectedSongWord=null;render();
  });
- $('side-panel').innerHTML=`<div class="side-card blue-card"><span class="eyebrow">КАК УЧИТЬ ПЕСНЮ</span><h3>Слушай и подпевай</h3><p>Сначала послушай песню целиком. Потом нажимай на непонятные слова и повторяй за голосом.</p></div><div class="side-card"><h3>Видео</h3><p>Для просмотра видео на сайте нужен интернет. Текст песни доступен и без него после первой загрузки приложения.</p></div>`;
+ $('side-panel').innerHTML=`<div class="side-card blue-card"><span class="eyebrow">КАК УЧИТЬ ПЕСНЮ</span><h3>Слушай и подпевай</h3><p>Сначала послушай песню целиком. Потом нажимай на непонятные слова и повторяй за голосом.</p></div><div class="side-card"><h3>Без интернета</h3><p id="song-offline"></p><button class="text-button" id="manage-downloads">${icon('download')}Мои загрузки</button></div>`;
 }
 function renderParent(){
  const rows=CURRICULUM.modules.map(m=>{const h=state.tests['module:'+m.id]?.history||[],last=h[0],active=state.tests['module:'+m.id]?.active;return `<tr><th scope="row">${mixed(m.title)}</th><td>${moduleCount(m.id)}/${m.tasks.length}</td><td>${last?`<button class="text-button" data-parent-result="module:${m.id}">${last.score}/${last.total}</button>`:active?'В процессе':m.practiceOnly?'Совместная работа':'—'}</td></tr>`;}).join('');
@@ -359,10 +359,10 @@ function renderParent(){
  $('parent-content').querySelectorAll('[data-parent-result]').forEach(b=>b.onclick=()=>{$('settings-dialog').close();openResult(b.dataset.parentResult,0);});
  $('reset-all').onclick=()=>{if(!confirm('Удалить прогресс, семейное дерево, статистику, монеты и покупки?'))return;const prefs={voice:state.voice,rate:state.rate};state={...freshState(),...prefs};resultTarget=null;$('settings-dialog').close();wordTopic=null;activeWord=null;navigate('today');};
 }
-$('settings').onclick=()=>{endMic();stopSpeech();$('my-voice')?.pause();voiceList();$('speed').value=state.rate;$('speed-value').textContent=state.rate.toFixed(2);renderParent();$('settings-dialog').showModal();};
+$('settings').onclick=()=>{endMic();stopSpeech();$('my-voice')?.pause();voiceList();$('speed').value=state.rate;$('speed-value').textContent=state.rate.toFixed(2);renderParent();$('settings-dialog').showModal();$('settings-dialog').scrollTop=0;showDownloads();};
 $('voice').onchange=()=>{state.voice=$('voice').value;save();};$('speed').oninput=()=>{state.rate=Number($('speed').value);$('speed-value').textContent=state.rate.toFixed(2);save();};$('test-voice').onclick=()=>speak('Hello! Let us learn English together.');
 document.querySelector('.brand').onclick=e=>{e.preventDefault();navigate('today');};
 document.addEventListener('visibilitychange',()=>{if(document.hidden){stopSpeech();endMic();$('my-voice')?.pause();}});
 if(window.speechSynthesis){speechSynthesis.addEventListener('voiceschanged',voiceList);voiceList();}
-watchStudy();save();render();
+watchDownloads();watchStudy();save();render();
 if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('./sw.js').catch(()=>{});
